@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-11-28T13:21:36Z",
-    "last_run_at": "2026-11-28T13:21:36Z",
-    "last_successful_fetch_at": "2026-11-28T13:21:36Z",
+    "generated_at": "2026-11-28T21:07:28Z",
+    "last_run_at": "2026-11-28T21:07:28Z",
+    "last_successful_fetch_at": "2026-11-28T21:07:28Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 37,
+    "verified_total": 38,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 30,
-        "relevant": 22,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "entries": 33,
+        "relevant": 21,
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "take_two_google_news",
@@ -45,8 +45,8 @@
         "trust_class": "OFFICIAL",
         "state": "ok",
         "entries": 7,
-        "relevant": 3,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "relevant": 2,
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 5,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "relevant": 4,
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 45,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "relevant": 44,
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 13,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "relevant": 14,
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 6,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "relevant": 8,
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 5,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "relevant": 7,
+        "checked_at": "2026-11-28T21:07:28Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-28T13:21:36Z"
+        "checked_at": "2026-11-28T21:07:28Z"
       }
     ]
   },
@@ -119,6 +119,40 @@
     "20e4e211fcb289ef61ddb237"
   ],
   "items": [
+    {
+      "id": "1708d1f73f43b46f92737bff",
+      "title": "GTA 6'da Pegassi Gold Rush Tempesta ve Gold Pegassi Lustrous Toros Araçlarının Nerede Bulunabileceği",
+      "summary": "Insider Gaming, GTA 6'da Blinged Up görevinde kullanılabilecek Pegassi Gold Rush Tempesta ve Gold Pegassi Lustrous Toros araçlarının konumlarına dair bir rehber yayınladı. Rehbere göre, bu araçların belirli bölgelerde bulunabileceği iddia ediliyor, ancak konumların kesinliği doğrulanmadı.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-11-28T21:07:28Z",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/39",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6-1024x576.png",
+      "image_credit": "Insider Gaming",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "900df1f46e4e6cb5e03d7141",
       "title": "GTA 6'da Jason ve Mandy'nin geçmişi olabileceği iddia ediliyor",

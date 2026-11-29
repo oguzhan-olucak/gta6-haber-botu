@@ -1,86 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-11-29T10:43:03Z",
-  "last_successful_fetch_at": "2026-11-29T10:43:03Z",
+  "last_run_at": "2026-11-29T18:54:20Z",
+  "last_successful_fetch_at": "2026-11-29T18:54:20Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "fc56de4776f92ad49217bdd7": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "b2e567751eef7ecc92b94c0a": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "28ec737e11c53246982dc95b": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "84101fa12aa47664847257a8": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "7475be574f91a5fa3854c703": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "ca392685f92ab00347809cd3": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "88963373e5e01fb52c060773": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "25c11121010d19410bb5eac0": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "6e7ca43f8f119994354a4454": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "30cc19c3f982e7d5ab8178b0": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "b1e47b352a1539a956885a1e": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "26403784d67f71243ee4dfd1": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "fe02607de0ef60c9c86abec6": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "29df9d6d7314082230fddd8d": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "0cd20c79919e90a33085ef68": {
-      "first_seen": "2026-11-19T10:46:54Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
     "dc91e220b7493414768a0ae1": {
       "first_seen": "2026-11-19T19:12:11Z",
       "status": "HELD",
@@ -3300,6 +3225,21 @@
       "first_seen": "2026-11-29T02:22:13Z",
       "status": "USED",
       "source": "vgc"
+    },
+    "f2618e99d5765e1aed375a2f": {
+      "first_seen": "2026-11-29T18:54:20Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "ba9a1bb5a0915442da24b485": {
+      "first_seen": "2026-11-29T18:54:20Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "5e647b39bfe9be8b2c9c51de": {
+      "first_seen": "2026-11-29T18:54:20Z",
+      "status": "NEW",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
@@ -3311,10 +3251,11 @@
     "2026-11-20T18",
     "2026-11-22T06",
     "2026-11-24T06",
-    "2026-11-24T18"
+    "2026-11-24T18",
+    "2026-11-29T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-11-29T10:43:03Z",
+    "GEMINI_MODEL": "2026-11-29T18:54:20Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -3323,78 +3264,78 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z",
+      "checked_at": "2026-11-29T18:54:20Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
       "entries": 27,
-      "relevant": 20,
+      "relevant": 18,
       "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 5,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 4,
       "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 44,
-      "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "relevant": 41,
+      "new": 1,
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 14,
-      "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "new": 2,
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 5,
+      "relevant": 4,
       "new": 0,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-11-29T10:43:03Z"
+      "checked_at": "2026-11-29T18:54:20Z"
     }
   },
   "run_log": [
@@ -4298,282 +4239,29 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-11-29T18:54:20Z",
+      "sources_ok": 9,
+      "new_items": 3,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "61e597f8a96aaf324b0b86d3": {
-      "item": {
-        "id": "61e597f8a96aaf324b0b86d3",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 President’s Bunker questline walkthrough: All Locations, Codes, Puzzles and Rewards",
-        "url": "https://videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards",
-        "summary": "How to complete the President's Bunker mission in GTA 6",
-        "published_at": "2026-11-27T13:50:40Z",
-        "content_hash": "1f62f59e9eaf5ccd8083ac92",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "61e597f8a96aaf324b0b86d3",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-President-Bunker-mission-3.jpg"
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "fda3f862115d4e4cb2835438": {
-      "item": {
-        "id": "fda3f862115d4e4cb2835438",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Sneakthief Trophy & Achievement Walkthrough in GTA 6—How to Rob Stores Without Being Detected",
-        "url": "https://insider-gaming.com/sneakthief-walkthrough-gta-6",
-        "summary": "Trying to do the Sneakthief trophy and achievement might seem impossible in GTA 6, but you're likely missing one crucial part of the puzzle. The post Sneakthief Trophy & Achievement Walkthrough in GTA 6—How to Rob Stores Without Being Detected appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T13:40:22Z",
-        "content_hash": "2fc1acdcd52580458aa68ad0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fda3f862115d4e4cb2835438",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "fa8bfde33d9ae96ec7801a89": {
-      "item": {
-        "id": "fa8bfde33d9ae96ec7801a89",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Catch Me If You Can Walkthrough in GTA 6—Trophy & Achievement Location & Solution, Explained",
-        "url": "https://insider-gaming.com/catch-me-if-you-can-trophy-gta-6",
-        "summary": "One of the many trophies in GTA 6 is the 'Catch Me If You Can' trophy and achievement, and this guide has a full walkthrough. The post Catch Me If You Can Walkthrough in GTA 6—Trophy & Achievement Location & Solution, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T13:06:04Z",
-        "content_hash": "49894650da2da248f268a584",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fa8bfde33d9ae96ec7801a89",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "10b4f0d405516e8fe94bfc70": {
-      "item": {
-        "id": "10b4f0d405516e8fe94bfc70",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Former Gran Turismo World Series Competitor Helped Tune GTA 6 Car Physics",
-        "url": "https://ign.com/articles/former-gran-turismo-world-series-competitor-helped-tune-gta-6-car-physics",
-        "summary": "A former Gran Turismo World Series competitor helped Rockstar tune GTA 6's car physics.",
-        "published_at": "2026-11-27T12:34:14Z",
-        "content_hash": "82dba5250de1b22d14053c81",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "10b4f0d405516e8fe94bfc70",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg"
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "c90149dd3e3cb44d4beb4807": {
-      "item": {
-        "id": "c90149dd3e3cb44d4beb4807",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Should you participate or not as the pool boy in GTA 6?",
-        "url": "https://gamesradar.com/games/grand-theft-auto/all-pool-boy-choices-in-the-gta-6-safe-word-mission",
-        "summary": "Should you participate as the pool boy in GTA 6?",
-        "published_at": "2026-11-27T12:27:14Z",
-        "content_hash": "4e27da1a13f7a1ed38ed4539",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "c90149dd3e3cb44d4beb4807",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/3D98L9ZNXVa5uWhhxhrnqW-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "15468ed6c853beb69376153d": {
-      "item": {
-        "id": "15468ed6c853beb69376153d",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 multiplayer reportedly running on PC as unofficial ports near completion",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion-but-its-certainly-no-grand-theft-auto-online",
-        "summary": "There are apparently mods now, too",
-        "published_at": "2026-11-27T11:53:08Z",
-        "content_hash": "29466f9ddcd070e58d315dbf",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "15468ed6c853beb69376153d",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "49991341941f580d14f5ea8d": {
-      "item": {
-        "id": "49991341941f580d14f5ea8d",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Despite Take-Two Takedown, Vibecoding Teen Behind Nuked GTA 6 PC Port Project 'Leonida' Vows to Continue",
-        "url": "https://ign.com/articles/despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-to-continue",
-        "summary": "The 15-year-old vibecoder behind a GTA 6 PC port project Take-Two recently shut down has vowed to continue their work despite the potential for further action from the company.",
-        "published_at": "2026-11-27T11:51:13Z",
-        "content_hash": "1a9d6271a985cbf2d1d90153",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "49991341941f580d14f5ea8d",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/27/gtavi-35-1795780213314.jpg"
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "41a33bcefbef93070e8d404b": {
-      "item": {
-        "id": "41a33bcefbef93070e8d404b",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Where To Find Nagasaki Hung Carbon RS In GTA 6—Fastest Motorcycles Location & Stats",
-        "url": "https://insider-gaming.com/nagasaki-hung-carbon-rs-gta-6",
-        "summary": "Here’s where to find the Nagasaki Hung Carbon RS in Grand Theft Auto 6, as well as a detailed look at the motorcycle’s stats. The post Where To Find Nagasaki Hung Carbon RS In GTA 6—Fastest Motorcycles Location & Stats appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T11:46:46Z",
-        "content_hash": "8ee98be557912e08736e7d66",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "41a33bcefbef93070e8d404b",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "17f36ff125de08b3b363dd73": {
-      "item": {
-        "id": "17f36ff125de08b3b363dd73",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Where To Find Nagasaki Smokescreen Carbon RS In GTA 6—Fastest Motorcycles Location & Stats",
-        "url": "https://insider-gaming.com/nagasaki-smokescreen-carbon-rs-gta-6",
-        "summary": "Here’s where to find the Nagasaki Smokescreen Carbon RS in Grand Theft Auto 6, as well as a detailed look at the motorcycle’s stats. The post Where To Find Nagasaki Smokescreen Carbon RS In GTA 6—Fastest Motorcycles Location & Stats appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T11:37:15Z",
-        "content_hash": "bc294d6620213614191bc090",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "17f36ff125de08b3b363dd73",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "34ecbfdc0469f27421385e7a": {
-      "item": {
-        "id": "34ecbfdc0469f27421385e7a",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different",
-        "url": "https://eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-        "summary": "If you've played the first 20 minutes or so of Grand Theft Auto 6 , you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch. Read more",
-        "published_at": "2026-11-27T11:31:00Z",
-        "content_hash": "3179d135d46a94b38b767443",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "34ecbfdc0469f27421385e7a",
-        "image_url": "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "0155d5c3dae44e13586ca912": {
-      "item": {
-        "id": "0155d5c3dae44e13586ca912",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Where To Find Principe Emilio’s Lectro In GTA 6—Fastest Motorcycles Location & Stats",
-        "url": "https://insider-gaming.com/principe-emilios-lectro-gta-6",
-        "summary": "Here’s where to find the Principe Emilio's Lectro in Grand Theft Auto 6, as well as a detailed look at the motorcycle’s stats. The post Where To Find Principe Emilio’s Lectro In GTA 6—Fastest Motorcycles Location & Stats appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T11:25:48Z",
-        "content_hash": "cd102451469db7cfef0f28d1",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0155d5c3dae44e13586ca912",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "40a4b3b4c875a72c8b8c87f6": {
-      "item": {
-        "id": "40a4b3b4c875a72c8b8c87f6",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Where To Find Principe Burnished Alvino In GTA 6—Fastest Motorcycles Location & Stats",
-        "url": "https://insider-gaming.com/principe-burnished-alvino-gta-6",
-        "summary": "Here's where to find the Principe Burnished Alvino in Grand Theft Auto 6, as well as a detailed look at the motorcycle's stats. The post Where To Find Principe Burnished Alvino In GTA 6—Fastest Motorcycles Location & Stats appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T10:57:17Z",
-        "content_hash": "9e829f444cd7eafcfe33b152",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "40a4b3b4c875a72c8b8c87f6",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
-    "e4ba00e7acc2ed3728dacc8c": {
-      "item": {
-        "id": "e4ba00e7acc2ed3728dacc8c",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "All the GTA 6 stat boost missions we've found",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions",
-        "summary": "All the GTA 6 stat boost missions we've found",
-        "published_at": "2026-11-27T10:55:53Z",
-        "content_hash": "22c00bc40349956fd3428066",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "e4ba00e7acc2ed3728dacc8c",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fKmh2mWfQSVESSE9bPK88d-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T14:04:20Z",
-      "needs_eval": false
-    },
     "69a64b71d4876e64348a212c": {
       "item": {
         "id": "69a64b71d4876e64348a212c",
@@ -4654,384 +4342,6 @@
         "via": "rss",
         "raw_id": "536918fb3a4ca19cb97cf657",
         "image_url": "https://assets-prd.ignimgs.com/2026/11/27/ps5dualsenseedgegta-1795807155102.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "52b92a58a2577d979c3c57e1": {
-      "item": {
-        "id": "52b92a58a2577d979c3c57e1",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "25 things you probably missed in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-things-you-missed",
-        "summary": "There are plenty of extra controls and hidden mechanics in GTA 6 that aren't made clear, so let us bring you up to speed",
-        "published_at": "2026-11-27T18:12:39Z",
-        "content_hash": "f60dd1fc2ea2b80352f66854",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "52b92a58a2577d979c3c57e1",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/nxLvhBZtowFAorye2uwEk7-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "0ab9650ce9057e661676f4d4": {
-      "item": {
-        "id": "0ab9650ce9057e661676f4d4",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 Lucia actor \"dedicated almost a decade\" to bringing Rockstar's new protagonist to life",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-dedicated-almost-a-decade-to-bringing-rockstars-new-protagonist-to-life-and-its-been-a-whirlwind-for-her-since-launch",
-        "summary": "\"I am beyond grateful\"",
-        "published_at": "2026-11-27T17:36:04Z",
-        "content_hash": "f3a87128809bc237a787897f",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0ab9650ce9057e661676f4d4",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/7GKLvfHyNh9cXxWFVLB7Zg-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "071fdc2785769dd04da62f19": {
-      "item": {
-        "id": "071fdc2785769dd04da62f19",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "GTA 6 Black Friday Sale—Where is the Best Place to Buy GTA 6 on Black Friday?",
-        "url": "https://insider-gaming.com/gta-6-black-friday-guide",
-        "summary": "Where is the best place to buy GTA 6 for the PS5 and Xbox this Black Friday? We have you covered in this simple guide. The post GTA 6 Black Friday Sale—Where is the Best Place to Buy GTA 6 on Black Friday? appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T17:30:45Z",
-        "content_hash": "713fd4895952aa2feea60389",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "071fdc2785769dd04da62f19",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "f98c2144f0079793f20f82f8": {
-      "item": {
-        "id": "f98c2144f0079793f20f82f8",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Lucia Topless Glitch Method in GTA 6, Explained",
-        "url": "https://insider-gaming.com/lucia-topless-glitch-gta-6",
-        "summary": "The Lucia naked glitch was found early on in the game, and despite Rockstar's efforts to patch it, there's always a new method. The post Lucia Topless Glitch Method in GTA 6, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T17:25:34Z",
-        "content_hash": "06660a2ebbcdb6b634a2e49e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f98c2144f0079793f20f82f8",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": true
-    },
-    "bb339319e0185369b7566b2f": {
-      "item": {
-        "id": "bb339319e0185369b7566b2f",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 sales estimates place it as the 13th best-selling game ever",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-sales-estimates-place-it-above-cyberpunk-2077-the-sims-and-the-first-pokemon-games-as-the-13th-best-selling-game-ever",
-        "summary": "53 million puts it above any Call of Duty game",
-        "published_at": "2026-11-27T17:17:46Z",
-        "content_hash": "d7d395f9e77d8eae40ee456a",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "bb339319e0185369b7566b2f",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "a9d4fdf9df7e3adac5eb82b4": {
-      "item": {
-        "id": "a9d4fdf9df7e3adac5eb82b4",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Our favorite GTA 6 outfits and where to find them",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-outfits",
-        "summary": "From the coolest couples tattoos to the best of Lucia's hair in GTA 6, these are our fave fits",
-        "published_at": "2026-11-27T16:51:52Z",
-        "content_hash": "9eb28879e70df1110974863e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a9d4fdf9df7e3adac5eb82b4",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/gPho4jnYWvKd4Ztu7Gaa7Y-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "967e3b8587cc785f9ffc1b9f": {
-      "item": {
-        "id": "967e3b8587cc785f9ffc1b9f",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Ex-Rockstar dev says GTA 6 looks \"almost flawless\" but loses to Red Dead Redemption 2 in a few areas",
-        "url": "https://gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas",
-        "summary": "The natural world is just that much livelier",
-        "published_at": "2026-11-27T16:46:01Z",
-        "content_hash": "f5ae6de540f2fffa1115b38c",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "967e3b8587cc785f9ffc1b9f",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/q8PPr4fKcHqMKZAYVAEbX7-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "10ef732f34719e91ebf38347": {
-      "item": {
-        "id": "10ef732f34719e91ebf38347",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "All 11 GTA 6 meditation spots and where to find them",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots",
-        "summary": "Finding meditation spots in GTA 6 will give you a permanent Focus boost",
-        "published_at": "2026-11-27T16:33:08Z",
-        "content_hash": "baf2108a8e861ec8a8fb5a1d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "10ef732f34719e91ebf38347",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/c65cfk95Vcc6eGXEWCtAK7-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "0b365aefd0f3036fb49e5e81": {
-      "item": {
-        "id": "0b365aefd0f3036fb49e5e81",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 dev defends Rockstar after vote against union deal, says it's \"best place I've ever worked\"",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-dev-defends-rockstar-after-landslide-vote-against-union-deal-says-its-the-best-place-ive-ever-worked-and-it-was-endlessly-frustrating-to-see-people-imply-otherwise",
-        "summary": "\"I never worked a minute of overtime that wasn't purely my own decision\"",
-        "published_at": "2026-11-27T16:02:13Z",
-        "content_hash": "8e914a033caa42b6c6db0ca3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0b365aefd0f3036fb49e5e81",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/3N4MyTKS7pQQDuVc3tDDoh-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "b8b0ad613c3bd42b1a027882": {
-      "item": {
-        "id": "b8b0ad613c3bd42b1a027882",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "I Tried to Get Six Stars in GTA 6 With Just One Bullet and Broke the Game",
-        "url": "https://ign.com/articles/i-tried-to-get-six-stars-in-gta-6-with-just-one-bullet-and-broke-the-game",
-        "summary": "We tried to get six stars in GTA 6 by firing just one bullet and broke the game.",
-        "published_at": "2026-11-27T16:00:00Z",
-        "content_hash": "72a8d0774ac0a10bf75c87af",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "b8b0ad613c3bd42b1a027882",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/27/one-bullet-blog-1795788586117.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "9ab52110389068cbf6dc1582": {
-      "item": {
-        "id": "9ab52110389068cbf6dc1582",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Forget Vice City – I wish GTA 6 had let me spend the entire game as a Key Lento himbo",
-        "url": "https://gamesradar.com/games/grand-theft-auto/forget-vice-city-i-wish-gta-6-had-let-me-spend-the-entire-game-as-a-key-lento-himbo",
-        "summary": "We had a good thing, Jason",
-        "published_at": "2026-11-27T16:00:00Z",
-        "content_hash": "f5377d9dc9d6f27c71544c8a",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "9ab52110389068cbf6dc1582",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "66ad04facd1fdc58bb778ce5": {
-      "item": {
-        "id": "66ad04facd1fdc58bb778ce5",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "On Top of Everything Else, GTA 6 Is a Solid Stealth Sandbox",
-        "url": "https://ign.com/articles/on-top-of-everything-else-gta-6-is-a-solid-stealth-sandbox",
-        "summary": "I came to GTA 6 for its wild car chases and explosive shootouts, but its the really solid stealth that has me hooked.",
-        "published_at": "2026-11-27T15:00:00Z",
-        "content_hash": "2802bd8549932b5b10884ff9",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "66ad04facd1fdc58bb778ce5",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-lucia-stealth-1795690930066.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "502e007cbcb845d342f694c1": {
-      "item": {
-        "id": "502e007cbcb845d342f694c1",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to unlock Hurricanes in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-hurricane",
-        "summary": "Freddie Gibbs' apocalypse bunker is what will unlock Hurricanes for the first time in GTA 6",
-        "published_at": "2026-11-27T14:52:32Z",
-        "content_hash": "24804bbb992007817f6a6202",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "502e007cbcb845d342f694c1",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/U8KtjmiHdZ8dytkWoQSoBU-1920-80.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "235a9dfaf4e4ad5088e677fd": {
-      "item": {
-        "id": "235a9dfaf4e4ad5088e677fd",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game",
-        "url": "https://eurogamer.net/gta-6-cinematic-camera-hidden-gem",
-        "summary": "Spoilers for Chapter 1-3 of GTA 6 follow. Read more",
-        "published_at": "2026-11-27T14:43:00Z",
-        "content_hash": "6570964bce4e30642173befd",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "235a9dfaf4e4ad5088e677fd",
-        "image_url": "https://assetsio.gnwcdn.com/Lucia-drive.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "d22c12b37e7d0612f7ab09b8": {
-      "item": {
-        "id": "d22c12b37e7d0612f7ab09b8",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "Podcast: GTA 6 smashed records, but will other games benefit?",
-        "url": "https://videogameschronicle.com/blog/podcast/podcast-gta-6-smashed-records-but-will-other-games-benefit",
-        "summary": "Plus: Rez turns 25 and Sonic music is back up for debate",
-        "published_at": "2026-11-27T14:15:44Z",
-        "content_hash": "3b302e547c45b8fb32dde910",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "d22c12b37e7d0612f7ab09b8",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/pod-198-thumb.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "cc0765add07ddd1f82ead079": {
-      "item": {
-        "id": "cc0765add07ddd1f82ead079",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Hell Mission Guide: How to get a permanent health boost",
-        "url": "https://videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost",
-        "summary": "Go to hell and get this health upgrade in GTA 6",
-        "published_at": "2026-11-27T14:07:57Z",
-        "content_hash": "3951a7e398d2a596f88ac045",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "cc0765add07ddd1f82ead079",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-hell-permanent-health-upgrade-4.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "418ef87c675ffb7b65f0f72a": {
-      "item": {
-        "id": "418ef87c675ffb7b65f0f72a",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Losing Six Stars in GTA 6 Is Meant to Be Impossible, but Players Are Trying Everything From Interdimensional Portals to Hidden Bunkers",
-        "url": "https://ign.com/articles/losing-six-stars-in-gta-6",
-        "summary": "Losing six stars in GTA 6 is meant to be impossible, but players are trying everything from interdimensional portals to hidden bunkers to escape the cops.",
-        "published_at": "2026-11-27T14:01:09Z",
-        "content_hash": "ef5e0c13fa7ef4d2b5db3deb",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "418ef87c675ffb7b65f0f72a",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/27/gtavi-37-1795788130773.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "69d31b4d46d28d080f10618a": {
-      "item": {
-        "id": "69d31b4d46d28d080f10618a",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "I got eaten by a gator in GTA 6 because I exploded too many motorbikes to make a clean getaway",
-        "url": "https://gamesradar.com/games/grand-theft-auto/i-got-eaten-by-a-gator-in-gta-6-because-i-exploded-too-many-motorbikes-to-make-a-clean-getaway",
-        "summary": "Ah yes, the Florida experience",
-        "published_at": "2026-11-27T14:00:00Z",
-        "content_hash": "16f8051917ef45b6e4aff5e1",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "69d31b4d46d28d080f10618a",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/t3XyQ2pSrC2inpvMbBDgdW-1920-80.jpg"
       },
       "first_seen": "2026-11-27T22:39:34Z",
       "needs_eval": false
@@ -5266,9 +4576,51 @@
       },
       "first_seen": "2026-11-28T21:07:28Z",
       "needs_eval": false
+    },
+    "ba9a1bb5a0915442da24b485": {
+      "item": {
+        "id": "ba9a1bb5a0915442da24b485",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Cyber Monday GTA 6 deals LIVE: Here's how to save money on the game, controllers, headsets, and more",
+        "url": "https://gamesradar.com/live/news/cyber-monday-gta-6-deals-live",
+        "summary": "I'm keeping track of all the best Cyber Monday GTA 6 deals, from game discounts to controllers, headsets, chairs, and more.",
+        "published_at": "2026-11-29T12:47:55Z",
+        "content_hash": "8be7e605c16bab92618ff8c4",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ba9a1bb5a0915442da24b485",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/6oBnNBkz9YMDRCKoZduk6X-1920-80.jpg"
+      },
+      "first_seen": "2026-11-29T18:54:20Z",
+      "needs_eval": true
+    },
+    "5e647b39bfe9be8b2c9c51de": {
+      "item": {
+        "id": "5e647b39bfe9be8b2c9c51de",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6",
+        "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic",
+        "summary": "\"We can get a higher-fidelity experience because of this\"",
+        "published_at": "2026-11-29T11:03:25Z",
+        "content_hash": "1748715f306de920c89f5a32",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "5e647b39bfe9be8b2c9c51de",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/GrtqtSun9vQVcmcsb63nDh-1920-80.jpg"
+      },
+      "first_seen": "2026-11-29T18:54:20Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-11-29T10:43:03Z",
+  "persisted_at": "2026-11-29T18:54:20Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

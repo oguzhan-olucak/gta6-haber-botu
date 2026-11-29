@@ -2644,7 +2644,7 @@
         "e149f10aed87c29bddea99e0",
         "ffb6deeed4598284619f0b6c"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -2919,6 +2919,90 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-11-28T21:07:28Z",
       "message_id": 39
+    },
+    {
+      "content_id": "7389b57c473994ac6370ac7d",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "VGC, GTA 6 İle İlgili Bir Görev Rehberi Başlığı Paylaştı",
+      "summary_tr": "Video Games Chronicle tarafından GTA 6'da yer aldığı iddia edilen 'Another Life' görevine dair bir rehber başlığı paylaşıldı. Kaynakta herhangi bir ayrıntı verilmediği için konunun doğruluğu ve içeriği belirsizliğini koruyor.",
+      "title_en": "VGC Shares a Mission Guide Headline Concerning GTA 6",
+      "summary_en": "A guide headline referencing a mission titled 'Another Life' in GTA 6 was published by Video Games Chronicle. As no concrete details are provided in the source, the authenticity and nature of the content remain unclear.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/guide/gta-6-another-life-walkthrough": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/guide/gta-6-another-life-walkthrough"
+      ],
+      "source_titles": [
+        "GTA 6 Another Life walkthrough"
+      ],
+      "content_hashes": [
+        "65af347b54cff45dca6b3938"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Model needs_review=true döndürdü",
+      "created_at": "2026-11-29T02:22:13Z"
+    },
+    {
+      "content_id": "cb9b0752fb3f6a4ddcdaed87",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6 Ocean Beach bölümü için yol haritası yayınlandı",
+      "summary_tr": "Video Games Chronicle sitesinde, GTA 6’nın Ocean Beach bölümü için bir walkthrough yayınlandığı bildiriliyor. Yazıda, bölümü tamamlamak için izlenebilecek adımlar ve ipuçları yer alıyor. Ancak içeriğin doğruluğu ve resmi onayı belirtilmemiş.",
+      "title_en": "Walkthrough for GTA 6 Ocean Beach released",
+      "summary_en": "Video Games Chronicle reports that a walkthrough for GTA 6's Ocean Beach area has been published. The article provides step‑by‑step instructions and tips for completing the section. No official confirmation of the content's accuracy is provided.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough"
+      ],
+      "source_titles": [
+        "GTA 6 Ocean Beach walkthrough"
+      ],
+      "content_hashes": [
+        "5954a66ddd77c74ba1bd18c8"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-6-ocean-beach-mission-walkthrough-7.jpg",
+      "image_credit": "Video Games Chronicle",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-11-29T02:22:13Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-11-29T02:22:13Z",
+      "message_id": 40
     }
   ]
 }

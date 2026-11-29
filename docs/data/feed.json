@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-11-28T21:07:28Z",
-    "last_run_at": "2026-11-28T21:07:28Z",
-    "last_successful_fetch_at": "2026-11-28T21:07:28Z",
+    "generated_at": "2026-11-29T02:22:13Z",
+    "last_run_at": "2026-11-29T02:22:13Z",
+    "last_successful_fetch_at": "2026-11-29T02:22:13Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 38,
+    "verified_total": 39,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 33,
+        "entries": 31,
         "relevant": 21,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 7,
+        "entries": 6,
         "relevant": 2,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 4,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 44,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 14,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 8,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "relevant": 9,
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 7,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "relevant": 6,
+        "checked_at": "2026-11-29T02:22:13Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-28T21:07:28Z"
+        "checked_at": "2026-11-29T02:22:13Z"
       }
     ]
   },
   "hero_id": "900df1f46e4e6cb5e03d7141",
   "featured_ids": [
-    "7610287a26eaadbf9641133b",
-    "20e4e211fcb289ef61ddb237"
+    "20e4e211fcb289ef61ddb237",
+    "c84424d4501ca8bdebf39637"
   ],
   "items": [
+    {
+      "id": "cb9b0752fb3f6a4ddcdaed87",
+      "title": "GTA 6 Ocean Beach bölümü için yol haritası yayınlandı",
+      "summary": "Video Games Chronicle sitesinde, GTA 6’nın Ocean Beach bölümü için bir walkthrough yayınlandığı bildiriliyor. Yazıda, bölümü tamamlamak için izlenebilecek adımlar ve ipuçları yer alıyor. Ancak içeriğin doğruluğu ve resmi onayı belirtilmemiş.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-11-29T02:22:13Z",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/40",
+      "reactions_total": null,
+      "location_id": "vice_city",
+      "region": "Vice City",
+      "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-ocean-beach-mission-walkthrough-7.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "Walkthrough for GTA 6 Ocean Beach released",
+      "summary_en": "Video Games Chronicle reports that a walkthrough for GTA 6's Ocean Beach area has been published. The article provides step‑by‑step instructions and tips for completing the section. No official confirmation of the content's accuracy is provided."
+    },
     {
       "id": "1708d1f73f43b46f92737bff",
       "title": "GTA 6'da Pegassi Gold Rush Tempesta ve Gold Pegassi Lustrous Toros Araçlarının Nerede Bulunabileceği",

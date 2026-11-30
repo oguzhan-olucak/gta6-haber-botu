@@ -3073,7 +3073,7 @@
       "content_hashes": [
         "030479ceb410c1db868aca43"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -3117,7 +3117,7 @@
       "content_hashes": [
         "5b40d8616fb8ae374336312c"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -3219,6 +3219,60 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-11-30T10:02:06Z",
       "message_id": 44
+    },
+    {
+      "content_id": "824c1dcd09a4ef78adf28909",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6: The Album, Billboard 200'de bir numara oldu",
+      "summary_tr": "Video Games Chronicle, GamesRadar+ ve Eurogamer gibi birkaç medya kuruluşuna göre GTA 6: The Album, Billboard 200 listesinde bir numaraya yükselmiş ve video oyunu soundtrack'leri arasında bu başarıyı ilk kez elde etmiş. Albümün 34 parçalık standart versiyonu ve birkaç gün sonra çıkan 57 parçalık Deluxe Edition'ı da bu başarıya eşlik ettiği bildiriliyor.",
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "3 bağımsız yayın: Eurogamer, GamesRadar+, Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20": "Video Games Chronicle",
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection": "GamesRadar+",
+        "https://eurogamer.net/gta6-album-breaking-records-billboard": "Eurogamer"
+      },
+      "source_strength": 80,
+      "editorial_priority": 90,
+      "publish_reason": "3 bağımsız yayın: Eurogamer, GamesRadar+, Video Games Chronicle",
+      "independent_origins": [
+        "eurogamer",
+        "future_plc",
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20",
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection",
+        "https://eurogamer.net/gta6-album-breaking-records-billboard"
+      ],
+      "source_titles": [
+        "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+        "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
+        "GTA 6 soundtrack becomes first video game album to ever top Billboard 200"
+      ],
+      "content_hashes": [
+        "25f8c26bce3aae514f4f283a",
+        "44fe816618c97abbcbe8dd88",
+        "cbe90976ab62058c4a523600"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://www.videogameschronicle.com/files/2026/09/gta-6-album.jpg",
+      "image_credit": "Video Games Chronicle",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-11-30T23:19:26Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-11-30T23:19:26Z",
+      "message_id": 45
     }
   ]
 }

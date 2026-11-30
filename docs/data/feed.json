@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-11-30T10:02:06Z",
-    "last_run_at": "2026-11-30T10:02:06Z",
-    "last_successful_fetch_at": "2026-11-30T10:02:06Z",
+    "generated_at": "2026-11-30T23:19:26Z",
+    "last_run_at": "2026-11-30T23:19:26Z",
+    "last_successful_fetch_at": "2026-11-30T23:19:26Z",
     "active_sources": 11,
-    "sources_ok_last_run": 7,
-    "verified_total": 43,
+    "sources_ok_last_run": 9,
+    "verified_total": 44,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
-        "state": "error",
-        "entries": 0,
-        "relevant": 0,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "state": "ok",
+        "entries": 34,
+        "relevant": 23,
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "error",
-        "entries": 0,
-        "relevant": 0,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "state": "ok",
+        "entries": 5,
+        "relevant": 2,
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 6,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "relevant": 9,
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 42,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "relevant": 35,
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 13,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 9,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "relevant": 7,
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 3,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "relevant": 2,
+        "checked_at": "2026-11-30T23:19:26Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,54 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T10:02:06Z"
+        "checked_at": "2026-11-30T23:19:26Z"
       }
     ]
   },
-  "hero_id": "900df1f46e4e6cb5e03d7141",
+  "hero_id": "824c1dcd09a4ef78adf28909",
   "featured_ids": [
     "5f6233131852f42ae66171bf",
-    "1708d1f73f43b46f92737bff"
+    "cb9b0752fb3f6a4ddcdaed87"
   ],
   "items": [
+    {
+      "id": "824c1dcd09a4ef78adf28909",
+      "title": "GTA 6: The Album, Billboard 200'de bir numara oldu",
+      "summary": "Video Games Chronicle, GamesRadar+ ve Eurogamer gibi birkaç medya kuruluşuna göre GTA 6: The Album, Billboard 200 listesinde bir numaraya yükselmiş ve video oyunu soundtrack'leri arasında bu başarıyı ilk kez elde etmiş. Albümün 34 parçalık standart versiyonu ve birkaç gün sonra çıkan 57 parçalık Deluxe Edition'ı da bu başarıya eşlik ettiği bildiriliyor.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-11-30T23:19:26Z",
+      "why_this_label": "3 bağımsız yayın: Eurogamer, GamesRadar+, Video Games Chronicle",
+      "source_strength": 80,
+      "editorial_priority": 90,
+      "independent_origins": 3,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection"
+        },
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/gta6-album-breaking-records-billboard"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/45",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://www.videogameschronicle.com/files/2026/09/gta-6-album.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "5f6233131852f42ae66171bf",
       "title": "Red Dead Redemption 2, Steam'de eşsiz eşzamanlı oyuncu rekoru kırdı",

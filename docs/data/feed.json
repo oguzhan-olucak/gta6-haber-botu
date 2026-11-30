@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-11-29T18:54:20Z",
-    "last_run_at": "2026-11-29T18:54:20Z",
-    "last_successful_fetch_at": "2026-11-29T18:54:20Z",
+    "generated_at": "2026-11-30T01:15:38Z",
+    "last_run_at": "2026-11-30T01:15:38Z",
+    "last_successful_fetch_at": "2026-11-30T01:15:38Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 41,
+    "verified_total": 42,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 27,
         "relevant": 18,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 5,
         "relevant": 2,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 4,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "relevant": 5,
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 41,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 14,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 9,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 4,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "relevant": 3,
+        "checked_at": "2026-11-30T01:15:38Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-29T18:54:20Z"
+        "checked_at": "2026-11-30T01:15:38Z"
       }
     ]
   },
   "hero_id": "900df1f46e4e6cb5e03d7141",
   "featured_ids": [
-    "20e4e211fcb289ef61ddb237",
-    "1708d1f73f43b46f92737bff"
+    "1708d1f73f43b46f92737bff",
+    "cb9b0752fb3f6a4ddcdaed87"
   ],
   "items": [
+    {
+      "id": "98183ceb21eeaf7baf1397be",
+      "title": "Red Dead Redemption 2, Steam’de yeni oyuncu zirvesine ulaştı; GTA 6 PC portu bekleniyor",
+      "summary": "Red Dead Redemption 2, Steam platformunda yeni bir oyuncu sayısı zirvesine ulaşmış. Bu gelişme, Rockstar Games’in GTA 6’nın PC sürümünü duyurmasını bekleyen topluluk içinde heyecan yaratıyor. Ancak GTA 6 PC portu hakkında resmi bir açıklama bulunmadığı bildiriliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-11-30T01:15:38Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/43",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Red Dead Redemption 2 hits new Steam player peak as fans await GTA 6 PC port",
+      "summary_en": "Red Dead Redemption 2 has reached a new player peak on Steam. This development has sparked excitement among the community awaiting an announcement of a GTA 6 PC port from Rockstar Games. No official statement about a GTA 6 PC port has been reported."
+    },
     {
       "id": "f2618e99d5765e1aed375a2f",
       "title": "GTA 6’da Yüksek Çözünürlük Tasarımının Etkisi",

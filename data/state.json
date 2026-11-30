@@ -1,311 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-11-29T18:54:20Z",
-  "last_successful_fetch_at": "2026-11-29T18:54:20Z",
+  "last_run_at": "2026-11-30T01:15:38Z",
+  "last_successful_fetch_at": "2026-11-30T01:15:38Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "dc91e220b7493414768a0ae1": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "2c8b47e4ffc75098195bc120": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "512b004a5230320ede7ffa60": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "REJECTED",
-      "source": "pcgamer"
-    },
-    "77fb1d257efbbebfb50e6d55": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "9e5c6da42897bc58aaeaf854": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "01814b9cc61b1d975589feb8": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "f90e52dcdae256764b31da40": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "d7c37007c2694fdbfd903d37": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "7bac1dcc232d87e63466f5df": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "ecbcf3d9e1c29efb346f4eb9": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "2fd25f79758a41707612dc2c": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "b4a6ed13c4ff681439ca9669": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "53f50a2468a49aeb1e16b826": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "f87120bc308cdae05598411e": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "2782943ea1cbd0089fd69833": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "45ac084f290d46746fe8d712": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "72a303461ce1b566f16fcd0f": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "7be192b6d08076f8a40d373a": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "ee5baf63764c08a610ddcdf1": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "53b0abed405472c77857db8f": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "USED",
-      "source": "pcgamer"
-    },
-    "4de537e5c5851921ad58e0a1": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "545d9cb8827042467ecb89d3": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "4d878321c3024461439a6634": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "13af755fd66daddb80af1ea1": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "NEW",
-      "source": "vgc"
-    },
-    "d4bbff78777ecd4c0eb40e9f": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "3ccda4ba506415f37a748c39": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "30f059aab0c3ce8fb6aac84e": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "027a629019843f20f8f7e1bc": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "39ccab70b9cfada3691e0129": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "b6831f306123b49759fa6d29": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "ae1614a4d3edbb90028e3cc9": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "a7bf243c11f2bbfec2457a70": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "146bf1a23ab0c1607875debb": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "311ee8197016c5243dda75b8": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "f9689de10ee5d394fd9d1849": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "d370b37e9632e81b63598f00": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "009e09bb8a13e4e88d8b1b6a": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "bf6f2107934ec86805b314c8": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "345782dc977fe0bbaaef1207": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "eb32a579638e754d1e4f630f": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "REJECTED",
-      "source": "ign"
-    },
-    "7299192f91128d10804d221b": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "72615a33a782b8a66144e822": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "1c56133622c26a717a8d1811": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "df43103365e39d1ea5de2b86": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "d16f525d0cd9ca1fc76160cd": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "d53e2c7b2293964ceb551da8": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "fd86c3a1bc8f0c754d985937": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "77004e2d0ba3c75ba1439773": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "NEW",
-      "source": "eurogamer"
-    },
-    "d0c42876107fdcfb025c9b71": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "e91ea91a4e1de6d083c145bb": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "NEW",
-      "source": "gamesradar"
-    },
-    "8ec2536d01dd0884dcf86037": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "NEW",
-      "source": "ign"
-    },
-    "2c8af4c4a7c301249d18311b": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "NEW",
-      "source": "gamesradar"
-    },
-    "d7913ae549243ba4a8ad0157": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "b251e5f6dadae411a65dcb04": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "76c669f7e885368761121f9e": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "8702d4d0d9778d357c2e1248": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "d8680b1c8ad1b05441eed41a": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "ceffc47b2d675a7b404f771c": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "dccd0a20fc02dcdf27ed1e4b": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "ef8587880b4350837a272d8b": {
-      "first_seen": "2026-11-19T19:12:11Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
     "3bc99f0c0a0405206187fc8d": {
       "first_seen": "2026-11-20T01:22:13Z",
       "status": "HELD",
@@ -3138,12 +2838,12 @@
     },
     "6d84a6b09522bc8702a90c9f": {
       "first_seen": "2026-11-28T13:21:36Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "53736b62226143aea2992261": {
       "first_seen": "2026-11-28T13:21:36Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "3406b3f002bd1b5d778e2e0a": {
@@ -3178,7 +2878,7 @@
     },
     "3f814c46272124061643899f": {
       "first_seen": "2026-11-28T21:07:28Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "8978f1729f70ed0d39b62646": {
@@ -3240,6 +2940,21 @@
       "first_seen": "2026-11-29T18:54:20Z",
       "status": "NEW",
       "source": "gamesradar"
+    },
+    "98183ceb21eeaf7baf1397be": {
+      "first_seen": "2026-11-30T01:15:38Z",
+      "status": "USED",
+      "source": "ign"
+    },
+    "66f77ac0ecdecfec8d3c5e71": {
+      "first_seen": "2026-11-30T01:15:38Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "ca62f54e62199cae34be4b1d": {
+      "first_seen": "2026-11-30T01:15:38Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -3255,7 +2970,7 @@
     "2026-11-29T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-11-29T18:54:20Z",
+    "GEMINI_MODEL": "2026-11-30T01:15:38Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -3264,7 +2979,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-29T18:54:20Z",
+      "checked_at": "2026-11-30T01:15:38Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -3272,83 +2987,73 @@
       "entries": 27,
       "relevant": 18,
       "new": 0,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 5,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "relevant": 5,
+      "new": 2,
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 41,
-      "new": 1,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "new": 0,
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 14,
-      "new": 2,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "new": 0,
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "relevant": 3,
+      "new": 1,
+      "checked_at": "2026-11-30T01:15:38Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-11-29T18:54:20Z"
+      "checked_at": "2026-11-30T01:15:38Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-16T06:35:35Z",
-      "sources_ok": 11,
-      "new_items": 20,
-      "published": 0,
-      "gemini_calls": 1,
-      "error_classes": [
-        "AUTH_PERMISSION"
-      ]
-    },
     {
       "started_at": "2026-11-16T13:31:49Z",
       "sources_ok": 11,
@@ -4259,93 +3964,29 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-11-30T01:15:38Z",
+      "sources_ok": 9,
+      "new_items": 3,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "69a64b71d4876e64348a212c": {
-      "item": {
-        "id": "69a64b71d4876e64348a212c",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: All Unique Snapmatic Animal locations for Bret",
-        "url": "https://videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret",
-        "summary": "Every Snapmatic Unique Animal location that Bret asks you to hunt in Grand Theft Auto 6",
-        "published_at": "2026-11-27T20:05:07Z",
-        "content_hash": "62bf09ac51b2c4405badef63",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "69a64b71d4876e64348a212c",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Unique-Snapmatic-Animal-locations-for-Bret-7.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "bae8fed88ef905fa0a82e6ac": {
-      "item": {
-        "id": "bae8fed88ef905fa0a82e6ac",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Full Find Cars for Wyman mission walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough",
-        "summary": "All classic car locations for Wyman in Grand Theft Auto 6",
-        "published_at": "2026-11-27T19:45:19Z",
-        "content_hash": "edad6386c6552a051d84904b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "bae8fed88ef905fa0a82e6ac",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/Grand-Theft-Auto-VI_20261127171417.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "9b56e02377795b067a301b1e": {
-      "item": {
-        "id": "9b56e02377795b067a301b1e",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Will GTA 6 Get a Story DLC? GTA 6 DLC Plans, Explained",
-        "url": "https://insider-gaming.com/will-gta-6-get-story-dlc",
-        "summary": "It's been speculated that GTA 6 could be getting a story DLC sometime after release. The post Will GTA 6 Get a Story DLC? GTA 6 DLC Plans, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-11-27T19:34:00Z",
-        "content_hash": "7c9064ddcb53afa21bf1bbff",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "9b56e02377795b067a301b1e",
-        "image_url": ""
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
-    "536918fb3a4ca19cb97cf657": {
-      "item": {
-        "id": "536918fb3a4ca19cb97cf657",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-        "url": "https://ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-        "summary": "Worth it for Grand Theft Auto 6.",
-        "published_at": "2026-11-27T19:30:00Z",
-        "content_hash": "4391e68459f92b2fff869fc2",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "536918fb3a4ca19cb97cf657",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/27/ps5dualsenseedgegta-1795807155102.jpg"
-      },
-      "first_seen": "2026-11-27T22:39:34Z",
-      "needs_eval": false
-    },
     "6d84a6b09522bc8702a90c9f": {
       "item": {
         "id": "6d84a6b09522bc8702a90c9f",
@@ -4365,7 +4006,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg"
       },
       "first_seen": "2026-11-28T13:21:36Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "53736b62226143aea2992261": {
       "item": {
@@ -4386,7 +4027,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/11/27/raylos-black-friday-gaming-console-deals-cover-1795801485536.jpg"
       },
       "first_seen": "2026-11-28T13:21:36Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "3406b3f002bd1b5d778e2e0a": {
       "item": {
@@ -4428,7 +4069,7 @@
         "image_url": ""
       },
       "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "8978f1729f70ed0d39b62646": {
       "item": {
@@ -4556,27 +4197,6 @@
       "first_seen": "2026-11-28T21:07:28Z",
       "needs_eval": true
     },
-    "f803789e7f9fdb08ef19116f": {
-      "item": {
-        "id": "f803789e7f9fdb08ef19116f",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "Grand Theft Auto 6 complete walkthrough hub",
-        "url": "https://videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub",
-        "summary": "Everything you need to know to complete GTA 6",
-        "published_at": "2026-11-27T20:00:06Z",
-        "content_hash": "58d2376be12fa9cc260deda8",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f803789e7f9fdb08ef19116f",
-        "image_url": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg"
-      },
-      "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": false
-    },
     "ba9a1bb5a0915442da24b485": {
       "item": {
         "id": "ba9a1bb5a0915442da24b485",
@@ -4618,9 +4238,51 @@
       },
       "first_seen": "2026-11-29T18:54:20Z",
       "needs_eval": true
+    },
+    "66f77ac0ecdecfec8d3c5e71": {
+      "item": {
+        "id": "66f77ac0ecdecfec8d3c5e71",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How to Find the Gold Benefactor Gilded Dubsta in GTA 6—Blinged Up Vehicle Locations",
+        "url": "https://insider-gaming.com/how-to-find-the-gold-benefactor-gilded-dubsta-in-gta-6",
+        "summary": "A quick guide on how to find the Gold Benefactor Gilded Dubsta in GTA 6 for the Blinged Up challenge. The post How to Find the Gold Benefactor Gilded Dubsta in GTA 6—Blinged Up Vehicle Locations appeared first on Insider Gaming .",
+        "published_at": "2026-11-29T19:23:32Z",
+        "content_hash": "8a17ea749fd23934653f2090",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "66f77ac0ecdecfec8d3c5e71",
+        "image_url": ""
+      },
+      "first_seen": "2026-11-30T01:15:38Z",
+      "needs_eval": true
+    },
+    "ca62f54e62199cae34be4b1d": {
+      "item": {
+        "id": "ca62f54e62199cae34be4b1d",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6: The Album Is on Sale for as Low as $4.99 for Black Friday",
+        "url": "https://ign.com/articles/gta-6-the-album-on-sale-black-friday-2026",
+        "summary": "If you like the music in the game, check out these deals on the official GTA 6: The Album.",
+        "published_at": "2026-11-29T17:23:48Z",
+        "content_hash": "d7596eddb1cf145d589be33c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ca62f54e62199cae34be4b1d",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/29/gta-6-album-blogroll-1789651776943-1795972768549.png"
+      },
+      "first_seen": "2026-11-30T01:15:38Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-11-29T18:54:20Z",
+  "persisted_at": "2026-11-30T01:15:38Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

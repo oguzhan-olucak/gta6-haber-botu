@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-11-30T01:15:38Z",
-    "last_run_at": "2026-11-30T01:15:38Z",
-    "last_successful_fetch_at": "2026-11-30T01:15:38Z",
+    "generated_at": "2026-11-30T10:02:06Z",
+    "last_run_at": "2026-11-30T10:02:06Z",
+    "last_successful_fetch_at": "2026-11-30T10:02:06Z",
     "active_sources": 11,
-    "sources_ok_last_run": 9,
-    "verified_total": 42,
+    "sources_ok_last_run": 7,
+    "verified_total": 43,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 27,
-        "relevant": 18,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "state": "error",
+        "entries": 0,
+        "relevant": 0,
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 5,
-        "relevant": 2,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "state": "error",
+        "entries": 0,
+        "relevant": 0,
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 5,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "relevant": 6,
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 41,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "relevant": 42,
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 14,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "relevant": 13,
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 9,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 3,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "checked_at": "2026-11-30T10:02:06Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T01:15:38Z"
+        "checked_at": "2026-11-30T10:02:06Z"
       }
     ]
   },
   "hero_id": "900df1f46e4e6cb5e03d7141",
   "featured_ids": [
-    "1708d1f73f43b46f92737bff",
-    "cb9b0752fb3f6a4ddcdaed87"
+    "5f6233131852f42ae66171bf",
+    "1708d1f73f43b46f92737bff"
   ],
   "items": [
+    {
+      "id": "5f6233131852f42ae66171bf",
+      "title": "Red Dead Redemption 2, Steam'de eşsiz eşzamanlı oyuncu rekoru kırdı",
+      "summary": "Eurogamer, PC oyuncularının GTA 6'ya odaklandığını belirterek, Red Dead Redemption 2'nin Steam üzerindeki eşzamanlı oyuncu sayısının tüm zamanların en yüksek seviyesine ulaştığını bildiriyor. Bu artışın GTA 6 beklentileriyle ilişkili olduğu iddia ediliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-11-30T10:02:06Z",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/44",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "title_en": "Red Dead Redemption 2 Sets Record for Highest Concurrent Players on Steam",
+      "summary_en": "Eurogamer reports that while PC players focus on GTA 6, Red Dead Redemption 2 has reached its all‑time peak concurrent player count on Steam. The surge is said to be linked to anticipation for GTA 6."
+    },
     {
       "id": "98183ceb21eeaf7baf1397be",
       "title": "Red Dead Redemption 2, Steam’de yeni oyuncu zirvesine ulaştı; GTA 6 PC portu bekleniyor",

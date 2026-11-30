@@ -1,221 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-11-30T01:15:38Z",
-  "last_successful_fetch_at": "2026-11-30T01:15:38Z",
+  "last_run_at": "2026-11-30T10:02:06Z",
+  "last_successful_fetch_at": "2026-11-30T10:02:06Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "3bc99f0c0a0405206187fc8d": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "2a4e5d334ea70abd7034ba51": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "DUPLICATE",
-      "source": "pcgamer"
-    },
-    "c55589bea4b6be135d5ad168": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "c1b4fd0668f24a0b273b0304": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "809e32ac091c7c560d13f73d": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "5bdea17749ebed90d50e86e9": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "51d4b31c1ac91806e9d22f17": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "e4280bdf5b378431a6fafa0e": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "f75b2cffa30f0fc150c3a874": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "d193af451d277718f4956f76": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "4114d48c2ead8758ea05d75e": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "1683e2a1fa362fecfa85dd6a": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "88aabba298ecc1893c122b24": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "8cfbdc2bd5cbce76d70ea511": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "139ecd7d4f95421b6fe69d94": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "f64b00e7bc517da92f880f34": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "USED",
-      "source": "pcgamer"
-    },
-    "aea5736447b3cfa467ef774c": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "77c2671a861ba4722ce09786": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "4cd83e4b42e676e911f29769": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "c60f116180e54e723b1589ed": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "09b86bf51d462add46eeba80": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "5dcf4bc46ad15a76bb1f1458": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "b2d6595ab5b3e127a88eb89d": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "c8b2f8e4f9e1b4db3235dd77": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "7f4928debfb262e08e70ebc0": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "dddffd505e904405c9cdd1e4": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "93b68574507a6e4fb8a0d297": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "64fb6450ffc09d0fa0d05199": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "aaff632a8f7465411f6edafc": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "f8eecd073957fc97562b00bc": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "a9fedc79f6e3f6e3193d0d3e": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "504df80e600e86bae66960d4": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "03de3c3ae032c5e8c4449aca": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "496bfaf109d0f59b5b9b23c9": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "NEW",
-      "source": "ign"
-    },
-    "4770485d054b87b08353bc4b": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "acec4a0e4511f893186800cb": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "b81ece29f53ba90a307a2556": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "95c70f93b530fd1c02cc481d": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "NEW",
-      "source": "ign"
-    },
-    "8a49c4ebd8982e145ee34c28": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "0c7e35b0d2f0b8974a61b124": {
-      "first_seen": "2026-11-20T01:22:13Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "45b438145e960a99f74c7852": {
-      "first_seen": "2026-11-20T08:43:06Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "d7763f3df3d1f1d001efb592": {
-      "first_seen": "2026-11-20T08:43:06Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
     "5a6bbaa0b2ba5d8fd00e03f0": {
       "first_seen": "2026-11-20T17:19:49Z",
       "status": "USED",
@@ -2883,32 +2673,32 @@
     },
     "8978f1729f70ed0d39b62646": {
       "first_seen": "2026-11-28T21:07:28Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "93770fc7ca623cf8131d8e17": {
       "first_seen": "2026-11-28T21:07:28Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "4952b4331f81e103fa682f98": {
       "first_seen": "2026-11-28T21:07:28Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "aedbed16a205ab702f2d842d": {
       "first_seen": "2026-11-28T21:07:28Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "eaa521133035805f925db7c4": {
       "first_seen": "2026-11-28T21:07:28Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "2e752bd78708f1cf8062f941": {
       "first_seen": "2026-11-28T21:07:28Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "f803789e7f9fdb08ef19116f": {
@@ -2955,6 +2745,16 @@
       "first_seen": "2026-11-30T01:15:38Z",
       "status": "NEW",
       "source": "ign"
+    },
+    "5f6233131852f42ae66171bf": {
+      "first_seen": "2026-11-30T10:02:06Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "ddfa6dc2531e923649e5a9fb": {
+      "first_seen": "2026-11-30T10:02:06Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -2970,7 +2770,7 @@
     "2026-11-29T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-11-30T01:15:38Z",
+    "GEMINI_MODEL": "2026-11-30T10:02:06Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -2979,91 +2779,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-30T01:15:38Z",
+      "checked_at": "2026-11-30T10:02:06Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
-      "ok": true,
-      "entries": 27,
-      "relevant": 18,
-      "new": 0,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "ok": false,
+      "error_class": "NETWORK_TRANSIENT",
+      "detail": "HTTP 503",
+      "http_status": 503,
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "take_two_google_news": {
-      "ok": true,
-      "entries": 5,
-      "relevant": 2,
-      "new": 0,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "ok": false,
+      "error_class": "NETWORK_TRANSIENT",
+      "detail": "HTTP 503",
+      "http_status": 503,
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 5,
-      "new": 2,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "relevant": 6,
+      "new": 1,
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 41,
-      "new": 0,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "relevant": 42,
+      "new": 1,
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 14,
+      "relevant": 13,
       "new": 0,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "new": 0,
+      "checked_at": "2026-11-30T10:02:06Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-11-30T01:15:38Z"
+      "checked_at": "2026-11-30T10:02:06Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-16T13:31:49Z",
-      "sources_ok": 11,
-      "new_items": 13,
-      "published": 0,
-      "gemini_calls": 1,
-      "error_classes": [
-        "AUTH_PERMISSION"
-      ]
-    },
     {
       "started_at": "2026-11-16T17:17:16Z",
       "sources_ok": 11,
@@ -3984,6 +3774,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-11-30T10:02:06Z",
+      "sources_ok": 7,
+      "new_items": 2,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "NETWORK_TRANSIENT",
+        "NETWORK_TRANSIENT",
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -4029,27 +3841,6 @@
       "first_seen": "2026-11-28T13:21:36Z",
       "needs_eval": false
     },
-    "3406b3f002bd1b5d778e2e0a": {
-      "item": {
-        "id": "3406b3f002bd1b5d778e2e0a",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "What we've been playing - \"It is 2014 and a woman on a bus calls me disgusting and a charlatan\"",
-        "url": "https://eurogamer.net/what-weve-been-playing-woman-on-a-bus",
-        "summary": "It's nearly December. In fact, it will be next week. How do you feel about that? I'm undecided and I also have cold feet. But enough of that, welcome back to our regular feature where we say a bit about the games we've been playing this week! This week, Bertie has been enjoying Leonida but also rural England in the 17th century; Connor has been being a total scumbag and has also found himself coincidentally imprisoned; Matt keeps having revelations and can't stop discovering new things; and Dom's getting dirty looks. Again. Read more",
-        "published_at": "2026-11-28T08:00:00Z",
-        "content_hash": "bdee638a020097c6697ebab3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "3406b3f002bd1b5d778e2e0a",
-        "image_url": "https://assetsio.gnwcdn.com/the-binding-of-isaac-repentance-nintendo-switch-2-screenshot-art-1.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-11-28T13:21:36Z",
-      "needs_eval": false
-    },
     "3f814c46272124061643899f": {
       "item": {
         "id": "3f814c46272124061643899f",
@@ -4090,7 +3881,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Marbelle-Hotel-Silent-Hill-4.jpg"
       },
       "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "93770fc7ca623cf8131d8e17": {
       "item": {
@@ -4111,7 +3902,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Peewees-Billboard-locations-rewards-9.jpg"
       },
       "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "4952b4331f81e103fa682f98": {
       "item": {
@@ -4132,7 +3923,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-6-brainwashing-secret-mission-18.jpg"
       },
       "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "aedbed16a205ab702f2d842d": {
       "item": {
@@ -4153,7 +3944,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/DJ5yrctKvkVPiUUuSo36xg-1920-80.jpg"
       },
       "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "eaa521133035805f925db7c4": {
       "item": {
@@ -4174,7 +3965,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/dgkevvtEtyLxBeaDuR8MXW-1920-80.jpg"
       },
       "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "2e752bd78708f1cf8062f941": {
       "item": {
@@ -4195,7 +3986,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg"
       },
       "first_seen": "2026-11-28T21:07:28Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ba9a1bb5a0915442da24b485": {
       "item": {
@@ -4280,9 +4071,30 @@
       },
       "first_seen": "2026-11-30T01:15:38Z",
       "needs_eval": true
+    },
+    "ddfa6dc2531e923649e5a9fb": {
+      "item": {
+        "id": "ddfa6dc2531e923649e5a9fb",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
+        "url": "https://ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
+        "summary": "Cary Rae Jepsen said she is ready to be a \"late-in-life gamer\" after GTA 6 helped her song, 'Run Away With Me,' find a new audience.",
+        "published_at": "2026-11-29T23:28:22Z",
+        "content_hash": "4c51f8a2b8519f3a377726f5",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ddfa6dc2531e923649e5a9fb",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/29/carly-rae-jepsen-1795994564000.png"
+      },
+      "first_seen": "2026-11-30T10:02:06Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-11-30T01:15:38Z",
+  "persisted_at": "2026-11-30T10:02:06Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

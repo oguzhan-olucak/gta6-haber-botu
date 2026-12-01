@@ -1,56 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-11-30T23:19:26Z",
-  "last_successful_fetch_at": "2026-11-30T23:19:26Z",
+  "last_run_at": "2026-12-01T11:57:58Z",
+  "last_successful_fetch_at": "2026-12-01T11:57:58Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "bb99a97bd90e7068a727f195": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "a305efffa843dc5479d9ed24": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "e8ddfe021159d77019c1329f": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "c3e0867fcd78298ad8cb6298": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "b05008014e92e8d9ba87c596": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "14b57cc25c9edb2d8c707dda": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "71014cb8f1cac15444de2a02": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "a4880b8a8b88e852d1912f02": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "2c1f99670d4f88fd9df34906": {
-      "first_seen": "2026-11-21T04:06:24Z",
-      "status": "HELD",
-      "source": "ign"
-    },
     "449bef766d2f2a86cc3edba8": {
       "first_seen": "2026-11-21T12:33:46Z",
       "status": "HELD",
@@ -2258,12 +2213,12 @@
     },
     "ba9a1bb5a0915442da24b485": {
       "first_seen": "2026-11-29T18:54:20Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "5e647b39bfe9be8b2c9c51de": {
       "first_seen": "2026-11-29T18:54:20Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "98183ceb21eeaf7baf1397be": {
@@ -2273,12 +2228,12 @@
     },
     "66f77ac0ecdecfec8d3c5e71": {
       "first_seen": "2026-11-30T01:15:38Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "ca62f54e62199cae34be4b1d": {
       "first_seen": "2026-11-30T01:15:38Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "5f6233131852f42ae66171bf": {
@@ -2460,6 +2415,81 @@
       "first_seen": "2026-11-30T23:19:26Z",
       "status": "NEW",
       "source": "vgc"
+    },
+    "54d28784f01ef326f4b72b45": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "USED",
+      "source": "insider_gaming"
+    },
+    "9d8796973bb80f693693dd0c": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "bba661c4f89352ed9637d8a8": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "f882b385259b4cb705d3e510": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "4c5fc58e9bf7483a8c0522d2": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "2f9466e83d9d25f0752bf443": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "972db0d400c71a555ca98d8b": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "11169e9e4329dc37afa7a1be": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "71f4cea552dc1a2e49b9bc7e": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "d4b3599f5f8dd90c03430231": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "19fa2ce4b5b3cd7354fe60ed": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "95a9fbfb551e7622b37760b1": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "f0495d2c14a6e77f965a6a29": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "b645fb221cb6191ffdfd7383": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "798f01df28ab3897d884becf": {
+      "first_seen": "2026-12-01T11:57:58Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -2475,7 +2505,7 @@
     "2026-11-29T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-11-30T23:19:26Z",
+    "GEMINI_MODEL": "2026-12-01T11:57:58Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -2484,94 +2514,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-30T23:19:26Z",
+      "checked_at": "2026-12-01T11:57:58Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 34,
-      "relevant": 23,
+      "entries": 27,
+      "relevant": 18,
       "new": 0,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 5,
+      "entries": 6,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 9,
-      "new": 9,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "relevant": 6,
+      "new": 5,
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 35,
-      "new": 3,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "relevant": 34,
+      "new": 0,
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 13,
-      "new": 13,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "new": 1,
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 7,
-      "new": 7,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "relevant": 8,
+      "new": 4,
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
-      "new": 2,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "relevant": 7,
+      "new": 5,
+      "checked_at": "2026-12-01T11:57:58Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-11-30T23:19:26Z"
+      "checked_at": "2026-12-01T11:57:58Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-16T17:21:04Z",
-      "sources_ok": 11,
-      "new_items": 0,
-      "published": 0,
-      "gemini_calls": 4,
-      "error_classes": [
-        "NETWORK_TRANSIENT",
-        "NETWORK_TRANSIENT",
-        "NETWORK_TRANSIENT",
-        "NETWORK_TRANSIENT"
-      ]
-    },
     {
       "started_at": "2026-11-16T18:38:15Z",
       "sources_ok": 11,
@@ -3508,6 +3525,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-01T11:57:58Z",
+      "sources_ok": 9,
+      "new_items": 15,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -3530,28 +3567,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/6oBnNBkz9YMDRCKoZduk6X-1920-80.jpg"
       },
       "first_seen": "2026-11-29T18:54:20Z",
-      "needs_eval": true
-    },
-    "5e647b39bfe9be8b2c9c51de": {
-      "item": {
-        "id": "5e647b39bfe9be8b2c9c51de",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic",
-        "summary": "\"We can get a higher-fidelity experience because of this\"",
-        "published_at": "2026-11-29T11:03:25Z",
-        "content_hash": "1748715f306de920c89f5a32",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "5e647b39bfe9be8b2c9c51de",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/GrtqtSun9vQVcmcsb63nDh-1920-80.jpg"
-      },
-      "first_seen": "2026-11-29T18:54:20Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "66f77ac0ecdecfec8d3c5e71": {
       "item": {
@@ -3572,7 +3588,7 @@
         "image_url": ""
       },
       "first_seen": "2026-11-30T01:15:38Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ca62f54e62199cae34be4b1d": {
       "item": {
@@ -3593,7 +3609,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/11/29/gta-6-album-blogroll-1789651776943-1795972768549.png"
       },
       "first_seen": "2026-11-30T01:15:38Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ddfa6dc2531e923649e5a9fb": {
       "item": {
@@ -4266,9 +4282,305 @@
       },
       "first_seen": "2026-11-30T23:19:26Z",
       "needs_eval": true
+    },
+    "9d8796973bb80f693693dd0c": {
+      "item": {
+        "id": "9d8796973bb80f693693dd0c",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Where to Find All Gold Vehicles in GTA 6—All Golden Car Locations & Gold Lambo",
+        "url": "https://insider-gaming.com/gold-vehicles-gta-6-locations",
+        "summary": "Drive around in the most blinged out vehicles by knowing where GTA 6's gold cars are the locations to find them. The post Where to Find All Gold Vehicles in GTA 6—All Golden Car Locations & Gold Lambo appeared first on Insider Gaming .",
+        "published_at": "2026-12-01T11:44:00Z",
+        "content_hash": "5ae4252836de48995f034213",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "9d8796973bb80f693693dd0c",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "bba661c4f89352ed9637d8a8": {
+      "item": {
+        "id": "bba661c4f89352ed9637d8a8",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How to Find and Complete Saber Shipping Yard Illegal Operation in GTA 6–All Key Valuables",
+        "url": "https://insider-gaming.com/gta-6-saber-shipping-yard-all-key-valuables",
+        "summary": "Here’s a guide to finding the Saber Shipping Yard illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete Saber Shipping Yard Illegal Operation in GTA 6–All Key Valuables appeared first on Insider Gaming .",
+        "published_at": "2026-12-01T11:27:57Z",
+        "content_hash": "f8ab109b77d05213094ad95e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "bba661c4f89352ed9637d8a8",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "f882b385259b4cb705d3e510": {
+      "item": {
+        "id": "f882b385259b4cb705d3e510",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 map \"built for the long term\" with areas that \"give us options in the future,\" Rockstar teases",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-map-is-built-for-the-long-term-with-areas-that-give-us-options-in-the-future-rockstar-teases",
+        "summary": "Could content updates be on the way?",
+        "published_at": "2026-12-01T11:01:29Z",
+        "content_hash": "5b25818ae65e5c9bf5bdd1fc",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "f882b385259b4cb705d3e510",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "4c5fc58e9bf7483a8c0522d2": {
+      "item": {
+        "id": "4c5fc58e9bf7483a8c0522d2",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
+        "url": "https://videogameschronicle.com/guide/gta-6-the-final-flush-guide",
+        "summary": "Meet Dr Merle and complete The Final Flush",
+        "published_at": "2026-12-01T11:00:04Z",
+        "content_hash": "4e245b539771754635ce80b3",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "4c5fc58e9bf7483a8c0522d2",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-the-final-flush-6.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "2f9466e83d9d25f0752bf443": {
+      "item": {
+        "id": "2f9466e83d9d25f0752bf443",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How to Find and Complete Saber Shipping Facility Illegal Operation in GTA 6–All Key Valuables",
+        "url": "https://insider-gaming.com/gta-6-saber-shipping-facility-all-key-valuables",
+        "summary": "Here’s a guide to finding the Saber Shipping Facility illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete Saber Shipping Facility Illegal Operation in GTA 6–All Key Valuables appeared first on Insider Gaming .",
+        "published_at": "2026-12-01T10:53:39Z",
+        "content_hash": "5bdabecdde792a63c1a55548",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "2f9466e83d9d25f0752bf443",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "972db0d400c71a555ca98d8b": {
+      "item": {
+        "id": "972db0d400c71a555ca98d8b",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Killer Karen mission guide: How to find all four victims and kill the serial killer",
+        "url": "https://videogameschronicle.com/guide/gta-6-killer-karen-mission-guide",
+        "summary": "GTA 6 has a secret serial killer on the loose, here's how to find it",
+        "published_at": "2026-12-01T10:32:08Z",
+        "content_hash": "eedc690a66d4ce133590e0ae",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "972db0d400c71a555ca98d8b",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-killer-karen-mission-guide-1.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "11169e9e4329dc37afa7a1be": {
+      "item": {
+        "id": "11169e9e4329dc37afa7a1be",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 This Is a Free Call From… walkthrough: How to pick up Shayna",
+        "url": "https://videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna",
+        "summary": "Pick up Shayna in this missable mission",
+        "published_at": "2026-12-01T00:42:22Z",
+        "content_hash": "a2fc8abc1f09cb4ac035ff0c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "11169e9e4329dc37afa7a1be",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-pick-up-shayna-walkthrough-2.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "71f4cea552dc1a2e49b9bc7e": {
+      "item": {
+        "id": "71f4cea552dc1a2e49b9bc7e",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
+        "url": "https://ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
+        "summary": "GTA 6 has been designed with longevity in mind, according to Rockstar Games.",
+        "published_at": "2026-12-01T00:37:15Z",
+        "content_hash": "6409ddae9d7d122a6ae87063",
+        "cited_origins": [
+          "rockstar"
+        ],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "71f4cea552dc1a2e49b9bc7e",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "d4b3599f5f8dd90c03430231": {
+      "item": {
+        "id": "d4b3599f5f8dd90c03430231",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
+        "url": "https://ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
+        "summary": "GTA 6 fans are so enamored by the game’s fashion that they created an entire website cataloguing players' outfits, with one even making a dress up game based on Lucia’s clothes and hairstyles.",
+        "published_at": "2026-12-01T00:31:28Z",
+        "content_hash": "2b2a913edf13dd2443c91a1c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "d4b3599f5f8dd90c03430231",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "19fa2ce4b5b3cd7354fe60ed": {
+      "item": {
+        "id": "19fa2ce4b5b3cd7354fe60ed",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Heavy Lifting walkthrough",
+        "url": "https://videogameschronicle.com/guide/gta-6-heavy-lifting-walkthrough",
+        "summary": "Chapter 4's Heavy Lifting kicks off Lucia's gym rat storyline",
+        "published_at": "2026-12-01T00:21:38Z",
+        "content_hash": "90bc2a37e8c4a57cf32d5c8b",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "19fa2ce4b5b3cd7354fe60ed",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-heavy-lifting-walkthrough-11.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "95a9fbfb551e7622b37760b1": {
+      "item": {
+        "id": "95a9fbfb551e7622b37760b1",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
+        "url": "https://ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
+        "summary": "Theories about a potential sequel to LA Noire are continuing to heat up after fans identified an interesting distinction within GTA 6's credits.",
+        "published_at": "2026-12-01T00:14:36Z",
+        "content_hash": "f65e52f5a03a4a2dfa84aa9d",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "95a9fbfb551e7622b37760b1",
+        "image_url": "https://assets-prd.ignimgs.com/2026/07/07/la-noire-cover-art-1783462785433.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "f0495d2c14a6e77f965a6a29": {
+      "item": {
+        "id": "f0495d2c14a6e77f965a6a29",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How to Glitch Into Mandy’s House in GTA 6",
+        "url": "https://insider-gaming.com/how-to-glitch-mandys-house-gta-6",
+        "summary": "If you just can't get enough of Mandy in GTA 6, there's a way to glitch into her house. Just don't expect anything else to be on the table. The post How to Glitch Into Mandy’s House in GTA 6 appeared first on Insider Gaming .",
+        "published_at": "2026-11-30T23:40:37Z",
+        "content_hash": "a362e7dc8041c5918a1ef332",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "f0495d2c14a6e77f965a6a29",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "b645fb221cb6191ffdfd7383": {
+      "item": {
+        "id": "b645fb221cb6191ffdfd7383",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
+        "url": "https://ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle",
+        "summary": "Rockstar Games will use the foundation it created for GTA 6 to make games faster, even comparing its future aspirations to the fast development cycles of GTA's PS2 era.",
+        "published_at": "2026-11-30T22:46:57Z",
+        "content_hash": "eb19108fa2b72ad02b8eb076",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "b645fb221cb6191ffdfd7383",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-jason-fire-1796076907877.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
+    },
+    "798f01df28ab3897d884becf": {
+      "item": {
+        "id": "798f01df28ab3897d884becf",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "Dogs Mourn Their Dead Owners if Players Kill Them in GTA 6, and Fans Are Divided",
+        "url": "https://ign.com/articles/dogs-mourn-their-dead-owners-if-players-kill-them-in-gta-6-and-fans-are-divided",
+        "summary": "GTA 6 players are at odds after discovering a tear-jerking detail in the game that happens when you kill a dog’s owner.",
+        "published_at": "2026-11-30T22:04:15Z",
+        "content_hash": "cb886b93d260f19f1296bc2c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "798f01df28ab3897d884becf",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-fan-survey-shows-players-would-give-up-pets-1796074878354.jpg"
+      },
+      "first_seen": "2026-12-01T11:57:58Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-11-30T23:19:26Z",
+  "persisted_at": "2026-12-01T11:57:58Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-11-30T23:19:26Z",
-    "last_run_at": "2026-11-30T23:19:26Z",
-    "last_successful_fetch_at": "2026-11-30T23:19:26Z",
+    "generated_at": "2026-12-01T11:57:58Z",
+    "last_run_at": "2026-12-01T11:57:58Z",
+    "last_successful_fetch_at": "2026-12-01T11:57:58Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 44,
+    "verified_total": 45,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 34,
-        "relevant": 23,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "entries": 27,
+        "relevant": 18,
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 5,
+        "entries": 6,
         "relevant": 2,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 9,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "relevant": 6,
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 35,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "relevant": 34,
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 13,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 7,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "relevant": 8,
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "relevant": 7,
+        "checked_at": "2026-12-01T11:57:58Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-11-30T23:19:26Z"
+        "checked_at": "2026-12-01T11:57:58Z"
       }
     ]
   },
   "hero_id": "824c1dcd09a4ef78adf28909",
   "featured_ids": [
-    "5f6233131852f42ae66171bf",
-    "cb9b0752fb3f6a4ddcdaed87"
+    "54d28784f01ef326f4b72b45",
+    "5f6233131852f42ae66171bf"
   ],
   "items": [
+    {
+      "id": "54d28784f01ef326f4b72b45",
+      "title": "GTA 6'da Altın “Nugget Boomazoom” Granny Mobilini Nasıl Bulabilirsiniz",
+      "summary": "Insider Gaming, GTA 6'da Blinged Up görevinde kullanılabilecek Altın Nugget Boomazoom adlı Granny mobilini bulma yollarını paylaşıyor. Yazıda, aracın haritada olası konumları ve bulunması için ipuçları verildiği bildiriliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-01T11:57:58Z",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/how-find-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/46",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/how-to-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6-1024x576.png",
+      "image_credit": "Insider Gaming",
+      "title_en": "How to Find the Gold “Nugget Boomazoom” Granny Mobile in GTA 6",
+      "summary_en": "Insider Gaming shares ways to locate the Gold Nugget Boomazoom Granny mobile that can be used in GTA 6’s Blinged Up challenge. The article reports possible map locations and tips for finding the vehicle."
+    },
     {
       "id": "824c1dcd09a4ef78adf28909",
       "title": "GTA 6: The Album, Billboard 200'de bir numara oldu",

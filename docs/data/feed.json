@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-01T11:57:58Z",
-    "last_run_at": "2026-12-01T11:57:58Z",
-    "last_successful_fetch_at": "2026-12-01T11:57:58Z",
+    "generated_at": "2026-12-02T10:43:31Z",
+    "last_run_at": "2026-12-02T10:43:31Z",
+    "last_successful_fetch_at": "2026-12-02T10:43:31Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 45,
+    "verified_total": 46,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 27,
-        "relevant": 18,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "entries": 25,
+        "relevant": 15,
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 6,
+        "entries": 5,
         "relevant": 2,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 6,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "relevant": 9,
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 34,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "relevant": 33,
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 13,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "relevant": 7,
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 8,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "relevant": 5,
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 7,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "checked_at": "2026-12-02T10:43:31Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-01T11:57:58Z"
+        "checked_at": "2026-12-02T10:43:31Z"
       }
     ]
   },
   "hero_id": "824c1dcd09a4ef78adf28909",
   "featured_ids": [
-    "54d28784f01ef326f4b72b45",
-    "5f6233131852f42ae66171bf"
+    "5ab624bf430941e25aa6089b",
+    "54d28784f01ef326f4b72b45"
   ],
   "items": [
+    {
+      "id": "5ab624bf430941e25aa6089b",
+      "title": "GTA 6'da iki gizli radyo istasyonu olduğu iddia ediliyor",
+      "summary": "GamesRadar+, GTA 6'da iki gizli radyo istasyonu bulunduğunu bildiriyor: The Sniper of La Perle ve The Vault Radio. Bu istasyonları nasıl açacağına dair bilgiler paylaşılmış, ancak resmi bir doğrulama bulunmuyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-02T10:43:31Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/47",
+      "reactions_total": null,
+      "location_id": "vice_city",
+      "region": "Vice City",
+      "image": "https://cdn.mos.cms.futurecdn.net/HitFgvfJJKmwpyHAWEW3UA-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Two secret radio stations reportedly exist in GTA 6",
+      "summary_en": "GamesRadar+ reports that GTA 6 contains two hidden radio stations, The Sniper of La Perle and The Vault Radio, and explains how to unlock them. No official confirmation is provided."
+    },
     {
       "id": "54d28784f01ef326f4b72b45",
       "title": "GTA 6'da Altın “Nugget Boomazoom” Granny Mobilini Nasıl Bulabilirsiniz",

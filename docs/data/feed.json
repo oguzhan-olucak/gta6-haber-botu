@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-02T10:43:31Z",
-    "last_run_at": "2026-12-02T10:43:31Z",
-    "last_successful_fetch_at": "2026-12-02T10:43:31Z",
+    "generated_at": "2026-12-03T12:55:30Z",
+    "last_run_at": "2026-12-03T12:55:30Z",
+    "last_successful_fetch_at": "2026-12-03T12:55:30Z",
     "active_sources": 11,
-    "sources_ok_last_run": 9,
-    "verified_total": 46,
+    "sources_ok_last_run": 10,
+    "verified_total": 47,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 25,
-        "relevant": 15,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "entries": 21,
+        "relevant": 10,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 5,
-        "relevant": 2,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "entries": 2,
+        "relevant": 1,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 9,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "relevant": 6,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 33,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "relevant": 30,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "gamesradar",
@@ -72,17 +72,17 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 7,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "relevant": 15,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "pcgamer",
         "name": "PC Gamer",
         "trust_class": "ESTABLISHED_MEDIA",
-        "state": "error",
-        "entries": 0,
-        "relevant": 0,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "state": "ok",
+        "entries": 50,
+        "relevant": 10,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 5,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "relevant": 6,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 7,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "relevant": 6,
+        "checked_at": "2026-12-03T12:55:30Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,49 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-02T10:43:31Z"
+        "checked_at": "2026-12-03T12:55:30Z"
       }
     ]
   },
-  "hero_id": "824c1dcd09a4ef78adf28909",
+  "hero_id": "64ab309669f43c0c498d6523",
   "featured_ids": [
-    "5ab624bf430941e25aa6089b",
-    "54d28784f01ef326f4b72b45"
+    "5ab624bf430941e25aa6089b"
   ],
   "items": [
+    {
+      "id": "64ab309669f43c0c498d6523",
+      "title": "GTA 6 Fresh Evidence bulmacasında dildo seçimi çözümü",
+      "summary": "Video Games Chronicle ve Insider Gaming, GTA 6'da Fresh Evidence bulmacasında doğru dildo seçimini nasıl yapacağınızı açıklıyor. İddialara göre, rehberler bulmacayı çözmek için gereken adımları ve seçimin neden doğru olduğunu gösteriyor.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-03T12:55:30Z",
+      "why_this_label": "2 bağımsız yayın: Insider Gaming, Video Games Chronicle",
+      "source_strength": 75,
+      "editorial_priority": 90,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/fresh-evidence-dildo-gta-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/48",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-fresh-evidence-walkthrough-drequan-puzzle-x.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "GTA 6 Fresh Evidence puzzle dildo selection solution",
+      "summary_en": "Video Games Chronicle and Insider Gaming explain how to choose the correct dildo in GTA 6’s Fresh Evidence puzzle. According to the reports, the guides detail the steps needed to solve the puzzle and why that choice is correct."
+    },
     {
       "id": "5ab624bf430941e25aa6089b",
       "title": "GTA 6'da iki gizli radyo istasyonu olduğu iddia ediliyor",

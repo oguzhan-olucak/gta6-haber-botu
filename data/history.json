@@ -3396,7 +3396,7 @@
         "24feaa480495649dbe41a924",
         "44b683b74f9b867291aa751c"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -3534,6 +3534,55 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-04T08:16:45Z",
       "message_id": 49
+    },
+    {
+      "content_id": "7897dc9f6a87dee0bf47e621",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "Rockstar, GTA 6'da paranın önemini artırmayı hedefliyor, Red Dead Redemption 2'den ilham alıyor",
+      "summary_tr": "İddia ediliyor ki Rockstar, GTA 6'da para kazanmanın oyuncu deneyimindeki rolünü artırmak istiyor ve bu yaklaşımı Red Dead Redemption 2'den öğrendikleriyle şekillendirmiş. Oyunun geliştirme sorumlusu Rob Nelson, bu tasarım kararının önceki oyunlarda eksik kaldığını belirtiyor.",
+      "title_en": "Rockstar aims to make money matter more in GTA 6, inspired by Red Dead Redemption 2",
+      "summary_en": "It is reported that Rockstar wants to increase the significance of earning money in GTA 6, drawing on lessons from Red Dead Redemption 2. Development head Rob Nelson said this design focus was missing in previous titles.",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, IGN",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how": "GamesRadar+",
+        "https://ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did": "IGN"
+      },
+      "source_strength": 75,
+      "editorial_priority": 87,
+      "publish_reason": "2 bağımsız yayın: GamesRadar+, IGN",
+      "independent_origins": [
+        "future_plc",
+        "ign"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how",
+        "https://ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did"
+      ],
+      "source_titles": [
+        "With GTA 6, Rockstar wanted \"to make money matter again,\" and Red Dead 2 helped it figure out how",
+        "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did"
+      ],
+      "content_hashes": [
+        "5829839de70ace516898f0dc",
+        "8c6b3eff28a2c48db668fba6"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-04T17:12:07Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-04T17:12:07Z",
+      "message_id": 50
     }
   ]
 }

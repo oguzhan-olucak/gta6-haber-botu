@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-04T08:16:45Z",
-    "last_run_at": "2026-12-04T08:16:45Z",
-    "last_successful_fetch_at": "2026-12-04T08:16:45Z",
+    "generated_at": "2026-12-04T17:12:07Z",
+    "last_run_at": "2026-12-04T17:12:07Z",
+    "last_successful_fetch_at": "2026-12-04T17:12:07Z",
     "active_sources": 11,
-    "sources_ok_last_run": 9,
-    "verified_total": 48,
+    "sources_ok_last_run": 10,
+    "verified_total": 49,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -16,19 +16,19 @@
         "id": "rockstar_newswire_html",
         "name": "Rockstar Newswire",
         "trust_class": "OFFICIAL",
-        "state": "error",
+        "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 55,
-        "relevant": 12,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "entries": 42,
+        "relevant": 10,
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 3,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "relevant": 7,
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 29,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "relevant": 24,
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 11,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 6,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "relevant": 5,
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 1,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "relevant": 4,
+        "checked_at": "2026-12-04T17:12:07Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,50 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-04T08:16:45Z"
+        "checked_at": "2026-12-04T17:12:07Z"
       }
     ]
   },
   "hero_id": "64ab309669f43c0c498d6523",
   "featured_ids": [
-    "5ab624bf430941e25aa6089b",
+    "7897dc9f6a87dee0bf47e621",
     "f0e27ff349f66e36cc717d4a"
   ],
   "items": [
+    {
+      "id": "7897dc9f6a87dee0bf47e621",
+      "title": "Rockstar, GTA 6'da paranın önemini artırmayı hedefliyor, Red Dead Redemption 2'den ilham alıyor",
+      "summary": "İddia ediliyor ki Rockstar, GTA 6'da para kazanmanın oyuncu deneyimindeki rolünü artırmak istiyor ve bu yaklaşımı Red Dead Redemption 2'den öğrendikleriyle şekillendirmiş. Oyunun geliştirme sorumlusu Rob Nelson, bu tasarım kararının önceki oyunlarda eksik kaldığını belirtiyor.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-04T17:12:07Z",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, IGN",
+      "source_strength": 75,
+      "editorial_priority": 87,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how"
+        },
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/50",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Rockstar aims to make money matter more in GTA 6, inspired by Red Dead Redemption 2",
+      "summary_en": "It is reported that Rockstar wants to increase the significance of earning money in GTA 6, drawing on lessons from Red Dead Redemption 2. Development head Rob Nelson said this design focus was missing in previous titles."
+    },
     {
       "id": "f0e27ff349f66e36cc717d4a",
       "title": "GTA 6'da 61 Hile Kodu ve Açılış Şekilleri",

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-03T12:55:30Z",
-    "last_run_at": "2026-12-03T12:55:30Z",
-    "last_successful_fetch_at": "2026-12-03T12:55:30Z",
+    "generated_at": "2026-12-04T08:16:45Z",
+    "last_run_at": "2026-12-04T08:16:45Z",
+    "last_successful_fetch_at": "2026-12-04T08:16:45Z",
     "active_sources": 11,
-    "sources_ok_last_run": 10,
-    "verified_total": 47,
+    "sources_ok_last_run": 9,
+    "verified_total": 48,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -16,19 +16,19 @@
         "id": "rockstar_newswire_html",
         "name": "Rockstar Newswire",
         "trust_class": "OFFICIAL",
-        "state": "empty",
+        "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 21,
-        "relevant": 10,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "entries": 55,
+        "relevant": 12,
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 2,
-        "relevant": 1,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "state": "empty",
+        "entries": 0,
+        "relevant": 0,
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 6,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "relevant": 3,
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 30,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "relevant": 29,
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 15,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "relevant": 11,
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 10,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "relevant": 3,
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 6,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 6,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "relevant": 1,
+        "checked_at": "2026-12-04T08:16:45Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,15 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-03T12:55:30Z"
+        "checked_at": "2026-12-04T08:16:45Z"
       }
     ]
   },
   "hero_id": "64ab309669f43c0c498d6523",
   "featured_ids": [
-    "5ab624bf430941e25aa6089b"
+    "5ab624bf430941e25aa6089b",
+    "f0e27ff349f66e36cc717d4a"
   ],
   "items": [
+    {
+      "id": "f0e27ff349f66e36cc717d4a",
+      "title": "GTA 6'da 61 Hile Kodu ve Açılış Şekilleri",
+      "summary": "Video Games Chronicle, GTA 6'da toplam 61 hile kodu bulunduğunu ve bu kodların oyuncu, savaş, araç, çevre ve ekran filtreleri gibi çeşitli alanlarda kullanılabileceğini bildiriyor. Ancak bu kodların oyunun resmi bir sürümünde yer alıp almadığı ve nasıl etkinleştirileceği konusunda kesin bir doğrulama bulunmuyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-04T08:16:45Z",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_strength": 55,
+      "editorial_priority": 77,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/guide/gta-6-cheats-how-to-unlock"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/49",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-cheats-how-to-unlock-1.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "61 GTA 6 Cheat Codes and How to Unlock Them",
+      "summary_en": "Video Games Chronicle reports that there are 61 cheat codes in GTA 6, covering player, combat, vehicle, environment and screen‑filter categories. It is unclear, however, whether these codes are present in an official build of the game or how they can be activated."
+    },
     {
       "id": "64ab309669f43c0c498d6523",
       "title": "GTA 6 Fresh Evidence bulmacasında dildo seçimi çözümü",

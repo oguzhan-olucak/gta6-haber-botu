@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-04T17:12:07Z",
-    "last_run_at": "2026-12-04T17:12:07Z",
-    "last_successful_fetch_at": "2026-12-04T17:12:07Z",
+    "generated_at": "2026-12-04T23:59:08Z",
+    "last_run_at": "2026-12-04T23:59:08Z",
+    "last_successful_fetch_at": "2026-12-04T23:59:08Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 49,
+    "verified_total": 50,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 42,
-        "relevant": 10,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "entries": 56,
+        "relevant": 9,
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "empty",
-        "entries": 0,
+        "state": "ok",
+        "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 7,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "relevant": 8,
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 24,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "relevant": 25,
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 11,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 5,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "relevant": 7,
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 4,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "relevant": 2,
+        "checked_at": "2026-12-04T23:59:08Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-04T17:12:07Z"
+        "checked_at": "2026-12-04T23:59:08Z"
       }
     ]
   },
   "hero_id": "64ab309669f43c0c498d6523",
   "featured_ids": [
     "7897dc9f6a87dee0bf47e621",
-    "f0e27ff349f66e36cc717d4a"
+    "ed3080a449893a86234a52cb"
   ],
   "items": [
+    {
+      "id": "ed3080a449893a86234a52cb",
+      "title": "Carly Rae Jepsen, GTA 6’da bir görevi oynarken video paylaştı",
+      "summary": "IGN’e göre pop yıldızı Carly Rae Jepsen, GTA 6’nın Chapter 1’indeki en iyi görevlerden birini oynadığı bir video yayınladı. Bu video, sanatçının oyuna büyük ilgi duyduğunu gösteriyor, ancak resmi bir tanıtım olup olmadığı belirtilmemiş.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "CURIOSITY",
+      "published_at": "2026-12-04T23:59:08Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/51",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Carly Rae Jepsen shares video playing a GTA 6 mission",
+      "summary_en": "According to IGN, pop singer Carly Rae Jepsen posted a video of herself playing one of the best missions from Chapter 1 of GTA 6. The clip suggests she is a big fan of the game, though it is not presented as an official promotion."
+    },
     {
       "id": "7897dc9f6a87dee0bf47e621",
       "title": "Rockstar, GTA 6'da paranın önemini artırmayı hedefliyor, Red Dead Redemption 2'den ilham alıyor",

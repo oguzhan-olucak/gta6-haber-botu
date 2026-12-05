@@ -3583,6 +3583,135 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-04T17:12:07Z",
       "message_id": 50
+    },
+    {
+      "content_id": "e30ff0caa19a7cb76a25d72c",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "2 bağımsız yayın: Eurogamer, GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see": "GamesRadar+",
+        "https://eurogamer.net/gta-6-liberty-city-zombie-minigame": "Eurogamer"
+      },
+      "source_strength": 75,
+      "editorial_priority": 87,
+      "publish_reason": "2 bağımsız yayın: Eurogamer, GamesRadar+",
+      "independent_origins": [
+        "eurogamer",
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see",
+        "https://eurogamer.net/gta-6-liberty-city-zombie-minigame"
+      ],
+      "source_titles": [
+        "GTA 6 modder uncovers map that looks like Liberty City hiding in a minigame, building up DLC hopes",
+        "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City"
+      ],
+      "content_hashes": [
+        "8295cf3c3188d2c8c503c93a",
+        "90f782d79db8c55556d84cbb"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-04T23:59:08Z"
+    },
+    {
+      "content_id": "e14f9e56bdcc852eb50f08e7",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/music-of-gta-6-live-game-awards": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/music-of-gta-6-live-game-awards"
+      ],
+      "source_titles": [
+        "The Music of GTA 6 Gets Live Show at The Game Awards"
+      ],
+      "content_hashes": [
+        "efbebe745555730975a03234"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-04T23:59:08Z"
+    },
+    {
+      "content_id": "ed3080a449893a86234a52cb",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "CURIOSITY",
+      "title_tr": "Carly Rae Jepsen, GTA 6’da bir görevi oynarken video paylaştı",
+      "summary_tr": "IGN’e göre pop yıldızı Carly Rae Jepsen, GTA 6’nın Chapter 1’indeki en iyi görevlerden birini oynadığı bir video yayınladı. Bu video, sanatçının oyuna büyük ilgi duyduğunu gösteriyor, ancak resmi bir tanıtım olup olmadığı belirtilmemiş.",
+      "title_en": "Carly Rae Jepsen shares video playing a GTA 6 mission",
+      "summary_en": "According to IGN, pop singer Carly Rae Jepsen posted a video of herself playing one of the best missions from Chapter 1 of GTA 6. The clip suggests she is a big fan of the game, though it is not presented as an official promotion.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions"
+      ],
+      "source_titles": [
+        "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions"
+      ],
+      "content_hashes": [
+        "bb16bb1081c6ce7a595f2de3"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-04T23:59:08Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-04T23:59:08Z",
+      "message_id": 51
     }
   ]
 }

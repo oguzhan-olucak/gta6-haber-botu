@@ -3712,6 +3712,166 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-04T23:59:08Z",
       "message_id": 51
+    },
+    {
+      "content_id": "13890e384e40a2897e02f03d",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 77,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
+      ],
+      "source_titles": [
+        "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6"
+      ],
+      "content_hashes": [
+        "4feca722a57db0947bb3d664"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-05T07:28:44Z"
+    },
+    {
+      "content_id": "5305b168c9a41a147df8120c",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 74,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time"
+      ],
+      "source_titles": [
+        "GTA 6 development archives will be preserved at the National Library of France"
+      ],
+      "content_hashes": [
+        "19698d1a5038ad7dc8e76684"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-05T07:28:44Z"
+    },
+    {
+      "content_id": "1dad770dcbb4cf7c052f1c33",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "QUESTION",
+      "title_tr": "GTA 6'da Felipe'yi öldürüp öldürmemek kararını etkileyen yan görev detayları",
+      "summary_tr": "Insider Gaming'e göre Grand Theft Auto 6'nın hikâyesi ilerlerken oyunculara Felipe adlı bir karakterle ilgili anlık bir karar verme fırsatı sunuluyor. Bu karar, 'Bad Driver' adlı yan görevde 'öldür' ya da 'kurtar' seçeneklerinden birini seçmeyi içeriyor. Detayların henüz resmi olarak doğrulanmadığı belirtiliyor.",
+      "title_en": "GTA 6: Decision to Kill or Spare Felipe in Bad Driver Side Mission Explained",
+      "summary_en": "According to Insider Gaming, Grand Theft Auto 6 presents players with a split‑second choice involving a character named Felipe as the story progresses. The choice appears in the 'Bad Driver' side mission, offering either to kill or spare Felipe. The details have not been officially confirmed.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 73,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained"
+      ],
+      "source_titles": [
+        "Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission, Explained"
+      ],
+      "content_hashes": [
+        "3537b496d387109ff75ebbdd"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-05T07:28:44Z"
+    },
+    {
+      "content_id": "5a7c00082b2710a2c7acf7f5",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6’da Girilebilir Binalar Nasıl Belirlenir?",
+      "summary_tr": "GamesRadar+, GTA 6’da 1.000’den fazla binanın girilebilir olduğunu ve bu binaların haritada nasıl tespit edilebileceğine dair ipuçları sunduğunu bildiriyor. Ancak bu bilgiler resmi olarak doğrulanmadı.",
+      "title_en": "How to Identify Enterable Buildings in GTA 6",
+      "summary_en": "GamesRadar+ reports that GTA 6 reportedly contains over 1,000 buildings that can be entered and offers tips on how to spot them on the map. These details have not been officially confirmed.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 72,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter"
+      ],
+      "source_titles": [
+        "How to tell which GTA 6 buildings you can enter for hidden loot and more"
+      ],
+      "content_hashes": [
+        "0db5923d12b759f76870db06"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
+      "created_at": "2026-12-05T07:28:44Z"
     }
   ]
 }

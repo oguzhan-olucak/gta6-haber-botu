@@ -3569,7 +3569,7 @@
         "5829839de70ace516898f0dc",
         "8c6b3eff28a2c48db668fba6"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -3996,6 +3996,55 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-05T16:37:12Z",
       "message_id": 52
+    },
+    {
+      "content_id": "45a18190b57ad20b4c40ec50",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "Aktör Stephen Root, GTA 6'daki Karakteri İçin 15 Bin Replik Kaydettiğini Belirtti",
+      "summary_tr": "Emmy ödüllü oyuncu Stephen Root, GTA 6'da canlandırdığı Brian karakteri için 15 bin replik kaydettiğini ifade etti. Aktörün açıklamasına göre bu geniş kapsamlı seslendirme çalışması, oyunda yer alan çok sayıda farklı senaryoyu kapsayacak şekilde gerçekleştirildi.",
+      "title_en": "Actor Stephen Root Says He Recorded 15,000 Lines for GTA 6 Character",
+      "summary_en": "Emmy-winning actor Stephen Root stated that he recorded 15,000 lines of dialogue for his character Brian in GTA 6. According to the actor, the extensive recording sessions were done to cover numerous different scenarios within the game.",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird": "GamesRadar+",
+        "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr": "Insider Gaming"
+      },
+      "source_strength": 75,
+      "editorial_priority": 88,
+      "publish_reason": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
+      "independent_origins": [
+        "future_plc",
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird",
+        "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr"
+      ],
+      "source_titles": [
+        "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+        "GTA 6’s Brian Voice Actor Recorded 15,000 Lines of ADR"
+      ],
+      "content_hashes": [
+        "40432551cabd5913369ad662",
+        "8464304a3e66908d2ede02ad"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/hDEpCpbkvXZtvrswTnCNom-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-05T22:51:42Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-05T22:51:42Z",
+      "message_id": 53
     }
   ]
 }

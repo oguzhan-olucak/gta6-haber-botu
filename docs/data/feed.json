@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-05T16:37:12Z",
-    "last_run_at": "2026-12-05T16:37:12Z",
-    "last_successful_fetch_at": "2026-12-05T16:37:12Z",
+    "generated_at": "2026-12-05T22:51:42Z",
+    "last_run_at": "2026-12-05T22:51:42Z",
+    "last_successful_fetch_at": "2026-12-05T22:51:42Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 51,
+    "verified_total": 52,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 50,
+        "entries": 48,
         "relevant": 8,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "empty",
-        "entries": 0,
+        "state": "ok",
+        "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 9,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "relevant": 8,
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 25,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 13,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "relevant": 12,
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 3,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "relevant": 4,
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 7,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 3,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "relevant": 4,
+        "checked_at": "2026-12-05T22:51:42Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,50 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-05T16:37:12Z"
+        "checked_at": "2026-12-05T22:51:42Z"
       }
     ]
   },
-  "hero_id": "7897dc9f6a87dee0bf47e621",
+  "hero_id": "45a18190b57ad20b4c40ec50",
   "featured_ids": [
-    "d9aa1a78395f452f5a9578ac",
-    "ed3080a449893a86234a52cb"
+    "7897dc9f6a87dee0bf47e621",
+    "d9aa1a78395f452f5a9578ac"
   ],
   "items": [
+    {
+      "id": "45a18190b57ad20b4c40ec50",
+      "title": "Aktör Stephen Root, GTA 6'daki Karakteri İçin 15 Bin Replik Kaydettiğini Belirtti",
+      "summary": "Emmy ödüllü oyuncu Stephen Root, GTA 6'da canlandırdığı Brian karakteri için 15 bin replik kaydettiğini ifade etti. Aktörün açıklamasına göre bu geniş kapsamlı seslendirme çalışması, oyunda yer alan çok sayıda farklı senaryoyu kapsayacak şekilde gerçekleştirildi.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-05T22:51:42Z",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
+      "source_strength": 75,
+      "editorial_priority": 88,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/53",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://cdn.mos.cms.futurecdn.net/hDEpCpbkvXZtvrswTnCNom-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Actor Stephen Root Says He Recorded 15,000 Lines for GTA 6 Character",
+      "summary_en": "Emmy-winning actor Stephen Root stated that he recorded 15,000 lines of dialogue for his character Brian in GTA 6. According to the actor, the extensive recording sessions were done to cover numerous different scenarios within the game."
+    },
     {
       "id": "d9aa1a78395f452f5a9578ac",
       "title": "IGN, GTA 6'da 99 Yeni Detayı Bildirdi",

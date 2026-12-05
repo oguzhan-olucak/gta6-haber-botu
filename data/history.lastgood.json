@@ -3520,7 +3520,7 @@
       "content_hashes": [
         "0c41ff7a4cb64a0d10d46e59"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -3872,6 +3872,130 @@
       "publish_status": "REVIEW_HELD",
       "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
       "created_at": "2026-12-05T07:28:44Z"
+    },
+    {
+      "content_id": "7193b9e209c333cc1fcf3462",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6’da Randy’nin İstek Listesindeki Süper Arabaların Konumları",
+      "summary_tr": "Insider Gaming, GTA 6’da Randy’nin istek listesinde yer alan süper arabaların nerede bulunabileceğine dair bir rehber yayınladı. Makalede, oyundaki tüm bu araçların konumları ve bulma ipuçları yer alıyor. Ancak bilgiler resmi olarak doğrulanmadı.",
+      "title_en": "Where to Find Randy’s Wishlist Supercars in GTA 6",
+      "summary_en": "Insider Gaming published a guide on where to locate the supercars from Randy’s wishlist in GTA 6. The article lists the positions of all these vehicles and offers tips for finding them, but the information has not been officially confirmed.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips"
+      ],
+      "source_titles": [
+        "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips"
+      ],
+      "content_hashes": [
+        "604dc285273e1fc15325f64b"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-05T16:37:12Z"
+    },
+    {
+      "content_id": "07dd6d89ac08e9391e71e5d1",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "QUESTION",
+      "title_tr": "The Walking Dead yıldızı GTA 6'da seslendirme yaptı mı?",
+      "summary_tr": "Insider Gaming, The Walking Dead dizisinden sevilen bir oyuncunun GTA 6'da seslendirme yaptığını iddia etti. Oyuncunun projeye birkaç gün ses kaydı sağladığını belirttiği bildiriliyor. Ancak bu bilgi resmi bir açıklama ile doğrulanmadı.",
+      "title_en": "Did a Walking Dead Star Voice GTA 6?",
+      "summary_en": "Insider Gaming reports that a beloved actor from The Walking Dead claims to have provided voice work for GTA 6. The actor is said to have recorded several days of dialogue, but no official confirmation has been given.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal"
+      ],
+      "source_titles": [
+        "The Walking Dead Star Reveals GTA 6 Role"
+      ],
+      "content_hashes": [
+        "24d0ca9fee2ad8716af0e129"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
+      "created_at": "2026-12-05T16:37:12Z"
+    },
+    {
+      "content_id": "d9aa1a78395f452f5a9578ac",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "FACTUAL",
+      "title_tr": "IGN, GTA 6'da 99 Yeni Detayı Bildirdi",
+      "summary_tr": "IGN, GTA 6'da oyunun detaycılığına dair 99 yeni unsurun bulunduğunu bildirdi. Makaleye göre, bu detaylar oyunun görsel ve oynanış yönlerine dair örnekler içeriyor. Ancak bilgiler resmi bir açıklamadan gelmediği için doğruluğu kesin değil.",
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/another-99-incredible-details-in-gta-6": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/another-99-incredible-details-in-gta-6"
+      ],
+      "source_titles": [
+        "Another 99 Incredible Details in GTA 6"
+      ],
+      "content_hashes": [
+        "1aa148dda5fb824f202cc0bf"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-05T16:37:12Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-05T16:37:12Z",
+      "message_id": 52
     }
   ]
 }

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-05T07:28:44Z",
-    "last_run_at": "2026-12-05T07:28:44Z",
-    "last_successful_fetch_at": "2026-12-05T07:28:44Z",
+    "generated_at": "2026-12-05T16:37:12Z",
+    "last_run_at": "2026-12-05T16:37:12Z",
+    "last_successful_fetch_at": "2026-12-05T16:37:12Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 50,
+    "verified_total": 51,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 56,
-        "relevant": 9,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "entries": 50,
+        "relevant": 8,
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 1,
+        "state": "empty",
+        "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 8,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "relevant": 9,
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 25,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 11,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "relevant": 13,
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 7,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "relevant": 3,
+        "checked_at": "2026-12-05T16:37:12Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-05T07:28:44Z"
+        "checked_at": "2026-12-05T16:37:12Z"
       }
     ]
   },
-  "hero_id": "64ab309669f43c0c498d6523",
+  "hero_id": "7897dc9f6a87dee0bf47e621",
   "featured_ids": [
-    "7897dc9f6a87dee0bf47e621",
+    "d9aa1a78395f452f5a9578ac",
     "ed3080a449893a86234a52cb"
   ],
   "items": [
+    {
+      "id": "d9aa1a78395f452f5a9578ac",
+      "title": "IGN, GTA 6'da 99 Yeni Detayı Bildirdi",
+      "summary": "IGN, GTA 6'da oyunun detaycılığına dair 99 yeni unsurun bulunduğunu bildirdi. Makaleye göre, bu detaylar oyunun görsel ve oynanış yönlerine dair örnekler içeriyor. Ancak bilgiler resmi bir açıklamadan gelmediği için doğruluğu kesin değil.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "OTHER",
+      "category_tr": "Gündem",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-05T16:37:12Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/another-99-incredible-details-in-gta-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/52",
+      "reactions_total": null,
+      "location_id": "vice_city",
+      "region": "Vice City",
+      "image": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "ed3080a449893a86234a52cb",
       "title": "Carly Rae Jepsen, GTA 6’da bir görevi oynarken video paylaştı",

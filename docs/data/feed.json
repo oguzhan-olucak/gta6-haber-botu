@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-06T13:15:25Z",
-    "last_run_at": "2026-12-06T13:15:25Z",
-    "last_successful_fetch_at": "2026-12-06T13:15:25Z",
+    "generated_at": "2026-12-06T21:24:33Z",
+    "last_run_at": "2026-12-06T21:24:33Z",
+    "last_successful_fetch_at": "2026-12-06T21:24:33Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 54,
+    "verified_total": 55,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 47,
+        "entries": 44,
         "relevant": 7,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 6,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "relevant": 5,
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 26,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 12,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "relevant": 13,
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "relevant": 7,
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 7,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "relevant": 9,
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 3,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "relevant": 5,
+        "checked_at": "2026-12-06T21:24:33Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-06T13:15:25Z"
+        "checked_at": "2026-12-06T21:24:33Z"
       }
     ]
   },
   "hero_id": "45a18190b57ad20b4c40ec50",
   "featured_ids": [
-    "7897dc9f6a87dee0bf47e621",
+    "669aa8f50b8e34be3b4bb553",
     "d97a362ade29aeaca01dcd56"
   ],
   "items": [
+    {
+      "id": "669aa8f50b8e34be3b4bb553",
+      "title": "GTA 6 'Child’s Play' görevinde Rafa'yı kurtarma ve Gustavo'yu durdurma rehberi",
+      "summary": "Video Games Chronicle, GTA 6'da 'Child’s Play' görevinde Rafa'yı kurtarmak, kaçıranlardan kaçmak ve Gustavo'yu takip ederek Family Matters trofeyi elde etmek için izlenebilecek adımları bildiriyor. Rehber, görevdeki temel stratejileri ve olası zorlukları açıklıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-06T21:24:33Z",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/guide/gta-6-childs-play-walkthrough"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/56",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-childs-play-walkthrough-7.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "GTA 6 'Child’s Play' Mission Guide: How to Rescue Rafa and Stop Gustavo",
+      "summary_en": "Video Games Chronicle reports a step‑by‑step guide for rescuing Rafa, escaping the kidnappers and chasing Gustavo in GTA 6's 'Child’s Play' mission, outlining key strategies and potential challenges."
+    },
     {
       "id": "d97a362ade29aeaca01dcd56",
       "title": "Rockstar'ın geçmişi, GTA 6’nın Amerika mesajını aydınlatıyor",

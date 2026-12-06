@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-06T13:15:25Z",
-  "last_successful_fetch_at": "2026-12-06T13:15:25Z",
+  "last_run_at": "2026-12-06T21:24:33Z",
+  "last_successful_fetch_at": "2026-12-06T21:24:33Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -1455,6 +1455,51 @@
       "first_seen": "2026-12-06T13:15:25Z",
       "status": "DUPLICATE",
       "source": "pcgamer"
+    },
+    "669aa8f50b8e34be3b4bb553": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "USED",
+      "source": "vgc"
+    },
+    "d05ae4005f592fec86b2644d": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "bb10e3362ac986e7a4404685": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "afc6ef431fee745c191a1c77": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "pcgamer"
+    },
+    "9044f5097d3cb23c180fa13e": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "7eefc7d204956a0049c4b223": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "pcgamer"
+    },
+    "4d48e690b643fbc6022b231a": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "82eef7f80da35cecb8a29f65": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "509bf4c3763e9eeade4f0c0c": {
+      "first_seen": "2026-12-06T21:24:33Z",
+      "status": "NEW",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
@@ -1473,7 +1518,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-06T13:15:25Z",
+    "GEMINI_MODEL": "2026-12-06T21:24:33Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1482,101 +1527,82 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z",
+      "checked_at": "2026-12-06T21:24:33Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 47,
+      "entries": 44,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z",
+      "checked_at": "2026-12-06T21:24:33Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 6,
+      "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 26,
-      "new": 1,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "new": 0,
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 12,
-      "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "relevant": 13,
+      "new": 1,
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
-      "relevant": 5,
-      "new": 1,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "relevant": 7,
+      "new": 2,
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 7,
-      "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "relevant": 9,
+      "new": 3,
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 3,
-      "new": 0,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "relevant": 5,
+      "new": 3,
+      "checked_at": "2026-12-06T21:24:33Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-06T13:15:25Z"
+      "checked_at": "2026-12-06T21:24:33Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-18T03:53:01Z",
-      "sources_ok": 10,
-      "new_items": 8,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-18T12:56:45Z",
       "sources_ok": 10,
@@ -2573,261 +2599,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-06T21:24:33Z",
+      "sources_ok": 10,
+      "new_items": 9,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "e9ed1d517b618596f03985d4": {
-      "item": {
-        "id": "e9ed1d517b618596f03985d4",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Marvel's Iron Man physical release will have an actual disc, not a GTA 6-style code-in-box",
-        "url": "https://gamesradar.com/games/action/marvels-iron-man-physical-release-will-have-an-actual-disc-not-a-gta-6-style-code-in-box",
-        "summary": "It releases before Sony's cutoff, but it's still good to know",
-        "published_at": "2026-12-04T17:02:05Z",
-        "content_hash": "1aa784b13b8ae0efa152adf3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "e9ed1d517b618596f03985d4",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/gAif4SBQJ5Fc9xiTxeNHbC-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "0ce834c2819bb9e10f04c858": {
-      "item": {
-        "id": "0ce834c2819bb9e10f04c858",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained",
-        "url": "https://videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code",
-        "summary": "How to open the Frampton Islands bunker",
-        "published_at": "2026-12-04T16:08:57Z",
-        "content_hash": "b08d58ecf18e7ca6937b29b0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0ce834c2819bb9e10f04c858",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-frampton-islands-bunker-code-3.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "f4bb07b745ca6275f7b21240": {
-      "item": {
-        "id": "f4bb07b745ca6275f7b21240",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "The Game Awards 2026 to Feature Live Musical Set From GTA 6",
-        "url": "https://ign.com/articles/the-game-awards-live-music-gta-6",
-        "summary": "A live performance of GTA 6’s soundtrack is heading to The Game Awards 2026. Whether that means it’s French electronic dance duo Justice, who did the game’s original score, or artists who debuted tracks in the game isn’t clear just yet.",
-        "published_at": "2026-12-04T16:06:52Z",
-        "content_hash": "790d227404b844852e5cc3c8",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f4bb07b745ca6275f7b21240",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-48-1796400313551.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "f4fcd65260ffbe9a06fe41fe": {
-      "item": {
-        "id": "f4fcd65260ffbe9a06fe41fe",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to find a GTA 6 Buckingham Jubilee for Randy",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-buckingham-jubilee",
-        "summary": "You can pick up a bubblegum pink version of the British-inspired Buckingham Jubilee in GTA 6 - here's where",
-        "published_at": "2026-12-04T16:03:56Z",
-        "content_hash": "cd6e5e9380a4f3f4f8d07a92",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f4fcd65260ffbe9a06fe41fe",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/nDL2fanpqfwdDgDR2d2Lmn-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "7e1649c2d4187e000caeeef3": {
-      "item": {
-        "id": "7e1649c2d4187e000caeeef3",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "How to Find and Complete the Watson Bay Safehouse Illegal Operation in GTA 6—All Key Valuables",
-        "url": "https://insider-gaming.com/gta-6-watson-bay-safehouse-all-key-valuables",
-        "summary": "Here’s a guide to finding the Watson Bay Safehouse illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete the Watson Bay Safehouse Illegal Operation in GTA 6—All Key Valuables appeared first on Insider Gaming .",
-        "published_at": "2026-12-04T15:50:28Z",
-        "content_hash": "4321d31e0f915a7ac12627f1",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7e1649c2d4187e000caeeef3",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "692e86ce047fd3fb7949c998": {
-      "item": {
-        "id": "692e86ce047fd3fb7949c998",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to get a GTA 6 Benefactor Dubsta for Randy",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-benefactor-dubsta",
-        "summary": "When you're looking for the GTA 6 Benefacta Dubsta to check off Randy's list, here's where to go",
-        "published_at": "2026-12-04T15:35:36Z",
-        "content_hash": "7d16e71982d472e0e0399a60",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "692e86ce047fd3fb7949c998",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/XznuEntqdpvG29siQrYG6e-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "7c063216c0c087882335e343": {
-      "item": {
-        "id": "7c063216c0c087882335e343",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Ocelot Jugular vehicle location",
-        "url": "https://videogameschronicle.com/guide/gta-6-ocelot-jugular-vehicle-location",
-        "summary": "How to find an Ocelot Jugular that respawns over time in Grand Theft Auto 6",
-        "published_at": "2026-12-04T15:30:06Z",
-        "content_hash": "29f4b42a708c958003025151",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7c063216c0c087882335e343",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Ocelot-Jugular-vehicle-location-1.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "0e5ba4cecd623aec1391333a": {
-      "item": {
-        "id": "0e5ba4cecd623aec1391333a",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Gang Panther location, secret Unique Animal",
-        "url": "https://videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal",
-        "summary": "How to find the Beaded Leonida Panther and more loot in Grand Theft Auto 6",
-        "published_at": "2026-12-04T15:04:00Z",
-        "content_hash": "ffba5da1d33e33726c69c802",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0e5ba4cecd623aec1391333a",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Gang-Panther-location-secret-Unique-Animal-3.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "884833043f3f2f64bade233e": {
-      "item": {
-        "id": "884833043f3f2f64bade233e",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Rockstar wanted GTA 6 \"to be funny,\" but had to work out \"how to find satire in a post-satire world\"",
-        "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-be-funny-but-had-to-work-out-how-to-find-satire-in-a-post-satire-world",
-        "summary": "\"We're all older now, and especially now, nihilism just felt like a poor fit\"",
-        "published_at": "2026-12-04T14:54:26Z",
-        "content_hash": "112294235c3117fe3179b233",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "884833043f3f2f64bade233e",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/eyNksKsoemtpzHApoN2a8E-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "f7f7cf21bbc125f484de4106": {
-      "item": {
-        "id": "f7f7cf21bbc125f484de4106",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6—All Key Valuables",
-        "url": "https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables",
-        "summary": "Here’s a guide to finding the Chatfield Storage & Logistics illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6—All Key Valuables appeared first on Insider Gaming .",
-        "published_at": "2026-12-04T13:21:41Z",
-        "content_hash": "89d5c22ee01569eaf7752023",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f7f7cf21bbc125f484de4106",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "da01ad63d7ba431fc9f3635c": {
-      "item": {
-        "id": "da01ad63d7ba431fc9f3635c",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Full Sahara Driver secret mission walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough",
-        "summary": "How to become a Sahara Delivery Driver in Grand Theft Auto 6",
-        "published_at": "2026-12-04T17:27:10Z",
-        "content_hash": "8194b70d6f93569073470016",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "da01ad63d7ba431fc9f3635c",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Sahara-Driver-secret-mission-walkthrough-9.jpg"
-      },
-      "first_seen": "2026-12-04T23:59:08Z",
-      "needs_eval": false
-    },
-    "7461f18e7923028a268a0743": {
-      "item": {
-        "id": "7461f18e7923028a268a0743",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 PC Release Date: Everything We Know So Far",
-        "url": "https://ign.com/articles/gta-6-pc-release-date",
-        "summary": "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive.",
-        "published_at": "2026-12-04T17:09:27Z",
-        "content_hash": "d1ebf1f38568f6fdb96799c0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7461f18e7923028a268a0743",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg"
-      },
-      "first_seen": "2026-12-04T23:59:08Z",
-      "needs_eval": false
-    },
     "635cda26b2146bed1babf4de": {
       "item": {
         "id": "635cda26b2146bed1babf4de",
@@ -2911,9 +2704,177 @@
       },
       "first_seen": "2026-12-05T22:51:42Z",
       "needs_eval": true
+    },
+    "d05ae4005f592fec86b2644d": {
+      "item": {
+        "id": "d05ae4005f592fec86b2644d",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
+        "url": "https://videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6",
+        "summary": "Here's what happens if you shoot Gustavo or don't in GTA 6",
+        "published_at": "2026-12-06T20:02:39Z",
+        "content_hash": "aa57911cf5941bae47d4c805",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "d05ae4005f592fec86b2644d",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/Should-You-Shoot-Gustavo-in-GTA-6-2.jpg"
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
+    },
+    "bb10e3362ac986e7a4404685": {
+      "item": {
+        "id": "bb10e3362ac986e7a4404685",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
+        "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes",
+        "summary": "Writer Elizabeth Gauvey-Kern says GTA 6 is still very much GTA but built around persistent stakes. The post GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says appeared first on Insider Gaming .",
+        "published_at": "2026-12-06T20:00:41Z",
+        "content_hash": "83957505311ef46ffd972e4e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "bb10e3362ac986e7a4404685",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
+    },
+    "afc6ef431fee745c191a1c77": {
+      "item": {
+        "id": "afc6ef431fee745c191a1c77",
+        "source_id": "pcgamer",
+        "source_name": "PC Gamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+        "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026",
+        "summary": "It's a weird time for enjoying games on the personal computer.",
+        "published_at": "2026-12-06T19:39:10Z",
+        "content_hash": "e937be74702e557413a6ceb4",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "afc6ef431fee745c191a1c77",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg"
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
+    },
+    "9044f5097d3cb23c180fa13e": {
+      "item": {
+        "id": "9044f5097d3cb23c180fa13e",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Amateur Hour mission walkthrough",
+        "url": "https://videogameschronicle.com/guide/gta-6-amateur-hour-walkthrough",
+        "summary": "Here's how to complete Amateur Hour in GTA 6",
+        "published_at": "2026-12-06T19:24:08Z",
+        "content_hash": "dcdabe11c01703ee4469158d",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "9044f5097d3cb23c180fa13e",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-amateur-hour-walkthrough-5.jpg"
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
+    },
+    "7eefc7d204956a0049c4b223": {
+      "item": {
+        "id": "7eefc7d204956a0049c4b223",
+        "source_id": "pcgamer",
+        "source_name": "PC Gamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+        "url": "https://pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city",
+        "summary": "Neat.",
+        "published_at": "2026-12-06T18:27:58Z",
+        "content_hash": "7ea174d3d91e357e6059c290",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "7eefc7d204956a0049c4b223",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg"
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
+    },
+    "4d48e690b643fbc6022b231a": {
+      "item": {
+        "id": "4d48e690b643fbc6022b231a",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained",
+        "url": "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained",
+        "summary": "If you climb the Cellerichain in GTA 6, you'll eventually be asked by Cecilia to kill Andy, but should you? Can you? Find out here. The post Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained appeared first on Insider Gaming .",
+        "published_at": "2026-12-06T15:36:34Z",
+        "content_hash": "87de9dd612432b1a80c56583",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "4d48e690b643fbc6022b231a",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
+    },
+    "82eef7f80da35cecb8a29f65": {
+      "item": {
+        "id": "82eef7f80da35cecb8a29f65",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Should You Take Steroids in GTA 6? Lucia Gym Missions, Explained",
+        "url": "https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained",
+        "summary": "In Chapter Four of GTA 6, Lucia is offered steroids in the gym, but should she take them? Here are both outcomes, explained. The post Should You Take Steroids in GTA 6? Lucia Gym Missions, Explained appeared first on Insider Gaming .",
+        "published_at": "2026-12-06T15:27:43Z",
+        "content_hash": "7341d9055636269936c8fbd4",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "82eef7f80da35cecb8a29f65",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
+    },
+    "509bf4c3763e9eeade4f0c0c": {
+      "item": {
+        "id": "509bf4c3763e9eeade4f0c0c",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself",
+        "summary": "Lucia and Jason have something else on their mind",
+        "published_at": "2026-12-06T13:41:46Z",
+        "content_hash": "ed6221d0bf1b90777fcb0066",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "509bf4c3763e9eeade4f0c0c",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg"
+      },
+      "first_seen": "2026-12-06T21:24:33Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-06T13:15:25Z",
+  "persisted_at": "2026-12-06T21:24:33Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

@@ -3982,7 +3982,7 @@
       "content_hashes": [
         "1aa148dda5fb824f202cc0bf"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -4133,6 +4133,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-06T13:15:25Z",
       "message_id": 55
+    },
+    {
+      "content_id": "669aa8f50b8e34be3b4bb553",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6 'Child’s Play' görevinde Rafa'yı kurtarma ve Gustavo'yu durdurma rehberi",
+      "summary_tr": "Video Games Chronicle, GTA 6'da 'Child’s Play' görevinde Rafa'yı kurtarmak, kaçıranlardan kaçmak ve Gustavo'yu takip ederek Family Matters trofeyi elde etmek için izlenebilecek adımları bildiriyor. Rehber, görevdeki temel stratejileri ve olası zorlukları açıklıyor.",
+      "title_en": "GTA 6 'Child’s Play' Mission Guide: How to Rescue Rafa and Stop Gustavo",
+      "summary_en": "Video Games Chronicle reports a step‑by‑step guide for rescuing Rafa, escaping the kidnappers and chasing Gustavo in GTA 6's 'Child’s Play' mission, outlining key strategies and potential challenges.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/guide/gta-6-childs-play-walkthrough": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/guide/gta-6-childs-play-walkthrough"
+      ],
+      "source_titles": [
+        "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo"
+      ],
+      "content_hashes": [
+        "bd8d84b662fb64cb2ced2d49"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-childs-play-walkthrough-7.jpg",
+      "image_credit": "Video Games Chronicle",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-06T21:24:33Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-06T21:24:33Z",
+      "message_id": 56
     }
   ]
 }

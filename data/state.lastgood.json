@@ -1,51 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-05T22:51:42Z",
-  "last_successful_fetch_at": "2026-12-05T22:51:42Z",
+  "last_run_at": "2026-12-06T03:51:47Z",
+  "last_successful_fetch_at": "2026-12-06T03:51:47Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "3ef51eda0e8514b97ee2d9e9": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "29ce4481c5e8cd7300b0363a": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "0fd83c291b66a5931d859e76": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "7cb36b56dd70f3a3c6872bc2": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "2cf60d8faa3f575e4b22b103": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "ac4adbd108d037de0038d9f2": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "ce67e59d1817287ab8f15668": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "574ba9e9ab97e71fda8140ac": {
-      "first_seen": "2026-11-26T03:09:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
     "834e9b4b7d4997cfdc788eb2": {
       "first_seen": "2026-11-26T12:55:49Z",
       "status": "NEW",
@@ -1368,27 +1328,27 @@
     },
     "f7f7cf21bbc125f484de4106": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "ba516ae8561834c37e18dd84": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "63071735d642f468715b5be0": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "c150b7db52108164d3f5b15c": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "5cb8a7db40baf393b9b909c1": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "ae6af394cc819aa09df41ceb": {
@@ -1398,22 +1358,22 @@
     },
     "fe1c2aa6223047482c733786": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "ea99f1af2bf80b8f2b663b04": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "178675e0435a876e98151e55": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "a6c38bb809a9033144b37a76": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "c2875eeaa047bd16e12539fb": {
@@ -1510,6 +1470,11 @@
       "first_seen": "2026-12-05T22:51:42Z",
       "status": "NEW",
       "source": "pcgamer"
+    },
+    "bafda96255b5ee900d59caf1": {
+      "first_seen": "2026-12-06T03:51:47Z",
+      "status": "USED",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -1537,102 +1502,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z",
+      "checked_at": "2026-12-06T03:51:47Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 48,
+      "entries": 47,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 2,
+      "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 8,
+      "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 25,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 12,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 4,
-      "new": 1,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "new": 0,
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 4,
-      "new": 2,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "new": 1,
+      "checked_at": "2026-12-06T03:51:47Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-05T22:51:42Z"
+      "checked_at": "2026-12-06T03:51:47Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-17T17:37:33Z",
-      "sources_ok": 11,
-      "new_items": 16,
-      "published": 1,
-      "gemini_calls": 3,
-      "error_classes": [
-        "UNEXPECTED_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:UNEXPECTED_ERROR",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-17T22:30:35Z",
       "sources_ok": 10,
@@ -2629,51 +2573,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-06T03:51:47Z",
+      "sources_ok": 10,
+      "new_items": 1,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "c722db71f84e720ec6a54677": {
-      "item": {
-        "id": "c722db71f84e720ec6a54677",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "The Biggest GTA 6 Merch Drops We've Found So Far in 2026",
-        "url": "https://ign.com/articles/best-grand-theft-auto-6-merchandise",
-        "summary": "Score a six-star wanted haul with the best Grand Theft Auto 6 merch released so far.",
-        "published_at": "2026-12-04T00:17:00Z",
-        "content_hash": "68ff83125f2891846bd22c2a",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "c722db71f84e720ec6a54677",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/01/blogroll-gta-6-merch-final-1796153289452.png"
-      },
-      "first_seen": "2026-12-04T08:16:45Z",
-      "needs_eval": false
-    },
-    "151f3ee0ee7753ede975a5f8": {
-      "item": {
-        "id": "151f3ee0ee7753ede975a5f8",
-        "source_id": "pcgamer",
-        "source_name": "PC Gamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
-        "url": "https://pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc",
-        "summary": "Well, there it is.",
-        "published_at": "2026-12-03T23:18:34Z",
-        "content_hash": "bc484cf7eb5c5d72262e004d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "151f3ee0ee7753ede975a5f8",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T08:16:45Z",
-      "needs_eval": false
-    },
     "e9ed1d517b618596f03985d4": {
       "item": {
         "id": "e9ed1d517b618596f03985d4",
@@ -2882,7 +2803,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ba516ae8561834c37e18dd84": {
       "item": {
@@ -2903,7 +2824,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/xNCkw5LjDjxG3e4Y4TqPgi-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "63071735d642f468715b5be0": {
       "item": {
@@ -2924,7 +2845,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Giant-Crab-mission-walkthrough-secret-Unique-Animal-4.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "c150b7db52108164d3f5b15c": {
       "item": {
@@ -2945,7 +2866,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "5cb8a7db40baf393b9b909c1": {
       "item": {
@@ -2966,7 +2887,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ae6af394cc819aa09df41ceb": {
       "item": {
@@ -3008,7 +2929,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/BaZVBJYGymFMbx4HnaNUZh-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ea99f1af2bf80b8f2b663b04": {
       "item": {
@@ -3029,7 +2950,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "178675e0435a876e98151e55": {
       "item": {
@@ -3050,7 +2971,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/9S4j7wr3C8U95xv3cn4LDU-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "a6c38bb809a9033144b37a76": {
       "item": {
@@ -3071,7 +2992,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/Fn4EMERABCD2BKY8Sun6Wa-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "c2875eeaa047bd16e12539fb": {
       "item": {
@@ -3221,7 +3142,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-05T22:51:42Z",
+  "persisted_at": "2026-12-06T03:51:47Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

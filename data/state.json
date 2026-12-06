@@ -1,41 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-06T03:51:47Z",
-  "last_successful_fetch_at": "2026-12-06T03:51:47Z",
+  "last_run_at": "2026-12-06T13:15:25Z",
+  "last_successful_fetch_at": "2026-12-06T13:15:25Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "834e9b4b7d4997cfdc788eb2": {
-      "first_seen": "2026-11-26T12:55:49Z",
-      "status": "NEW",
-      "source": "gamesradar"
-    },
-    "6a4baa3c26b43c23adeb5671": {
-      "first_seen": "2026-11-26T12:55:49Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "9f1a57a0b97ff19da1194446": {
-      "first_seen": "2026-11-26T12:55:49Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "16a0cbb84d3e5ebb98adead6": {
-      "first_seen": "2026-11-26T12:55:49Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "fa44a68f79c4175efe1563b6": {
-      "first_seen": "2026-11-26T12:55:49Z",
-      "status": "USED",
-      "source": "eurogamer"
-    },
-    "caf7be8f62447de97ddde9a2": {
-      "first_seen": "2026-11-26T12:55:49Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
     "d267bf23ffe7823009446d92": {
       "first_seen": "2026-11-26T22:15:18Z",
       "status": "USED",
@@ -1273,37 +1243,37 @@
     },
     "e9ed1d517b618596f03985d4": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "0ce834c2819bb9e10f04c858": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "f4bb07b745ca6275f7b21240": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "f4fcd65260ffbe9a06fe41fe": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "7e1649c2d4187e000caeeef3": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "692e86ce047fd3fb7949c998": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "7c063216c0c087882335e343": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "e30ff0caa19a7cb76a25d72c": {
@@ -1313,12 +1283,12 @@
     },
     "0e5ba4cecd623aec1391333a": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "884833043f3f2f64bade233e": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "5b10806e25f353045bf481e1": {
@@ -1353,7 +1323,7 @@
     },
     "ae6af394cc819aa09df41ceb": {
       "first_seen": "2026-12-04T17:12:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "fe1c2aa6223047482c733786": {
@@ -1413,12 +1383,12 @@
     },
     "da01ad63d7ba431fc9f3635c": {
       "first_seen": "2026-12-04T23:59:08Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "7461f18e7923028a268a0743": {
       "first_seen": "2026-12-04T23:59:08Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "13890e384e40a2897e02f03d": {
@@ -1453,7 +1423,7 @@
     },
     "4d3d9166377a062eacfebe20": {
       "first_seen": "2026-12-05T16:37:12Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "eurogamer"
     },
     "f1afc165b550deba5612fe8c": {
@@ -1475,6 +1445,16 @@
       "first_seen": "2026-12-06T03:51:47Z",
       "status": "USED",
       "source": "insider_gaming"
+    },
+    "d97a362ade29aeaca01dcd56": {
+      "first_seen": "2026-12-06T13:15:25Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "ea98f46c9d434ccbaa8a46fd": {
+      "first_seen": "2026-12-06T13:15:25Z",
+      "status": "DUPLICATE",
+      "source": "pcgamer"
     }
   },
   "digests_sent": [
@@ -1493,7 +1473,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-05T22:51:42Z",
+    "GEMINI_MODEL": "2026-12-06T13:15:25Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1502,100 +1482,82 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z",
+      "checked_at": "2026-12-06T13:15:25Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
       "entries": 47,
-      "relevant": 8,
+      "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 1,
+      "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "checked_at": "2026-12-06T13:15:25Z",
+      "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 7,
+      "relevant": 6,
       "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 25,
-      "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "relevant": 26,
+      "new": 1,
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 12,
       "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "relevant": 5,
+      "new": 1,
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 4,
-      "new": 1,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "relevant": 3,
+      "new": 0,
+      "checked_at": "2026-12-06T13:15:25Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-06T03:51:47Z"
+      "checked_at": "2026-12-06T13:15:25Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-17T22:30:35Z",
-      "sources_ok": 10,
-      "new_items": 9,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-18T03:53:01Z",
       "sources_ok": 10,
@@ -2592,6 +2554,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-06T13:15:25Z",
+      "sources_ok": 10,
+      "new_items": 2,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2614,7 +2595,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/gAif4SBQJ5Fc9xiTxeNHbC-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "0ce834c2819bb9e10f04c858": {
       "item": {
@@ -2635,7 +2616,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-frampton-islands-bunker-code-3.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f4bb07b745ca6275f7b21240": {
       "item": {
@@ -2656,7 +2637,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-48-1796400313551.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f4fcd65260ffbe9a06fe41fe": {
       "item": {
@@ -2677,7 +2658,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/nDL2fanpqfwdDgDR2d2Lmn-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7e1649c2d4187e000caeeef3": {
       "item": {
@@ -2698,7 +2679,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "692e86ce047fd3fb7949c998": {
       "item": {
@@ -2719,7 +2700,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/XznuEntqdpvG29siQrYG6e-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7c063216c0c087882335e343": {
       "item": {
@@ -2740,7 +2721,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Ocelot-Jugular-vehicle-location-1.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "0e5ba4cecd623aec1391333a": {
       "item": {
@@ -2761,7 +2742,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Gang-Panther-location-secret-Unique-Animal-3.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "884833043f3f2f64bade233e": {
       "item": {
@@ -2782,7 +2763,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/eyNksKsoemtpzHApoN2a8E-1920-80.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f7f7cf21bbc125f484de4106": {
       "item": {
@@ -2801,216 +2782,6 @@
         "via": "rss",
         "raw_id": "f7f7cf21bbc125f484de4106",
         "image_url": ""
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "ba516ae8561834c37e18dd84": {
-      "item": {
-        "id": "ba516ae8561834c37e18dd84",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to find a nile monitor in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor",
-        "summary": "Here's where you need to look to find Nile monitors for Bret in Grand Theft Auto 6",
-        "published_at": "2026-12-04T13:07:06Z",
-        "content_hash": "2151a7558763c024ab5833cc",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ba516ae8561834c37e18dd84",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/xNCkw5LjDjxG3e4Y4TqPgi-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "63071735d642f468715b5be0": {
-      "item": {
-        "id": "63071735d642f468715b5be0",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Full Giant Crab mission walkthrough, secret Unique Animal",
-        "url": "https://videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal",
-        "summary": "Every code and puzzle solution to find and hunt the Giant Mutant Karkinos Crab in Grand Theft Auto 6",
-        "published_at": "2026-12-04T12:55:50Z",
-        "content_hash": "3878db2dc1548036b037237b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "63071735d642f468715b5be0",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Giant-Crab-mission-walkthrough-secret-Unique-Animal-4.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "c150b7db52108164d3f5b15c": {
-      "item": {
-        "id": "c150b7db52108164d3f5b15c",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Can You Get Jason’s Car Back in GTA 6? Hidden Garage Location, Explained",
-        "url": "https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained",
-        "summary": "If you're trying to find Jason's original car in GTA 6, you won't need to look for, but you do have a massive task to accomplish first... The post Can You Get Jason’s Car Back in GTA 6? Hidden Garage Location, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-04T12:53:04Z",
-        "content_hash": "4ffeeea2471e1ce99b5a5515",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "c150b7db52108164d3f5b15c",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "5cb8a7db40baf393b9b909c1": {
-      "item": {
-        "id": "5cb8a7db40baf393b9b909c1",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
-        "url": "https://ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
-        "summary": "How do other game developers feel about GTA 6? Is it the technological leap it seems to be, and what stands out to other industry professionals the most? IGN asked devs from across the industry to share what makes GTA 6 special for them.",
-        "published_at": "2026-12-04T12:36:15Z",
-        "content_hash": "129f1882165900ac157364a2",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "5cb8a7db40baf393b9b909c1",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "ae6af394cc819aa09df41ceb": {
-      "item": {
-        "id": "ae6af394cc819aa09df41ceb",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables",
-        "url": "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables",
-        "summary": "Here’s a guide to finding the Leonida Carrier Warehouse illegal operation in GTA 6 and grabbing all its key valuables. The post How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables appeared first on Insider Gaming .",
-        "published_at": "2026-12-04T12:26:05Z",
-        "content_hash": "de5cca3eae00c67cd5ef191b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ae6af394cc819aa09df41ceb",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": true
-    },
-    "fe1c2aa6223047482c733786": {
-      "item": {
-        "id": "fe1c2aa6223047482c733786",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 had to draw the line with realism to avoid \"boring\" features, says Rockstar boss",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay",
-        "summary": "Moments of role-play have to feel \"additive,\" otherwise they \"would be an annoying level of realism\"",
-        "published_at": "2026-12-04T12:25:16Z",
-        "content_hash": "8dcee9b26173663a87d60b4b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fe1c2aa6223047482c733786",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/BaZVBJYGymFMbx4HnaNUZh-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "ea99f1af2bf80b8f2b663b04": {
-      "item": {
-        "id": "ea99f1af2bf80b8f2b663b04",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
-        "url": "https://ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
-        "summary": "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings — here's how it actually works.",
-        "published_at": "2026-12-04T12:21:21Z",
-        "content_hash": "5615731c2fad51a6702bfcbe",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ea99f1af2bf80b8f2b663b04",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "178675e0435a876e98151e55": {
-      "item": {
-        "id": "178675e0435a876e98151e55",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to get a GTA 6 Bravado Banshee for Randy",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee",
-        "summary": "If you're looking to pick up a Bravado Banshee in GTA 6, there's one in particular that I recommend",
-        "published_at": "2026-12-04T12:15:12Z",
-        "content_hash": "aba4c7be50f1923217815d65",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "178675e0435a876e98151e55",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/9S4j7wr3C8U95xv3cn4LDU-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "a6c38bb809a9033144b37a76": {
-      "item": {
-        "id": "a6c38bb809a9033144b37a76",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "When to sell Audacity coin in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity",
-        "summary": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
-        "published_at": "2026-12-04T10:17:08Z",
-        "content_hash": "ff4f15ababc18cbeed5e494c",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a6c38bb809a9033144b37a76",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/Fn4EMERABCD2BKY8Sun6Wa-1920-80.jpg"
-      },
-      "first_seen": "2026-12-04T17:12:07Z",
-      "needs_eval": false
-    },
-    "c2875eeaa047bd16e12539fb": {
-      "item": {
-        "id": "c2875eeaa047bd16e12539fb",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
-        "url": "https://ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
-        "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
-        "published_at": "2026-12-04T09:06:29Z",
-        "content_hash": "962c5f646ced085530b369f3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "c2875eeaa047bd16e12539fb",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg"
       },
       "first_seen": "2026-12-04T17:12:07Z",
       "needs_eval": false
@@ -3034,7 +2805,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Sahara-Driver-secret-mission-walkthrough-9.jpg"
       },
       "first_seen": "2026-12-04T23:59:08Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7461f18e7923028a268a0743": {
       "item": {
@@ -3055,7 +2826,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg"
       },
       "first_seen": "2026-12-04T23:59:08Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "635cda26b2146bed1babf4de": {
       "item": {
@@ -3097,7 +2868,7 @@
         "image_url": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
       "first_seen": "2026-12-05T16:37:12Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f1afc165b550deba5612fe8c": {
       "item": {
@@ -3142,7 +2913,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-06T03:51:47Z",
+  "persisted_at": "2026-12-06T13:15:25Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

@@ -4089,6 +4089,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-06T03:51:47Z",
       "message_id": 54
+    },
+    {
+      "content_id": "d97a362ade29aeaca01dcd56",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "FACTUAL",
+      "title_tr": "Rockstar'ın geçmişi, GTA 6’nın Amerika mesajını aydınlatıyor",
+      "summary_tr": "Eurogamer, Rockstar'ın son on yılda Amerika üzerine nasıl konuştuğunu inceliyor ve stüdyonun GTA 6’da verdiği mesajın geçmişteki tutumlarla bağlantılı olduğunu belirtiyor. Yazar, şirketin Amerikan kültürüyle ilişkisine dair net bir açıklama yapmadığını, ancak mesajın daha belirgin hale geldiğini iddia ediyor.",
+      "title_en": "Rockstar's past sheds light on GTA 6's message about America",
+      "summary_en": "Eurogamer examines how Rockstar has spoken about America over the past ten years and suggests that the studio's message in GTA 6 is linked to its historical stance. The author notes that while the company has not made a clear statement about its relationship with American culture, the message appears to be becoming more explicit.",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_names": {
+        "https://eurogamer.net/rockstars-past-gta-6-present-message-on-america": "Eurogamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Eurogamer",
+      "independent_origins": [
+        "eurogamer"
+      ],
+      "source_urls": [
+        "https://eurogamer.net/rockstars-past-gta-6-present-message-on-america"
+      ],
+      "source_titles": [
+        "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever"
+      ],
+      "content_hashes": [
+        "d95b6419fb2a77489b0a1746"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-06T13:15:25Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-06T13:15:25Z",
+      "message_id": 55
     }
   ]
 }

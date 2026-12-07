@@ -4075,7 +4075,7 @@
       "content_hashes": [
         "4ca6d5f16821c29ae79fe536"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -4221,6 +4221,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-07T02:44:59Z",
       "message_id": 57
+    },
+    {
+      "content_id": "4f2da73890382a930ee5c846",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "Modderlar GTA 6’da kar yağışı olasılığını keşfetti",
+      "summary_tr": "Eurogamer, bazı modderların Grand Theft Auto 6 oyun motorunun kar oluşturabildiğini tespit ettiklerini bildirdi. Oyunun Florida temelli haritasında kar beklenmiyor, ancak bu bulgu olası bir tatil etkinliği spekülasyonlarını artırıyor. Şu an için resmi bir açıklama bulunmuyor.",
+      "title_en": "Modders discover potential for snow in GTA 6",
+      "summary_en": "Eurogamer reports that some modders have found that the Grand Theft Auto 6 engine is capable of generating snow. While the game’s Florida‑based setting does not feature snow, this finding fuels speculation about a possible holiday event. No official confirmation has been made.",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_names": {
+        "https://eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder": "Eurogamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: Eurogamer",
+      "independent_origins": [
+        "eurogamer"
+      ],
+      "source_urls": [
+        "https://eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder"
+      ],
+      "source_titles": [
+        "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen"
+      ],
+      "content_hashes": [
+        "453c254b44f3655f28f7a886"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-07T12:11:45Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-07T12:11:45Z",
+      "message_id": 58
     }
   ]
 }

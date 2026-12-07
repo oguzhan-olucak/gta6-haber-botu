@@ -1,21 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-07T02:44:59Z",
-  "last_successful_fetch_at": "2026-12-07T02:44:59Z",
+  "last_run_at": "2026-12-07T12:11:45Z",
+  "last_successful_fetch_at": "2026-12-07T12:11:45Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "af8d778ee82aa7d1d678f89c": {
-      "first_seen": "2026-11-27T04:21:53Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "3188a42b4e1945def2097019": {
-      "first_seen": "2026-11-27T04:21:53Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
     "61e597f8a96aaf324b0b86d3": {
       "first_seen": "2026-11-27T14:04:20Z",
       "status": "HELD",
@@ -1238,7 +1228,7 @@
     },
     "f1afc165b550deba5612fe8c": {
       "first_seen": "2026-12-05T22:51:42Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "3d39e98509a88fdff20330df": {
@@ -1248,7 +1238,7 @@
     },
     "137a451d290df04a34cc7d4e": {
       "first_seen": "2026-12-05T22:51:42Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "bafda96255b5ee900d59caf1": {
@@ -1335,6 +1325,26 @@
       "first_seen": "2026-12-07T02:44:59Z",
       "status": "NEW",
       "source": "vgc"
+    },
+    "4f2da73890382a930ee5c846": {
+      "first_seen": "2026-12-07T12:11:45Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "fc208f807a75157dca2e4e04": {
+      "first_seen": "2026-12-07T12:11:45Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "a4d925319fc0204013c15cd1": {
+      "first_seen": "2026-12-07T12:11:45Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "b7157e021a47f13a30ed5af4": {
+      "first_seen": "2026-12-07T12:11:45Z",
+      "status": "NEW",
+      "source": "vgc"
     }
   },
   "digests_sent": [
@@ -1353,7 +1363,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-06T21:24:33Z",
+    "GEMINI_MODEL": "2026-12-07T12:11:45Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1362,101 +1372,82 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z",
+      "checked_at": "2026-12-07T12:11:45Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 45,
+      "entries": 40,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z",
+      "checked_at": "2026-12-07T12:11:45Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 5,
+      "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 26,
-      "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "new": 1,
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 13,
+      "relevant": 11,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 10,
-      "new": 5,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "relevant": 7,
+      "new": 3,
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 4,
+      "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "checked_at": "2026-12-07T12:11:45Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-07T02:44:59Z"
+      "checked_at": "2026-12-07T12:11:45Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-18T21:21:23Z",
-      "sources_ok": 10,
-      "new_items": 60,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-19T02:41:48Z",
       "sources_ok": 10,
@@ -2450,6 +2441,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-07T12:11:45Z",
+      "sources_ok": 10,
+      "new_items": 4,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2474,27 +2484,6 @@
       "first_seen": "2026-12-05T16:37:12Z",
       "needs_eval": false
     },
-    "4d3d9166377a062eacfebe20": {
-      "item": {
-        "id": "4d3d9166377a062eacfebe20",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-        "url": "https://eurogamer.net/what-weve-been-playing-reminded-me-of-24",
-        "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always will be to them - a handheld game. Read more",
-        "published_at": "2026-12-05T08:00:00Z",
-        "content_hash": "d0a9689af2afc38ee0b498d0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "4d3d9166377a062eacfebe20",
-        "image_url": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-05T16:37:12Z",
-      "needs_eval": false
-    },
     "f1afc165b550deba5612fe8c": {
       "item": {
         "id": "f1afc165b550deba5612fe8c",
@@ -2514,7 +2503,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-05T22:51:42Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "137a451d290df04a34cc7d4e": {
       "item": {
@@ -2535,7 +2524,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg"
       },
       "first_seen": "2026-12-05T22:51:42Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "d05ae4005f592fec86b2644d": {
       "item": {
@@ -2788,9 +2777,72 @@
       },
       "first_seen": "2026-12-07T02:44:59Z",
       "needs_eval": true
+    },
+    "fc208f807a75157dca2e4e04": {
+      "item": {
+        "id": "fc208f807a75157dca2e4e04",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Team Building walkthrough: How to beat the cage fight",
+        "url": "https://videogameschronicle.com/guide/gta-6-team-building-walkthrough-how-to-beat-the-cage-fight",
+        "summary": "How to beat the cage fight in GTA 6's mission, Team Building",
+        "published_at": "2026-12-07T03:26:03Z",
+        "content_hash": "abce9c3167553983c2c3fc3e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "fc208f807a75157dca2e4e04",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-team-building-walkthrough-2.jpg"
+      },
+      "first_seen": "2026-12-07T12:11:45Z",
+      "needs_eval": true
+    },
+    "a4d925319fc0204013c15cd1": {
+      "item": {
+        "id": "a4d925319fc0204013c15cd1",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Delivery Method walkthrough",
+        "url": "https://videogameschronicle.com/guide/gta-6-delivery-method-walkthrough",
+        "summary": "Here's how to complete Delivery Method in GTA 6.",
+        "published_at": "2026-12-07T03:26:00Z",
+        "content_hash": "ad6bd2dd33166b31c869ba44",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a4d925319fc0204013c15cd1",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-delivery-method-walkthrough-2.jpg"
+      },
+      "first_seen": "2026-12-07T12:11:45Z",
+      "needs_eval": true
+    },
+    "b7157e021a47f13a30ed5af4": {
+      "item": {
+        "id": "b7157e021a47f13a30ed5af4",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Fully Catered walkthrough",
+        "url": "https://videogameschronicle.com/guide/gta-6-fully-catered-walkthrough",
+        "summary": "Complete Fully Catered, one of the final preparation missions for the Vice City Airport heist.",
+        "published_at": "2026-12-07T03:25:57Z",
+        "content_hash": "841f21a69dd611749a90b2d2",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "b7157e021a47f13a30ed5af4",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-fully-catered-walkthrough-3.jpg"
+      },
+      "first_seen": "2026-12-07T12:11:45Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-07T02:44:59Z",
+  "persisted_at": "2026-12-07T12:11:45Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

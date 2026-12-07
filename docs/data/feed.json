@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-07T02:44:59Z",
-    "last_run_at": "2026-12-07T02:44:59Z",
-    "last_successful_fetch_at": "2026-12-07T02:44:59Z",
+    "generated_at": "2026-12-07T12:11:45Z",
+    "last_run_at": "2026-12-07T12:11:45Z",
+    "last_successful_fetch_at": "2026-12-07T12:11:45Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 56,
+    "verified_total": 57,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 45,
+        "entries": 40,
         "relevant": 7,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 5,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "relevant": 4,
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 26,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 13,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "relevant": 11,
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 7,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 10,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "relevant": 7,
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 4,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "relevant": 2,
+        "checked_at": "2026-12-07T12:11:45Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-07T02:44:59Z"
+        "checked_at": "2026-12-07T12:11:45Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "669aa8f50b8e34be3b4bb553"
   ],
   "items": [
+    {
+      "id": "4f2da73890382a930ee5c846",
+      "title": "Modderlar GTA 6’da kar yağışı olasılığını keşfetti",
+      "summary": "Eurogamer, bazı modderların Grand Theft Auto 6 oyun motorunun kar oluşturabildiğini tespit ettiklerini bildirdi. Oyunun Florida temelli haritasında kar beklenmiyor, ancak bu bulgu olası bir tatil etkinliği spekülasyonlarını artırıyor. Şu an için resmi bir açıklama bulunmuyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-07T12:11:45Z",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/58",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "title_en": "Modders discover potential for snow in GTA 6",
+      "summary_en": "Eurogamer reports that some modders have found that the Grand Theft Auto 6 engine is capable of generating snow. While the game’s Florida‑based setting does not feature snow, this finding fuels speculation about a possible holiday event. No official confirmation has been made."
+    },
     {
       "id": "730f1cc3f0aca967bdc5a7c3",
       "title": "GTA 6 Close Surveillance Görevi İçin Rehber Yayınlandı",

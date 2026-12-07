@@ -1,201 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-06T21:24:33Z",
-  "last_successful_fetch_at": "2026-12-06T21:24:33Z",
+  "last_run_at": "2026-12-07T02:44:59Z",
+  "last_successful_fetch_at": "2026-12-07T02:44:59Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "d267bf23ffe7823009446d92": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "7610287a26eaadbf9641133b": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "a59aecfb1620d9dfa7b31c45": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "9b9187ee3ef29244b65eb89f": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "84355b1dd70d81bfedd65b9e": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "c84424d4501ca8bdebf39637": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "9b7186a4638aa068a9b62ca3": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "371c92ee04e4347004d6694f": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "1ddd8ac0cc14013535c4576f": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "9cb4d9afb95a7a8e728c7bc2": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "9795f0acfe07f7010b746431": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "016a6c06df78b237f33a64af": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "71ec97474aafefc1c7574da0": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "6ca5333430674d1078f3680e": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "73149e6d550fcab88623a7cb": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "037be6c46e9abff14307bb78": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "NEW",
-      "source": "pcgamer"
-    },
-    "8807cb6b3cb8d064e5c09dee": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "e5e698073d91a8c61ebc01b7": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "8d4660d1ab134c2c6efc946f": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "75e4bbab021f5176d71a3555": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "d03314fe8087d56574bf9fdc": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "fb9f57334199dbe88692b97a": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "cf182a97de5c982cfbc204cd": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "cba97db72cffa645e5f2ba38": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "a4ac841e7892b62e9f5ac378": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "26b253acbe9998cf3f68bbc1": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "5afedb0ccc95ecfddb1c114d": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "cd7653ec967a2ff7d2ac7abd": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "4f884cf3391a3cee32bd1078": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "09797d6c9d4a807e778b0f28": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "fbb1e158a11fa19a6819eca8": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "49f4b11c6c8e62decec94a00": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "3326f92b6b2a31b18197f1e3": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "41a9389fe4a12334cf05277b": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "a002dbfada8b9f8ff35e5429": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "402fca4a21d110eb567f11eb": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "NEW",
-      "source": "pcgamer"
-    },
-    "409874a36e8d257017cf1205": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "9015a4261bf9735d174d930a": {
-      "first_seen": "2026-11-26T22:15:18Z",
-      "status": "USED",
-      "source": "ign"
-    },
     "af8d778ee82aa7d1d678f89c": {
       "first_seen": "2026-11-27T04:21:53Z",
       "status": "HELD",
@@ -1418,7 +1228,7 @@
     },
     "635cda26b2146bed1babf4de": {
       "first_seen": "2026-12-05T16:37:12Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "4d3d9166377a062eacfebe20": {
@@ -1500,6 +1310,31 @@
       "first_seen": "2026-12-06T21:24:33Z",
       "status": "NEW",
       "source": "gamesradar"
+    },
+    "730f1cc3f0aca967bdc5a7c3": {
+      "first_seen": "2026-12-07T02:44:59Z",
+      "status": "USED",
+      "source": "vgc"
+    },
+    "96650e80db23ab79145a4a6c": {
+      "first_seen": "2026-12-07T02:44:59Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "59d73604c0f3d9506879345f": {
+      "first_seen": "2026-12-07T02:44:59Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "96e1a71a464e6bb890b74a23": {
+      "first_seen": "2026-12-07T02:44:59Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "78c2a7ac3eff3622e60f389c": {
+      "first_seen": "2026-12-07T02:44:59Z",
+      "status": "NEW",
+      "source": "vgc"
     }
   },
   "digests_sent": [
@@ -1527,29 +1362,29 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T21:24:33Z",
+      "checked_at": "2026-12-07T02:44:59Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 44,
+      "entries": 45,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-06T21:24:33Z",
+      "checked_at": "2026-12-07T02:44:59Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
@@ -1557,74 +1392,52 @@
       "entries": 20,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 26,
       "new": 0,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 13,
-      "new": 1,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "new": 0,
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 7,
-      "new": 2,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "new": 0,
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 9,
-      "new": 3,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "relevant": 10,
+      "new": 5,
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 5,
-      "new": 3,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "relevant": 4,
+      "new": 0,
+      "checked_at": "2026-12-07T02:44:59Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-06T21:24:33Z"
+      "checked_at": "2026-12-07T02:44:59Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-18T12:56:45Z",
-      "sources_ok": 10,
-      "new_items": 46,
-      "published": 1,
-      "gemini_calls": 3,
-      "error_classes": [
-        "RSS_PARSE_ERROR",
-        "UNEXPECTED_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:UNEXPECTED_ERROR",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-18T21:21:23Z",
       "sources_ok": 10,
@@ -2618,6 +2431,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-07T02:44:59Z",
+      "sources_ok": 10,
+      "new_items": 5,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2640,7 +2472,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/WCUSnDP6CwC78uviCLYwfU-1920-80.jpg"
       },
       "first_seen": "2026-12-05T16:37:12Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "4d3d9166377a062eacfebe20": {
       "item": {
@@ -2872,9 +2704,93 @@
       },
       "first_seen": "2026-12-06T21:24:33Z",
       "needs_eval": true
+    },
+    "96650e80db23ab79145a4a6c": {
+      "item": {
+        "id": "96650e80db23ab79145a4a6c",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Dirty Work walkthrough",
+        "url": "https://videogameschronicle.com/guide/gta-6-dirty-work-walkthrough",
+        "summary": "Here's how to complete Dirty Work in GTA 6",
+        "published_at": "2026-12-07T00:11:24Z",
+        "content_hash": "c30df4ad4ad244237697d734",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "96650e80db23ab79145a4a6c",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-dirty-work-walkthrough-8.jpg"
+      },
+      "first_seen": "2026-12-07T02:44:59Z",
+      "needs_eval": true
+    },
+    "59d73604c0f3d9506879345f": {
+      "item": {
+        "id": "59d73604c0f3d9506879345f",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Headliners walkthrough: Pick the best VIP table guests",
+        "url": "https://videogameschronicle.com/guide/gta-6-headliners-walkthrough-pick-the-best-vip-table-guests",
+        "summary": "Here's how to complete Headliners and pick the best VIPs",
+        "published_at": "2026-12-07T00:07:59Z",
+        "content_hash": "306637ab151cceb90d10e3af",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "59d73604c0f3d9506879345f",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-headliners-walkthrough-6.jpg"
+      },
+      "first_seen": "2026-12-07T02:44:59Z",
+      "needs_eval": true
+    },
+    "96e1a71a464e6bb890b74a23": {
+      "item": {
+        "id": "96e1a71a464e6bb890b74a23",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Headliners: Best VIP guests to choose and how to maximise your earnings",
+        "url": "https://videogameschronicle.com/guide/gta-6-headliners-best-vip-guests-to-choose-and-how-to-maximise-your-earnings",
+        "summary": "Here's who to pick in the Headliners mission in GTA 6",
+        "published_at": "2026-12-06T23:33:25Z",
+        "content_hash": "bcfee2db1ed71084720f1ea7",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "96e1a71a464e6bb890b74a23",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-headliners-which-VIP-1.jpg"
+      },
+      "first_seen": "2026-12-07T02:44:59Z",
+      "needs_eval": true
+    },
+    "78c2a7ac3eff3622e60f389c": {
+      "item": {
+        "id": "78c2a7ac3eff3622e60f389c",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Power Play walkthrough: How to get the $40,000",
+        "url": "https://videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000",
+        "summary": "Here's how to complete Power Play in GTA 6",
+        "published_at": "2026-12-06T22:03:42Z",
+        "content_hash": "e22de7026754f78b9ef38dd3",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "78c2a7ac3eff3622e60f389c",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-power-play-walkthrough-4.jpg"
+      },
+      "first_seen": "2026-12-07T02:44:59Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-06T21:24:33Z",
+  "persisted_at": "2026-12-07T02:44:59Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

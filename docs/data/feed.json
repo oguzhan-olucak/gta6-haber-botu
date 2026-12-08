@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-07T12:11:45Z",
-    "last_run_at": "2026-12-07T12:11:45Z",
-    "last_successful_fetch_at": "2026-12-07T12:11:45Z",
+    "generated_at": "2026-12-08T02:23:37Z",
+    "last_run_at": "2026-12-08T02:23:37Z",
+    "last_successful_fetch_at": "2026-12-08T02:23:37Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 57,
+    "verified_total": 58,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 40,
+        "entries": 38,
         "relevant": 7,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 4,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 26,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "relevant": 23,
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 11,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "relevant": 10,
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 7,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "relevant": 6,
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 7,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "relevant": 9,
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "relevant": 3,
+        "checked_at": "2026-12-08T02:23:37Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-07T12:11:45Z"
+        "checked_at": "2026-12-08T02:23:37Z"
       }
     ]
   },
-  "hero_id": "45a18190b57ad20b4c40ec50",
+  "hero_id": "85205710787ae8fa9dfdb957",
   "featured_ids": [
     "730f1cc3f0aca967bdc5a7c3",
     "669aa8f50b8e34be3b4bb553"
   ],
   "items": [
+    {
+      "id": "85205710787ae8fa9dfdb957",
+      "title": "GTA 6'da Operation Savage Glory Görevine Yol Haritası Yayınlandı",
+      "summary": "Video Games Chronicle, GTA 6'da Operation Savage Glory görevini nasıl tamamlayacağını gösteren bir rehber yayınladığını bildiriyor. Rehberde görevde izlenmesi gereken adımlar ve ipuçları yer alıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-08T02:23:37Z",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/guide/gta-6-operation-savage-glory-walkthrough"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/59",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Operation-Savage-Glory-Walkthrough-29.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "Walkthrough for GTA 6's Operation Savage Glory Published",
+      "summary_en": "Video Games Chronicle reports that it has published a guide showing how to complete the Operation Savage Glory mission in GTA 6. The guide includes step‑by‑step instructions and tips for the mission."
+    },
     {
       "id": "4f2da73890382a930ee5c846",
       "title": "Modderlar GTA 6’da kar yağışı olasılığını keşfetti",

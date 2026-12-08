@@ -4207,7 +4207,7 @@
       "content_hashes": [
         "7a4d63abf1416d9cc14bcff3"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -4251,7 +4251,7 @@
       "content_hashes": [
         "453c254b44f3655f28f7a886"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -4309,6 +4309,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-08T02:23:37Z",
       "message_id": 59
+    },
+    {
+      "content_id": "f3bc36b8778b04d40c3c49f7",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6’da Kalkanlı Araçların Bulunduğu Yerler",
+      "summary_tr": "Insider Gaming, Grand Theft Auto 6’da kayıt edilebilen kalkanlı araçların nerelerde bulunduğunu ve bu araçların kalkanlı kalmasını nasıl sağlayabileceğini açıkladığını bildiriyor. Ancak bu bilgiler resmi bir açıklama olmadan paylaşılmıştır.",
+      "title_en": "Bulletproof Car Locations in GTA 6",
+      "summary_en": "Insider Gaming reports the locations of registerable bulletproof cars in Grand Theft Auto 6 and how to keep them bulletproof. The information is shared without any official confirmation.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/bulletproof-car-locations-gta-6": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/bulletproof-car-locations-gta-6"
+      ],
+      "source_titles": [
+        "All Bulletproof Car Locations In GTA 6 & Where To Find Them"
+      ],
+      "content_hashes": [
+        "15faf24879343b1a1f4e3fbd"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://insider-gaming.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261208115450-scaled.jpg",
+      "image_credit": "Insider Gaming",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-08T13:30:32Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-08T13:30:32Z",
+      "message_id": 60
     }
   ]
 }

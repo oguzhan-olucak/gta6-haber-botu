@@ -1,36 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-08T02:23:37Z",
-  "last_successful_fetch_at": "2026-12-08T02:23:37Z",
+  "last_run_at": "2026-12-08T13:30:32Z",
+  "last_successful_fetch_at": "2026-12-08T13:30:32Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "ced032024bd1fb80afaea798": {
-      "first_seen": "2026-11-28T04:16:08Z",
-      "status": "REVIEW_HELD",
-      "source": "insider_gaming"
-    },
-    "e5999608d783fcf5f35aada5": {
-      "first_seen": "2026-11-28T13:21:36Z",
-      "status": "USED",
-      "source": "eurogamer"
-    },
-    "6d84a6b09522bc8702a90c9f": {
-      "first_seen": "2026-11-28T13:21:36Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "53736b62226143aea2992261": {
-      "first_seen": "2026-11-28T13:21:36Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "3406b3f002bd1b5d778e2e0a": {
-      "first_seen": "2026-11-28T13:21:36Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
     "94ad383fb013d212c6994318": {
       "first_seen": "2026-11-28T21:07:28Z",
       "status": "REVIEW_HELD",
@@ -1063,42 +1038,42 @@
     },
     "d05ae4005f592fec86b2644d": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "bb10e3362ac986e7a4404685": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "afc6ef431fee745c191a1c77": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "9044f5097d3cb23c180fa13e": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "7eefc7d204956a0049c4b223": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "4d48e690b643fbc6022b231a": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "82eef7f80da35cecb8a29f65": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "509bf4c3763e9eeade4f0c0c": {
       "first_seen": "2026-12-06T21:24:33Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "730f1cc3f0aca967bdc5a7c3": {
@@ -1123,7 +1098,7 @@
     },
     "78c2a7ac3eff3622e60f389c": {
       "first_seen": "2026-12-07T02:44:59Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "4f2da73890382a930ee5c846": {
@@ -1275,6 +1250,61 @@
       "first_seen": "2026-12-08T02:23:37Z",
       "status": "NEW",
       "source": "gamesradar"
+    },
+    "f3bc36b8778b04d40c3c49f7": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "USED",
+      "source": "insider_gaming"
+    },
+    "370b76f1096ed74917ada77c": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "ac93a8802d7eeb56221bd95e": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "56f348ea44512aad4a8c2869": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "eurogamer"
+    },
+    "be3b6dc29d3155cde7526950": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "0af902a900ef5a0ecfe2bd2c": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "ce7fdbb7e582903a412fc455": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "520b5a04a3d4068928e32d51": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "ffb587470e96eb8d0ad43110": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "cfda2a0d941a4aa1feef91fb": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "aafe2dfe6936079e38700d75": {
+      "first_seen": "2026-12-08T13:30:32Z",
+      "status": "NEW",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -1293,7 +1323,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-08T02:23:37Z",
+    "GEMINI_MODEL": "2026-12-08T13:30:32Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1302,101 +1332,82 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-08T02:23:37Z",
+      "checked_at": "2026-12-08T13:30:32Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 38,
+      "entries": 37,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-08T02:23:37Z",
+      "checked_at": "2026-12-08T13:30:32Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 4,
-      "new": 3,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "new": 0,
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 23,
-      "new": 0,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "new": 1,
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 10,
-      "new": 9,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "new": 2,
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 6,
-      "new": 2,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "new": 0,
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 9,
-      "new": 9,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "relevant": 8,
+      "new": 2,
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 3,
-      "new": 3,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "relevant": 6,
+      "new": 6,
+      "checked_at": "2026-12-08T13:30:32Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-08T02:23:37Z"
+      "checked_at": "2026-12-08T13:30:32Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-19T10:46:54Z",
-      "sources_ok": 10,
-      "new_items": 15,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-19T19:12:11Z",
       "sources_ok": 10,
@@ -2390,6 +2401,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-08T13:30:32Z",
+      "sources_ok": 10,
+      "new_items": 11,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2412,7 +2442,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/Should-You-Shoot-Gustavo-in-GTA-6-2.jpg"
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "bb10e3362ac986e7a4404685": {
       "item": {
@@ -2433,7 +2463,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "afc6ef431fee745c191a1c77": {
       "item": {
@@ -2454,7 +2484,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg"
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "9044f5097d3cb23c180fa13e": {
       "item": {
@@ -2475,7 +2505,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-amateur-hour-walkthrough-5.jpg"
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7eefc7d204956a0049c4b223": {
       "item": {
@@ -2496,7 +2526,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg"
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "4d48e690b643fbc6022b231a": {
       "item": {
@@ -2517,7 +2547,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "82eef7f80da35cecb8a29f65": {
       "item": {
@@ -2538,7 +2568,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "509bf4c3763e9eeade4f0c0c": {
       "item": {
@@ -2559,7 +2589,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg"
       },
       "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "96650e80db23ab79145a4a6c": {
       "item": {
@@ -2643,7 +2673,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-power-play-walkthrough-4.jpg"
       },
       "first_seen": "2026-12-07T02:44:59Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "fc208f807a75157dca2e4e04": {
       "item": {
@@ -3232,9 +3262,219 @@
       },
       "first_seen": "2026-12-08T02:23:37Z",
       "needs_eval": true
+    },
+    "370b76f1096ed74917ada77c": {
+      "item": {
+        "id": "370b76f1096ed74917ada77c",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: All Scarface easter eggs and references",
+        "url": "https://videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references",
+        "summary": "All Scarface easter eggs and the cosmetics that let you cosplay as Tony Montana in Grand Theft Auto 6",
+        "published_at": "2026-12-08T12:53:39Z",
+        "content_hash": "f9fb13496df0d7d831fcd7bd",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "370b76f1096ed74917ada77c",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Scarface-easter-eggs-and-references-13.jpg"
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "ac93a8802d7eeb56221bd95e": {
+      "item": {
+        "id": "ac93a8802d7eeb56221bd95e",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
+        "url": "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch",
+        "summary": "A GTA 6 glitch that allowed players to clip through walls has been fixed, and it undoes several key exploits. The post GTA 6 Update Fixes Notorious Wall-Clipping Glitch appeared first on Insider Gaming .",
+        "published_at": "2026-12-08T12:50:54Z",
+        "content_hash": "4ce5b98720111b6619cddb35",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ac93a8802d7eeb56221bd95e",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "56f348ea44512aad4a8c2869": {
+      "item": {
+        "id": "56f348ea44512aad4a8c2869",
+        "source_id": "eurogamer",
+        "source_name": "Eurogamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "eurogamer",
+        "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+        "url": "https://eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+        "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more",
+        "published_at": "2026-12-08T12:21:30Z",
+        "content_hash": "102526628be0246b6b54ad0e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "56f348ea44512aad4a8c2869",
+        "image_url": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "be3b6dc29d3155cde7526950": {
+      "item": {
+        "id": "be3b6dc29d3155cde7526950",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "What Do Family Savings Do in GTA 6—Should You Save $2 Million in BuckMe?",
+        "url": "https://insider-gaming.com/family-savings-gta-6",
+        "summary": "GTA 6 encourages you to save money through the game, but find out what it actually does and if you really need to. The post What Do Family Savings Do in GTA 6—Should You Save $2 Million in BuckMe? appeared first on Insider Gaming .",
+        "published_at": "2026-12-08T12:07:19Z",
+        "content_hash": "5209dce50c72a97aa249bb39",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "be3b6dc29d3155cde7526950",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "0af902a900ef5a0ecfe2bd2c": {
+      "item": {
+        "id": "0af902a900ef5a0ecfe2bd2c",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Here's what you can do with GTA 6 watches",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-watches",
+        "summary": "Watches in GTA 6 aren't a type of loot that can be sold",
+        "published_at": "2026-12-08T11:55:52Z",
+        "content_hash": "c2ea6b8f27e24b335860ad78",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "0af902a900ef5a0ecfe2bd2c",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/RcwwozRQAQNX7pmQhE67M3-1920-80.jpg"
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "ce7fdbb7e582903a412fc455": {
+      "item": {
+        "id": "ce7fdbb7e582903a412fc455",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
+        "url": "https://videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs",
+        "summary": "The version 930.087.001 patch is available now",
+        "published_at": "2026-12-08T11:55:01Z",
+        "content_hash": "e9c09d695ed6bec047e6b72d",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ce7fdbb7e582903a412fc455",
+        "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic27.jpg"
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "520b5a04a3d4068928e32d51": {
+      "item": {
+        "id": "520b5a04a3d4068928e32d51",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems",
+        "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems",
+        "summary": "It looks like the GTA 6 stash bag glitch people were using to make loads of cash has been patched out by Rockstar Games. The post GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems appeared first on Insider Gaming .",
+        "published_at": "2026-12-08T11:46:02Z",
+        "content_hash": "41faf7ee9ef31b78c329c84a",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "520b5a04a3d4068928e32d51",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "ffb587470e96eb8d0ad43110": {
+      "item": {
+        "id": "ffb587470e96eb8d0ad43110",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "New GTA 6 update fixes progression blockers and more",
+        "url": "https://gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone",
+        "summary": "Jason and Lucia can no longer clip through the map when using their phones, either",
+        "published_at": "2026-12-08T11:30:41Z",
+        "content_hash": "55b5bb0fb6dcc2ef6fb0de74",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ffb587470e96eb8d0ad43110",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg"
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "cfda2a0d941a4aa1feef91fb": {
+      "item": {
+        "id": "cfda2a0d941a4aa1feef91fb",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 6 December 8 Update—Full Patch Notes & Download Size",
+        "url": "https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size",
+        "summary": "Here's everything you need to know about December 8's patch notes for Grand Theft Auto 6, including file size and changes. The post GTA 6 December 8 Update—Full Patch Notes & Download Size appeared first on Insider Gaming .",
+        "published_at": "2026-12-08T11:14:58Z",
+        "content_hash": "9bf2d0659f7547a51b5cf493",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "cfda2a0d941a4aa1feef91fb",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
+    },
+    "aafe2dfe6936079e38700d75": {
+      "item": {
+        "id": "aafe2dfe6936079e38700d75",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "New GTA 6 Update Today Features Several Key Mission and Autosave Fixes",
+        "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game",
+        "summary": "Rockstar Games has published a fresh GTA 6 update, pulling more optimizations and improvements into the game a week after the last one. The post New GTA 6 Update Today Features Several Key Mission and Autosave Fixes appeared first on Insider Gaming .",
+        "published_at": "2026-12-08T11:14:41Z",
+        "content_hash": "65e41db7f79dd17ee0ce2f25",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "aafe2dfe6936079e38700d75",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-08T13:30:32Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-08T02:23:37Z",
+  "persisted_at": "2026-12-08T13:30:32Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

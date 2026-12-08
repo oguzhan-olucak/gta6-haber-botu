@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-08T02:23:37Z",
-    "last_run_at": "2026-12-08T02:23:37Z",
-    "last_successful_fetch_at": "2026-12-08T02:23:37Z",
+    "generated_at": "2026-12-08T13:30:32Z",
+    "last_run_at": "2026-12-08T13:30:32Z",
+    "last_successful_fetch_at": "2026-12-08T13:30:32Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 58,
+    "verified_total": 59,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 38,
+        "entries": 37,
         "relevant": 7,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 4,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 23,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 10,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 6,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 9,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "relevant": 8,
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 3,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "relevant": 6,
+        "checked_at": "2026-12-08T13:30:32Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-08T02:23:37Z"
+        "checked_at": "2026-12-08T13:30:32Z"
       }
     ]
   },
-  "hero_id": "85205710787ae8fa9dfdb957",
+  "hero_id": "f3bc36b8778b04d40c3c49f7",
   "featured_ids": [
-    "730f1cc3f0aca967bdc5a7c3",
-    "669aa8f50b8e34be3b4bb553"
+    "85205710787ae8fa9dfdb957",
+    "730f1cc3f0aca967bdc5a7c3"
   ],
   "items": [
+    {
+      "id": "f3bc36b8778b04d40c3c49f7",
+      "title": "GTA 6’da Kalkanlı Araçların Bulunduğu Yerler",
+      "summary": "Insider Gaming, Grand Theft Auto 6’da kayıt edilebilen kalkanlı araçların nerelerde bulunduğunu ve bu araçların kalkanlı kalmasını nasıl sağlayabileceğini açıkladığını bildiriyor. Ancak bu bilgiler resmi bir açıklama olmadan paylaşılmıştır.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-08T13:30:32Z",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/bulletproof-car-locations-gta-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/60",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261208115450-scaled.jpg",
+      "image_credit": "Insider Gaming",
+      "title_en": "Bulletproof Car Locations in GTA 6",
+      "summary_en": "Insider Gaming reports the locations of registerable bulletproof cars in Grand Theft Auto 6 and how to keep them bulletproof. The information is shared without any official confirmation."
+    },
     {
       "id": "85205710787ae8fa9dfdb957",
       "title": "GTA 6'da Operation Savage Glory Görevine Yol Haritası Yayınlandı",

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-08T13:30:32Z",
-    "last_run_at": "2026-12-08T13:30:32Z",
-    "last_successful_fetch_at": "2026-12-08T13:30:32Z",
+    "generated_at": "2026-12-09T00:20:57Z",
+    "last_run_at": "2026-12-09T00:20:57Z",
+    "last_successful_fetch_at": "2026-12-09T00:20:57Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 59,
+    "verified_total": 60,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 37,
         "relevant": 7,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "empty",
-        "entries": 0,
+        "state": "ok",
+        "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 4,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "relevant": 9,
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 23,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 10,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "relevant": 7,
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 6,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "relevant": 5,
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 8,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "relevant": 7,
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 6,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "relevant": 2,
+        "checked_at": "2026-12-09T00:20:57Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,50 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-08T13:30:32Z"
+        "checked_at": "2026-12-09T00:20:57Z"
       }
     ]
   },
-  "hero_id": "f3bc36b8778b04d40c3c49f7",
+  "hero_id": "062c3e63a41fdab5d5786e02",
   "featured_ids": [
-    "85205710787ae8fa9dfdb957",
-    "730f1cc3f0aca967bdc5a7c3"
+    "f3bc36b8778b04d40c3c49f7",
+    "85205710787ae8fa9dfdb957"
   ],
   "items": [
+    {
+      "id": "062c3e63a41fdab5d5786e02",
+      "title": "GTA 6, BAFTA 2027 Oyun Ödülleri Uzun Listesinde 12 Adaylıkla Öne Çıktı",
+      "summary": "Video Games Chronicle ve IGN'in bildirdiğine göre GTA 6, BAFTA 2027 Oyun Ödülleri uzun listesinde 12 adaylık alarak listenin en çok aday gösterilen oyunu konumunda. Uzun listede toplam 60 oyun bulunuyor ve kazananların Nisan ayında açıklanacağı belirtiliyor.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-09T00:20:57Z",
+      "why_this_label": "2 bağımsız yayın: IGN, Video Games Chronicle",
+      "source_strength": 75,
+      "editorial_priority": 88,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations"
+        },
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/61",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "GTA 6 Leads BAFTA 2027 Games Awards Longlist with 12 Nominations",
+      "summary_en": "According to Video Games Chronicle and IGN, GTA 6 appears on the BAFTA 2027 Games Awards longlist with 12 nominations, making it the most-nominated title. The longlist comprises 60 games, and the winners are slated to be announced in April."
+    },
     {
       "id": "f3bc36b8778b04d40c3c49f7",
       "title": "GTA 6’da Kalkanlı Araçların Bulunduğu Yerler",

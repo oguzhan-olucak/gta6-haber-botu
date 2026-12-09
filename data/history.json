@@ -4353,6 +4353,55 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-08T13:30:32Z",
       "message_id": 60
+    },
+    {
+      "content_id": "062c3e63a41fdab5d5786e02",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6, BAFTA 2027 Oyun Ödülleri Uzun Listesinde 12 Adaylıkla Öne Çıktı",
+      "summary_tr": "Video Games Chronicle ve IGN'in bildirdiğine göre GTA 6, BAFTA 2027 Oyun Ödülleri uzun listesinde 12 adaylık alarak listenin en çok aday gösterilen oyunu konumunda. Uzun listede toplam 60 oyun bulunuyor ve kazananların Nisan ayında açıklanacağı belirtiliyor.",
+      "title_en": "GTA 6 Leads BAFTA 2027 Games Awards Longlist with 12 Nominations",
+      "summary_en": "According to Video Games Chronicle and IGN, GTA 6 appears on the BAFTA 2027 Games Awards longlist with 12 nominations, making it the most-nominated title. The longlist comprises 60 games, and the winners are slated to be announced in April.",
+      "why_this_label": "2 bağımsız yayın: IGN, Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations": "Video Games Chronicle",
+        "https://ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist": "IGN"
+      },
+      "source_strength": 75,
+      "editorial_priority": 88,
+      "publish_reason": "2 bağımsız yayın: IGN, Video Games Chronicle",
+      "independent_origins": [
+        "ign",
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations",
+        "https://ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist"
+      ],
+      "source_titles": [
+        "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
+        "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations"
+      ],
+      "content_hashes": [
+        "12b32aa6d000caecc6d9a345",
+        "e0d89ad1403d74a4927e0b84"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg",
+      "image_credit": "Video Games Chronicle",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-09T00:20:57Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-09T00:20:57Z",
+      "message_id": 61
     }
   ]
 }

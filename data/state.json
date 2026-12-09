@@ -1,76 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-08T13:30:32Z",
-  "last_successful_fetch_at": "2026-12-08T13:30:32Z",
+  "last_run_at": "2026-12-09T00:20:57Z",
+  "last_successful_fetch_at": "2026-12-09T00:20:57Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "94ad383fb013d212c6994318": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "REVIEW_HELD",
-      "source": "insider_gaming"
-    },
-    "d790c4ec171fa76dba195046": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "USED",
-      "source": "insider_gaming"
-    },
-    "5945057126bbf1ce6b4dc790": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "REVIEW_HELD",
-      "source": "vgc"
-    },
-    "1708d1f73f43b46f92737bff": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "USED",
-      "source": "insider_gaming"
-    },
-    "795cfe14bd4941ec6e21d9e7": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "USED",
-      "source": "insider_gaming"
-    },
-    "3f814c46272124061643899f": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "8978f1729f70ed0d39b62646": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "93770fc7ca623cf8131d8e17": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "4952b4331f81e103fa682f98": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "aedbed16a205ab702f2d842d": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "eaa521133035805f925db7c4": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "2e752bd78708f1cf8062f941": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "f803789e7f9fdb08ef19116f": {
-      "first_seen": "2026-11-28T21:07:28Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
     "7389b57c473994ac6370ac7d": {
       "first_seen": "2026-11-29T02:22:13Z",
       "status": "REVIEW_HELD",
@@ -1083,17 +1018,17 @@
     },
     "96650e80db23ab79145a4a6c": {
       "first_seen": "2026-12-07T02:44:59Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "59d73604c0f3d9506879345f": {
       "first_seen": "2026-12-07T02:44:59Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "96e1a71a464e6bb890b74a23": {
       "first_seen": "2026-12-07T02:44:59Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "78c2a7ac3eff3622e60f389c": {
@@ -1108,17 +1043,17 @@
     },
     "fc208f807a75157dca2e4e04": {
       "first_seen": "2026-12-07T12:11:45Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "a4d925319fc0204013c15cd1": {
       "first_seen": "2026-12-07T12:11:45Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "b7157e021a47f13a30ed5af4": {
       "first_seen": "2026-12-07T12:11:45Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "85205710787ae8fa9dfdb957": {
@@ -1233,7 +1168,7 @@
     },
     "7fdc2f5b803bc53839b31d28": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "DUPLICATE",
       "source": "gamesradar"
     },
     "ad4dc2de1645e8574fe6c5b1": {
@@ -1305,6 +1240,111 @@
       "first_seen": "2026-12-08T13:30:32Z",
       "status": "NEW",
       "source": "insider_gaming"
+    },
+    "fd0a9e3b5eb4cd42d1860265": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "USED",
+      "source": "ign"
+    },
+    "8618bca2660e8128c9608e45": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "1d5ba8bebdf8d18057a04f02": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "f98d8f3c57de7de154e8de51": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "8d7297642701d0bf47ff56cf": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "c7e46049809aa49e0c52e7f9": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "0be9abea85f094d225e92bbb": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "33b91d0c4e8eb233f5166426": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "f44b116209eea908286f71e6": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "2ebb96681e6af42794dadd4f": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "062c3e63a41fdab5d5786e02": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "USED",
+      "source": "vgc"
+    },
+    "1abb393e11f8ee995b52430a": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "98ac475814e251a886e67610": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "df916a980a8bf2c968b76220": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "4b7e33580a345adb2372ea71": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "fe3bbc1ec5a94fb51fa37a9c": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "b501ee335c9770bb802c006b": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "17c599c206214a0f69b53ae1": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "3c003c343a299d31f1c8a7b8": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "fd5e9f145b51aa459ef4e687": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "73f3ca5d9786e6cf2225e4f4": {
+      "first_seen": "2026-12-09T00:20:57Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -1323,7 +1363,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-08T13:30:32Z",
+    "GEMINI_MODEL": "2026-12-09T00:20:57Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1332,7 +1372,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-08T13:30:32Z",
+      "checked_at": "2026-12-09T00:20:57Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -1340,93 +1380,73 @@
       "entries": 37,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 0,
+      "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-08T13:30:32Z",
-      "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "relevant": 9,
+      "new": 7,
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 23,
-      "new": 1,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "new": 0,
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 10,
-      "new": 2,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "relevant": 7,
+      "new": 5,
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
-      "relevant": 6,
+      "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 8,
-      "new": 2,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "relevant": 7,
+      "new": 7,
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 6,
-      "new": 6,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "relevant": 2,
+      "new": 2,
+      "checked_at": "2026-12-09T00:20:57Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-08T13:30:32Z"
+      "checked_at": "2026-12-09T00:20:57Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-19T19:12:11Z",
-      "sources_ok": 10,
-      "new_items": 60,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-20T01:22:13Z",
       "sources_ok": 10,
@@ -2420,261 +2440,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-09T00:20:57Z",
+      "sources_ok": 10,
+      "new_items": 21,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "d05ae4005f592fec86b2644d": {
-      "item": {
-        "id": "d05ae4005f592fec86b2644d",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
-        "url": "https://videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6",
-        "summary": "Here's what happens if you shoot Gustavo or don't in GTA 6",
-        "published_at": "2026-12-06T20:02:39Z",
-        "content_hash": "aa57911cf5941bae47d4c805",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "d05ae4005f592fec86b2644d",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/Should-You-Shoot-Gustavo-in-GTA-6-2.jpg"
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "bb10e3362ac986e7a4404685": {
-      "item": {
-        "id": "bb10e3362ac986e7a4404685",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
-        "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes",
-        "summary": "Writer Elizabeth Gauvey-Kern says GTA 6 is still very much GTA but built around persistent stakes. The post GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says appeared first on Insider Gaming .",
-        "published_at": "2026-12-06T20:00:41Z",
-        "content_hash": "83957505311ef46ffd972e4e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "bb10e3362ac986e7a4404685",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "afc6ef431fee745c191a1c77": {
-      "item": {
-        "id": "afc6ef431fee745c191a1c77",
-        "source_id": "pcgamer",
-        "source_name": "PC Gamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-        "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026",
-        "summary": "It's a weird time for enjoying games on the personal computer.",
-        "published_at": "2026-12-06T19:39:10Z",
-        "content_hash": "e937be74702e557413a6ceb4",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "afc6ef431fee745c191a1c77",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg"
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "9044f5097d3cb23c180fa13e": {
-      "item": {
-        "id": "9044f5097d3cb23c180fa13e",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Amateur Hour mission walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-amateur-hour-walkthrough",
-        "summary": "Here's how to complete Amateur Hour in GTA 6",
-        "published_at": "2026-12-06T19:24:08Z",
-        "content_hash": "dcdabe11c01703ee4469158d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "9044f5097d3cb23c180fa13e",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-amateur-hour-walkthrough-5.jpg"
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "7eefc7d204956a0049c4b223": {
-      "item": {
-        "id": "7eefc7d204956a0049c4b223",
-        "source_id": "pcgamer",
-        "source_name": "PC Gamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-        "url": "https://pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city",
-        "summary": "Neat.",
-        "published_at": "2026-12-06T18:27:58Z",
-        "content_hash": "7ea174d3d91e357e6059c290",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7eefc7d204956a0049c4b223",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg"
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "4d48e690b643fbc6022b231a": {
-      "item": {
-        "id": "4d48e690b643fbc6022b231a",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained",
-        "url": "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained",
-        "summary": "If you climb the Cellerichain in GTA 6, you'll eventually be asked by Cecilia to kill Andy, but should you? Can you? Find out here. The post Should You Kill Andy in GTA 6? Cellerica Mission Ending, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-06T15:36:34Z",
-        "content_hash": "87de9dd612432b1a80c56583",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "4d48e690b643fbc6022b231a",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "82eef7f80da35cecb8a29f65": {
-      "item": {
-        "id": "82eef7f80da35cecb8a29f65",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Should You Take Steroids in GTA 6? Lucia Gym Missions, Explained",
-        "url": "https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained",
-        "summary": "In Chapter Four of GTA 6, Lucia is offered steroids in the gym, but should she take them? Here are both outcomes, explained. The post Should You Take Steroids in GTA 6? Lucia Gym Missions, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-06T15:27:43Z",
-        "content_hash": "7341d9055636269936c8fbd4",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "82eef7f80da35cecb8a29f65",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "509bf4c3763e9eeade4f0c0c": {
-      "item": {
-        "id": "509bf4c3763e9eeade4f0c0c",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself",
-        "summary": "Lucia and Jason have something else on their mind",
-        "published_at": "2026-12-06T13:41:46Z",
-        "content_hash": "ed6221d0bf1b90777fcb0066",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "509bf4c3763e9eeade4f0c0c",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg"
-      },
-      "first_seen": "2026-12-06T21:24:33Z",
-      "needs_eval": false
-    },
-    "96650e80db23ab79145a4a6c": {
-      "item": {
-        "id": "96650e80db23ab79145a4a6c",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Dirty Work walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-dirty-work-walkthrough",
-        "summary": "Here's how to complete Dirty Work in GTA 6",
-        "published_at": "2026-12-07T00:11:24Z",
-        "content_hash": "c30df4ad4ad244237697d734",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "96650e80db23ab79145a4a6c",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-dirty-work-walkthrough-8.jpg"
-      },
-      "first_seen": "2026-12-07T02:44:59Z",
-      "needs_eval": true
-    },
-    "59d73604c0f3d9506879345f": {
-      "item": {
-        "id": "59d73604c0f3d9506879345f",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Headliners walkthrough: Pick the best VIP table guests",
-        "url": "https://videogameschronicle.com/guide/gta-6-headliners-walkthrough-pick-the-best-vip-table-guests",
-        "summary": "Here's how to complete Headliners and pick the best VIPs",
-        "published_at": "2026-12-07T00:07:59Z",
-        "content_hash": "306637ab151cceb90d10e3af",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "59d73604c0f3d9506879345f",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-headliners-walkthrough-6.jpg"
-      },
-      "first_seen": "2026-12-07T02:44:59Z",
-      "needs_eval": true
-    },
-    "96e1a71a464e6bb890b74a23": {
-      "item": {
-        "id": "96e1a71a464e6bb890b74a23",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Headliners: Best VIP guests to choose and how to maximise your earnings",
-        "url": "https://videogameschronicle.com/guide/gta-6-headliners-best-vip-guests-to-choose-and-how-to-maximise-your-earnings",
-        "summary": "Here's who to pick in the Headliners mission in GTA 6",
-        "published_at": "2026-12-06T23:33:25Z",
-        "content_hash": "bcfee2db1ed71084720f1ea7",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "96e1a71a464e6bb890b74a23",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-headliners-which-VIP-1.jpg"
-      },
-      "first_seen": "2026-12-07T02:44:59Z",
-      "needs_eval": true
-    },
-    "78c2a7ac3eff3622e60f389c": {
-      "item": {
-        "id": "78c2a7ac3eff3622e60f389c",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Power Play walkthrough: How to get the $40,000",
-        "url": "https://videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000",
-        "summary": "Here's how to complete Power Play in GTA 6",
-        "published_at": "2026-12-06T22:03:42Z",
-        "content_hash": "e22de7026754f78b9ef38dd3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "78c2a7ac3eff3622e60f389c",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-power-play-walkthrough-4.jpg"
-      },
-      "first_seen": "2026-12-07T02:44:59Z",
-      "needs_eval": false
-    },
     "fc208f807a75157dca2e4e04": {
       "item": {
         "id": "fc208f807a75157dca2e4e04",
@@ -2694,7 +2481,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-team-building-walkthrough-2.jpg"
       },
       "first_seen": "2026-12-07T12:11:45Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "a4d925319fc0204013c15cd1": {
       "item": {
@@ -2715,7 +2502,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-delivery-method-walkthrough-2.jpg"
       },
       "first_seen": "2026-12-07T12:11:45Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "b7157e021a47f13a30ed5af4": {
       "item": {
@@ -2736,7 +2523,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-fully-catered-walkthrough-3.jpg"
       },
       "first_seen": "2026-12-07T12:11:45Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "affcff02cc5ce7b696b8d4f6": {
       "item": {
@@ -3179,27 +2966,6 @@
       "first_seen": "2026-12-08T02:23:37Z",
       "needs_eval": true
     },
-    "7fdc2f5b803bc53839b31d28": {
-      "item": {
-        "id": "7fdc2f5b803bc53839b31d28",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to find bulletproof cars in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars",
-        "summary": "The Devil's Rope Gauntlet and Bourbon Windsor are two GTA 6 bulletproof cars you can steal from gang hideouts",
-        "published_at": "2026-12-07T15:51:13Z",
-        "content_hash": "4275cddaeeed067913e01f88",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7fdc2f5b803bc53839b31d28",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/dpgtVBKtQgCnepyRX9Lz8h-1920-80.jpg"
-      },
-      "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
-    },
     "ad4dc2de1645e8574fe6c5b1": {
       "item": {
         "id": "ad4dc2de1645e8574fe6c5b1",
@@ -3472,9 +3238,408 @@
       },
       "first_seen": "2026-12-08T13:30:32Z",
       "needs_eval": true
+    },
+    "8618bca2660e8128c9608e45": {
+      "item": {
+        "id": "8618bca2660e8128c9608e45",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things",
+        "summary": "\"It's how Lucia greets you when you come home or when Jason greets you\"",
+        "published_at": "2026-12-08T21:26:40Z",
+        "content_hash": "5ab0ded09c2e02ccaf4ea6db",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "8618bca2660e8128c9608e45",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/ZXZG5Fz6pTkbGmN9zrfbvN-1920-80.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "1d5ba8bebdf8d18057a04f02": {
+      "item": {
+        "id": "1d5ba8bebdf8d18057a04f02",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+        "url": "https://ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
+        "summary": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together.",
+        "published_at": "2026-12-08T19:42:48Z",
+        "content_hash": "216606290018f9d3cfe0d813",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "1d5ba8bebdf8d18057a04f02",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/08/gta-6-jason-flashlight-1796756649848.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "f98d8f3c57de7de154e8de51": {
+      "item": {
+        "id": "f98d8f3c57de7de154e8de51",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "Leon Kennedy, Lucia Caminos Enter Pornhub’s Top 10 Most-Searched Video Game Characters of 2026",
+        "url": "https://ign.com/articles/leon-kennedy-lucia-caminos-enter-pornhubs-top-10-most-searched-video-game-characters-of-2026",
+        "summary": "Leon Kennedy has officially made his way into the list of Pornhub’s most-searched video game characters of 2026, alongside newcomer Lucia Caminos thanks to her debut in GTA 6.",
+        "published_at": "2026-12-08T19:34:31Z",
+        "content_hash": "97ec6598a4273571718160ff",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "f98d8f3c57de7de154e8de51",
+        "image_url": "https://assets-prd.ignimgs.com/2026/01/28/tgas-2025-resident-evil-leon-1769613068763.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "8d7297642701d0bf47ff56cf": {
+      "item": {
+        "id": "8d7297642701d0bf47ff56cf",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
+        "url": "https://ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
+        "summary": "It's no secret that millions of players are neck-deep in GTA 6's fictional Florida, as day-one sales alone were a staggering 32.5 million copies, making it the biggest launch in entertainment history. Demand for Grand Theft Auto 6 has been so strong that PS5 and Xbox Series X and Series S consoles have become difficult to find on store shelves, with Sony resorting to posting preorders for refurbished PS5s. Now, there's another way to start your new life in Leonida, and you don't even need a console to do it: Samsung has announced that GTA 6 is now playable directly through select Samsung Smart TVs via Xbox Cloud Gaming and the Xbox app on the TV.",
+        "published_at": "2026-12-08T18:51:04Z",
+        "content_hash": "f4dc1143220a24c9323c46ff",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "8d7297642701d0bf47ff56cf",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/08/jason-duval-12-1796755704254.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "c7e46049809aa49e0c52e7f9": {
+      "item": {
+        "id": "c7e46049809aa49e0c52e7f9",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6-Inspired App Lets You Send Your Significant Other on Real-Life Missions",
+        "url": "https://ign.com/articles/gta-6-inspired-app-lets-you-send-your-significant-other-on-real-life-missions",
+        "summary": "The GTA 6 Missions app, built by developer Jess Yin, lets you send your partner on real-life errands, with a Miami map and pink hearts.",
+        "published_at": "2026-12-08T18:50:19Z",
+        "content_hash": "99dea270e6a3add437face76",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "c7e46049809aa49e0c52e7f9",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/08/gta-6-soundtrack-1789662158949-background-removed-1796751732588.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "0be9abea85f094d225e92bbb": {
+      "item": {
+        "id": "0be9abea85f094d225e92bbb",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "All Character Deaths in GTA 6—Every Death Scene",
+        "url": "https://insider-gaming.com/major-character-deaths-gta-6",
+        "summary": "Rockstar Games isn't afraid to bring down the curtain on major characters in its games, so here's every key death in GTA 6. The post All Character Deaths in GTA 6—Every Death Scene appeared first on Insider Gaming .",
+        "published_at": "2026-12-08T18:19:38Z",
+        "content_hash": "cbbbca6ea6a1f45293daf981",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "0be9abea85f094d225e92bbb",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "33b91d0c4e8eb233f5166426": {
+      "item": {
+        "id": "33b91d0c4e8eb233f5166426",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
+        "url": "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming",
+        "summary": "GTA 6 is now playable on supported Samsung Smart TVs through Xbox Cloud Gaming, giving players another way to experience Rockstar's blockbuster The post Xbox Brings GTA 6 to Samsung Smart TVs Without a Console appeared first on Insider Gaming .",
+        "published_at": "2026-12-08T18:15:13Z",
+        "content_hash": "3c0758455e0ea59584d2b911",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "33b91d0c4e8eb233f5166426",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "f44b116209eea908286f71e6": {
+      "item": {
+        "id": "f44b116209eea908286f71e6",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Protective Custody walkthrough: Should you proceed or postpone?",
+        "url": "https://videogameschronicle.com/guide/gta-6-protective-custody-walkthrough-should-you-proceed-or-postpone",
+        "summary": "What happens if you proceed or postpone Protective Custody in GTA 6",
+        "published_at": "2026-12-08T17:32:06Z",
+        "content_hash": "6aad956f51b08176ce0058f8",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "f44b116209eea908286f71e6",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-protective-custody-proceed-or-postpone-32.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "2ebb96681e6af42794dadd4f": {
+      "item": {
+        "id": "2ebb96681e6af42794dadd4f",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: Ten Pin trophy and achievement guide",
+        "url": "https://videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide",
+        "summary": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6",
+        "published_at": "2026-12-08T17:11:07Z",
+        "content_hash": "0294e94945a1e59f78913009",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "2ebb96681e6af42794dadd4f",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Ten-Pin-trophy-and-achievement-guide-1.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "1abb393e11f8ee995b52430a": {
+      "item": {
+        "id": "1abb393e11f8ee995b52430a",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: Sneakthief trophy and achievement guide",
+        "url": "https://videogameschronicle.com/guide/gta-6-sneakthief-trophy-achievement-guide",
+        "summary": "How to unlock the Sneakthief trophy and achievement in Grand Theft Auto 6",
+        "published_at": "2026-12-08T17:09:11Z",
+        "content_hash": "dbefd3313647fd0739358624",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "1abb393e11f8ee995b52430a",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Sneakthief-trophy-and-achievement-guide-7.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "98ac475814e251a886e67610": {
+      "item": {
+        "id": "98ac475814e251a886e67610",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: In The Beginning… trophy and achievement guide",
+        "url": "https://videogameschronicle.com/guide/gta-6-in-the-beginning-trophy-achievement-guide",
+        "summary": "How to unlock the In The Beginning... trophy and achievement in Grand Theft Auto 6",
+        "published_at": "2026-12-08T17:06:12Z",
+        "content_hash": "edab1896abf37d45fd830a8d",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "98ac475814e251a886e67610",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-In-The-Beginning…-trophy-and-achievement-guide-2.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "df916a980a8bf2c968b76220": {
+      "item": {
+        "id": "df916a980a8bf2c968b76220",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
+        "url": "https://gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit",
+        "summary": "Back to making an honest living",
+        "published_at": "2026-12-08T17:00:00Z",
+        "content_hash": "fab8a29416e74b714d81af3c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "df916a980a8bf2c968b76220",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "4b7e33580a345adb2372ea71": {
+      "item": {
+        "id": "4b7e33580a345adb2372ea71",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Spending too much money on Jason and Lucia creates a narrative dissonance in GTA 6, but I don't care",
+        "url": "https://gamesradar.com/games/grand-theft-auto/spending-too-much-money-on-jason-and-lucia-creates-a-narrative-dissonance-in-gta-6-but-i-dont-care",
+        "summary": "I'm in no rush to leave Vice City, so I'm choosing to fill up the wardrobe as our joint BuckMe account languishes",
+        "published_at": "2026-12-08T16:30:00Z",
+        "content_hash": "9ac21626897c8ed8fb2471fa",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "4b7e33580a345adb2372ea71",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/Wvn7arhVqwtJhFypCn5DnJ-1920-80.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "fe3bbc1ec5a94fb51fa37a9c": {
+      "item": {
+        "id": "fe3bbc1ec5a94fb51fa37a9c",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Where to get a GTA 6 Gallivanter Baller ST-D",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-gallivanter-baller-st-d",
+        "summary": "If you want a GTA 6 Gallivanter Baller ST-D for Randy, here's where you need to look",
+        "published_at": "2026-12-08T15:51:26Z",
+        "content_hash": "40c7a4b1add670d599375a47",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "fe3bbc1ec5a94fb51fa37a9c",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/3W3UxRDwea4dm2x4YdQ8FC-1920-80.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "b501ee335c9770bb802c006b": {
+      "item": {
+        "id": "b501ee335c9770bb802c006b",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Infinite Money Glitch Seemingly Removed in Latest Update",
+        "url": "https://ign.com/articles/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
+        "summary": "The most recent GTA 6 update appears to have put an end to a popular infinite money glitch.",
+        "published_at": "2026-12-08T15:43:26Z",
+        "content_hash": "22114189ac0297f5d45aa4ef",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "b501ee335c9770bb802c006b",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-benefts-1794997452264.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "17c599c206214a0f69b53ae1": {
+      "item": {
+        "id": "17c599c206214a0f69b53ae1",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Dev makes GTA 6-inspired app to send her boyfriend on real missions – and you can use it too",
+        "url": "https://gamesradar.com/games/grand-theft-auto/dev-makes-gta-6-inspired-app-to-send-her-boyfriend-on-real-missions-like-getting-her-coffee-and-you-can-use-it-too",
+        "summary": "Your partner will appreciate this",
+        "published_at": "2026-12-08T15:24:00Z",
+        "content_hash": "7528f4d0a87280fe8c97d534",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "17c599c206214a0f69b53ae1",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/do7gns8aaX5bUxLXn8uXwZ-1920-80.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "3c003c343a299d31f1c8a7b8": {
+      "item": {
+        "id": "3c003c343a299d31f1c8a7b8",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: Pfister Growler vehicle location",
+        "url": "https://videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location",
+        "summary": "Where to find a Pfister Growler for free in Grand Theft Auto 6",
+        "published_at": "2026-12-08T14:34:22Z",
+        "content_hash": "ea8ffe7ecdc108f9f242a1b0",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "3c003c343a299d31f1c8a7b8",
+        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Randys-Wish-List-car-locations-14.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "fd5e9f145b51aa459ef4e687": {
+      "item": {
+        "id": "fd5e9f145b51aa459ef4e687",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: Buckingham Windsor Drop vehicle location",
+        "url": "https://videogameschronicle.com/guide/gta-6-buckingham-windsor-drop-vehicle-location",
+        "summary": "Where to find a Buckingham Windsor Drop in Grand Theft Auto 6",
+        "published_at": "2026-12-08T14:20:50Z",
+        "content_hash": "ff67c3bcc03184df02d61cd9",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "fd5e9f145b51aa459ef4e687",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Bravado-Gauntlet-Hellfire-vehicle-location-3.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
+    },
+    "73f3ca5d9786e6cf2225e4f4": {
+      "item": {
+        "id": "73f3ca5d9786e6cf2225e4f4",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes",
+        "url": "https://ign.com/articles/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
+        "summary": "A new GTA 6 patch has just been released for PS5 and Xbox Series X/S which addresses autosave issues, problems with wanted levels not being applied correctly, and fixes critical mission bugs.",
+        "published_at": "2026-12-08T12:46:09Z",
+        "content_hash": "9299478309a5994a1f6023c5",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "73f3ca5d9786e6cf2225e4f4",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/19/early-weapons1-1795092418085.jpg"
+      },
+      "first_seen": "2026-12-09T00:20:57Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-08T13:30:32Z",
+  "persisted_at": "2026-12-09T00:20:57Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-09T00:20:57Z",
-    "last_run_at": "2026-12-09T00:20:57Z",
-    "last_successful_fetch_at": "2026-12-09T00:20:57Z",
+    "generated_at": "2026-12-09T11:45:25Z",
+    "last_run_at": "2026-12-09T11:45:25Z",
+    "last_successful_fetch_at": "2026-12-09T11:45:25Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 60,
+    "verified_total": 61,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 37,
-        "relevant": 7,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "entries": 35,
+        "relevant": 8,
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 1,
+        "state": "empty",
+        "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 9,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "relevant": 8,
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 23,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 7,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 5,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 7,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "relevant": 6,
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,50 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-09T00:20:57Z"
+        "checked_at": "2026-12-09T11:45:25Z"
       }
     ]
   },
-  "hero_id": "062c3e63a41fdab5d5786e02",
+  "hero_id": "8d7297642701d0bf47ff56cf",
   "featured_ids": [
-    "f3bc36b8778b04d40c3c49f7",
-    "85205710787ae8fa9dfdb957"
+    "062c3e63a41fdab5d5786e02",
+    "f3bc36b8778b04d40c3c49f7"
   ],
   "items": [
+    {
+      "id": "8d7297642701d0bf47ff56cf",
+      "title": "GTA 6, Samsung Akıllı TV'lerde Xbox Cloud Gaming ile oynanabilir",
+      "summary": "IGN ve Eurogamer, GTA 6'nın Samsung akıllı TV'lerde Xbox Cloud Gaming ve Xbox uygulaması aracılığıyla konsolsuz oynanabildiğini bildiriyor. Bu, oyunun yeni bir platformda erişilebilir olmasını sağlıyor. Ancak bu durumun resmi bir duyuru olup olmadığı belirtilmemiş.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "RELEASE_PLATFORMS",
+      "category_tr": "Çıkış/Platform",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-09T11:45:25Z",
+      "why_this_label": "2 bağımsız yayın: Eurogamer, IGN",
+      "source_strength": 75,
+      "editorial_priority": 90,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming"
+        },
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/62",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "062c3e63a41fdab5d5786e02",
       "title": "GTA 6, BAFTA 2027 Oyun Ödülleri Uzun Listesinde 12 Adaylıkla Öne Çıktı",
@@ -2076,36 +2110,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "Metacritic removes fake GTA 6 user reviews",
       "summary_en": "According to Video Games Chronicle, Metacritic briefly allowed users to post GTA 6 reviews, and later removed those identified as fake."
-    },
-    {
-      "id": "2f9d46fce931c79e558174c2",
-      "title": "GTA 6 inceleme embargo tarihinin ortaya çıktığı bildirildi",
-      "summary": "Insider Gaming, GTA 6 inceleme sürecine ilişkin bir embargo tarihinin belirlendiğini bildiriyor. Ancak yayınlanan haberde kesin tarih ve saat belirtilmemiş. Bu bilgi, resmi bir açıklama olmaksızın medyanın raporu olarak değerlendiriliyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-17T15:59:48Z",
-      "why_this_label": "Tek yayın: Insider Gaming",
-      "source_strength": 55,
-      "editorial_priority": 82,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/grand-theft-auto-6-review-embargo"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/2",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/05/Jason_Duval_01-scaled.jpg",
-      "image_credit": "Insider Gaming",
-      "title_en": null,
-      "summary_en": null
     }
   ]
 }

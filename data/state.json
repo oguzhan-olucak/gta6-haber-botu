@@ -1,21 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-09T00:20:57Z",
-  "last_successful_fetch_at": "2026-12-09T00:20:57Z",
+  "last_run_at": "2026-12-09T11:45:25Z",
+  "last_successful_fetch_at": "2026-12-09T11:45:25Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "7389b57c473994ac6370ac7d": {
-      "first_seen": "2026-11-29T02:22:13Z",
-      "status": "REVIEW_HELD",
-      "source": "vgc"
-    },
-    "cb9b0752fb3f6a4ddcdaed87": {
-      "first_seen": "2026-11-29T02:22:13Z",
-      "status": "USED",
-      "source": "vgc"
-    },
     "f2618e99d5765e1aed375a2f": {
       "first_seen": "2026-11-29T18:54:20Z",
       "status": "USED",
@@ -1073,7 +1063,7 @@
     },
     "3fb4e57bf934a96f4458c8a7": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "pcgamer"
     },
     "fbfcdd0e7ea1eab8b620bb65": {
@@ -1103,67 +1093,67 @@
     },
     "c731eed1a891aa9b1b3c5a46": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "7d9f642435c8c818b707c1b6": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "9a1ce93239bcf7ddb46ea077": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "7af1d44edb1ec9bea87a70e2": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "00bbf9b85034fbc75ea674de": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "efb4e412dc44832fea670acc": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "195cf8a05cc4c04bad592065": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "23dab69a4f6c48ea44b8ceb4": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "017bfa4a0986ccde89d6f397": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "0c1a6a17805893d72de70b13": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "716221d0cc055263dd727160": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "f9c62327a96916afc527b984": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "335746328b80fdbe49d93dbc": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "7fdc2f5b803bc53839b31d28": {
@@ -1173,17 +1163,17 @@
     },
     "ad4dc2de1645e8574fe6c5b1": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "ddb5d806312f2e0c5a4749fe": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "16302daee3a47430cbc4772e": {
       "first_seen": "2026-12-08T02:23:37Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "f3bc36b8778b04d40c3c49f7": {
@@ -1263,7 +1253,7 @@
     },
     "8d7297642701d0bf47ff56cf": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "ign"
     },
     "c7e46049809aa49e0c52e7f9": {
@@ -1338,13 +1328,43 @@
     },
     "fd5e9f145b51aa459ef4e687": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "vgc"
     },
     "73f3ca5d9786e6cf2225e4f4": {
       "first_seen": "2026-12-09T00:20:57Z",
       "status": "NEW",
       "source": "ign"
+    },
+    "68802d699df54c95ee84a72d": {
+      "first_seen": "2026-12-09T11:45:25Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "4c5790b92f86c4e45ed063a5": {
+      "first_seen": "2026-12-09T11:45:25Z",
+      "status": "REVIEW_HELD",
+      "source": "gamesradar"
+    },
+    "573b6f31749d0dbdd082184e": {
+      "first_seen": "2026-12-09T11:45:25Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "a3b33c847dc3f911b0782a76": {
+      "first_seen": "2026-12-09T11:45:25Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "e3906b23ebe919e9c6bb870b": {
+      "first_seen": "2026-12-09T11:45:25Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "abe569691bda773bcbbacb94": {
+      "first_seen": "2026-12-09T11:45:25Z",
+      "status": "NEW",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
@@ -1363,7 +1383,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-09T00:20:57Z",
+    "GEMINI_MODEL": "2026-12-09T11:45:25Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1372,100 +1392,82 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-09T00:20:57Z",
+      "checked_at": "2026-12-09T11:45:25Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 37,
-      "relevant": 7,
+      "entries": 35,
+      "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 1,
+      "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "checked_at": "2026-12-09T11:45:25Z",
+      "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 9,
-      "new": 7,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "relevant": 8,
+      "new": 0,
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 23,
-      "new": 0,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "new": 1,
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 7,
-      "new": 5,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "new": 2,
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 7,
-      "new": 7,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "relevant": 6,
+      "new": 1,
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 2,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "checked_at": "2026-12-09T11:45:25Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-09T00:20:57Z"
+      "checked_at": "2026-12-09T11:45:25Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-20T01:22:13Z",
-      "sources_ok": 10,
-      "new_items": 40,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-20T08:43:06Z",
       "sources_ok": 10,
@@ -2459,72 +2461,29 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-09T11:45:25Z",
+      "sources_ok": 10,
+      "new_items": 6,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "fc208f807a75157dca2e4e04": {
-      "item": {
-        "id": "fc208f807a75157dca2e4e04",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Team Building walkthrough: How to beat the cage fight",
-        "url": "https://videogameschronicle.com/guide/gta-6-team-building-walkthrough-how-to-beat-the-cage-fight",
-        "summary": "How to beat the cage fight in GTA 6's mission, Team Building",
-        "published_at": "2026-12-07T03:26:03Z",
-        "content_hash": "abce9c3167553983c2c3fc3e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fc208f807a75157dca2e4e04",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-team-building-walkthrough-2.jpg"
-      },
-      "first_seen": "2026-12-07T12:11:45Z",
-      "needs_eval": false
-    },
-    "a4d925319fc0204013c15cd1": {
-      "item": {
-        "id": "a4d925319fc0204013c15cd1",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Delivery Method walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-delivery-method-walkthrough",
-        "summary": "Here's how to complete Delivery Method in GTA 6.",
-        "published_at": "2026-12-07T03:26:00Z",
-        "content_hash": "ad6bd2dd33166b31c869ba44",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a4d925319fc0204013c15cd1",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-delivery-method-walkthrough-2.jpg"
-      },
-      "first_seen": "2026-12-07T12:11:45Z",
-      "needs_eval": false
-    },
-    "b7157e021a47f13a30ed5af4": {
-      "item": {
-        "id": "b7157e021a47f13a30ed5af4",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Fully Catered walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-fully-catered-walkthrough",
-        "summary": "Complete Fully Catered, one of the final preparation missions for the Vice City Airport heist.",
-        "published_at": "2026-12-07T03:25:57Z",
-        "content_hash": "841f21a69dd611749a90b2d2",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "b7157e021a47f13a30ed5af4",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-fully-catered-walkthrough-3.jpg"
-      },
-      "first_seen": "2026-12-07T12:11:45Z",
-      "needs_eval": false
-    },
     "affcff02cc5ce7b696b8d4f6": {
       "item": {
         "id": "affcff02cc5ce7b696b8d4f6",
@@ -2563,27 +2522,6 @@
         "via": "rss",
         "raw_id": "9f14d3e232f672d26dcd927c",
         "image_url": "https://cdn.mos.cms.futurecdn.net/9fst5TAM4PncQmLQFGsT7Y-1920-80.jpg"
-      },
-      "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
-    },
-    "3fb4e57bf934a96f4458c8a7": {
-      "item": {
-        "id": "3fb4e57bf934a96f4458c8a7",
-        "source_id": "pcgamer",
-        "source_name": "PC Gamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to get the Buckingham Windsor Drop in GTA 6",
-        "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location",
-        "summary": "This stately ride is another luxury car on Randy's wishlist.",
-        "published_at": "2026-12-07T23:37:10Z",
-        "content_hash": "bf8717d38a98fd2604d975dc",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "3fb4e57bf934a96f4458c8a7",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/rhuWMCZiWhUCDEv3HKeu7a-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
       "needs_eval": true
@@ -2712,7 +2650,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7d9f642435c8c818b707c1b6": {
       "item": {
@@ -2733,7 +2671,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/07/inde-navarrette-gta-6-1796673359047.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "9a1ce93239bcf7ddb46ea077": {
       "item": {
@@ -2754,7 +2692,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-6-chapter-5-mission-list-3.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7af1d44edb1ec9bea87a70e2": {
       "item": {
@@ -2775,7 +2713,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "00bbf9b85034fbc75ea674de": {
       "item": {
@@ -2796,7 +2734,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "efb4e412dc44832fea670acc": {
       "item": {
@@ -2817,7 +2755,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "195cf8a05cc4c04bad592065": {
       "item": {
@@ -2838,7 +2776,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Starting-From-Zero-Walkthrough-10.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "23dab69a4f6c48ea44b8ceb4": {
       "item": {
@@ -2859,7 +2797,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/dDduPG5eqGpKoQdfP5xjMe-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "017bfa4a0986ccde89d6f397": {
       "item": {
@@ -2880,7 +2818,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/aSKmU7AtV3LVeTsFKXYf7Q-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "0c1a6a17805893d72de70b13": {
       "item": {
@@ -2901,7 +2839,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "716221d0cc055263dd727160": {
       "item": {
@@ -2922,7 +2860,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Sunset-Walkthrough-11.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f9c62327a96916afc527b984": {
       "item": {
@@ -2943,7 +2881,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/sj4jreea9zGX8ESqZgQqrY-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "335746328b80fdbe49d93dbc": {
       "item": {
@@ -2964,7 +2902,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-VCIA-Takedown-Walkthrough-17.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ad4dc2de1645e8574fe6c5b1": {
       "item": {
@@ -2985,7 +2923,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/yR7CHtbqQBRQQEnETiiZGJ-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ddb5d806312f2e0c5a4749fe": {
       "item": {
@@ -3006,7 +2944,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/kWw9FEwneArzWxypW9xKMh-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "16302daee3a47430cbc4772e": {
       "item": {
@@ -3027,7 +2965,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg"
       },
       "first_seen": "2026-12-08T02:23:37Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "370b76f1096ed74917ada77c": {
       "item": {
@@ -3298,27 +3236,6 @@
         "via": "rss",
         "raw_id": "f98d8f3c57de7de154e8de51",
         "image_url": "https://assets-prd.ignimgs.com/2026/01/28/tgas-2025-resident-evil-leon-1769613068763.jpg"
-      },
-      "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
-    },
-    "8d7297642701d0bf47ff56cf": {
-      "item": {
-        "id": "8d7297642701d0bf47ff56cf",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
-        "url": "https://ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
-        "summary": "It's no secret that millions of players are neck-deep in GTA 6's fictional Florida, as day-one sales alone were a staggering 32.5 million copies, making it the biggest launch in entertainment history. Demand for Grand Theft Auto 6 has been so strong that PS5 and Xbox Series X and Series S consoles have become difficult to find on store shelves, with Sony resorting to posting preorders for refurbished PS5s. Now, there's another way to start your new life in Leonida, and you don't even need a console to do it: Samsung has announced that GTA 6 is now playable directly through select Samsung Smart TVs via Xbox Cloud Gaming and the Xbox app on the TV.",
-        "published_at": "2026-12-08T18:51:04Z",
-        "content_hash": "f4dc1143220a24c9323c46ff",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "8d7297642701d0bf47ff56cf",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/08/jason-duval-12-1796755704254.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
       "needs_eval": true
@@ -3596,27 +3513,6 @@
       "first_seen": "2026-12-09T00:20:57Z",
       "needs_eval": true
     },
-    "fd5e9f145b51aa459ef4e687": {
-      "item": {
-        "id": "fd5e9f145b51aa459ef4e687",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Buckingham Windsor Drop vehicle location",
-        "url": "https://videogameschronicle.com/guide/gta-6-buckingham-windsor-drop-vehicle-location",
-        "summary": "Where to find a Buckingham Windsor Drop in Grand Theft Auto 6",
-        "published_at": "2026-12-08T14:20:50Z",
-        "content_hash": "ff67c3bcc03184df02d61cd9",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fd5e9f145b51aa459ef4e687",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Bravado-Gauntlet-Hellfire-vehicle-location-3.jpg"
-      },
-      "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
-    },
     "73f3ca5d9786e6cf2225e4f4": {
       "item": {
         "id": "73f3ca5d9786e6cf2225e4f4",
@@ -3637,9 +3533,93 @@
       },
       "first_seen": "2026-12-09T00:20:57Z",
       "needs_eval": true
+    },
+    "573b6f31749d0dbdd082184e": {
+      "item": {
+        "id": "573b6f31749d0dbdd082184e",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle",
+        "url": "https://insider-gaming.com/how-to-find-and-trigger-the-scarface-easter-egg-in-gta-6-little-friend-w-10-smg-free-shirt-vehicle",
+        "summary": "This guide explains how to find and trigger the Scarface Easter eggs in GTA 6. Check it out for a detailed walkthrough. The post How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle appeared first on Insider Gaming .",
+        "published_at": "2026-12-09T11:09:36Z",
+        "content_hash": "6400104732d51c12686f5e04",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "573b6f31749d0dbdd082184e",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-09T11:45:25Z",
+      "needs_eval": true
+    },
+    "a3b33c847dc3f911b0782a76": {
+      "item": {
+        "id": "a3b33c847dc3f911b0782a76",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: Should you shoot Mendez in GTA 6?",
+        "url": "https://videogameschronicle.com/guide/gta-6-should-you-shoot-mendez-in-gta-6",
+        "summary": "Should you shoot Mendez or take his deal in GTA 6? Here's what happens with both choices in Protective Custody and which option leads to the best ending.",
+        "published_at": "2026-12-09T09:40:07Z",
+        "content_hash": "4c55d8a072131ae83fdad3f7",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a3b33c847dc3f911b0782a76",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-should-you-shoot-mendez-3.jpg"
+      },
+      "first_seen": "2026-12-09T11:45:25Z",
+      "needs_eval": true
+    },
+    "e3906b23ebe919e9c6bb870b": {
+      "item": {
+        "id": "e3906b23ebe919e9c6bb870b",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How to Find and Throw the Easter Egg in GTA 6",
+        "url": "https://insider-gaming.com/gta-6-easter-egg-throw",
+        "summary": "GTA 6 has an easter egg where you need to find and throw a literal easter egg to trigger a cutscene. Here are more details. The post How to Find and Throw the Easter Egg in GTA 6 appeared first on Insider Gaming .",
+        "published_at": "2026-12-09T01:41:50Z",
+        "content_hash": "72b40ff369136c07139c12bb",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "e3906b23ebe919e9c6bb870b",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-09T11:45:25Z",
+      "needs_eval": true
+    },
+    "abe569691bda773bcbbacb94": {
+      "item": {
+        "id": "abe569691bda773bcbbacb94",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 is a horror game now that its spookiest unsolved mystery is beaming through car radios",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios",
+        "summary": "\"There's a road that shouldn’t be, A town you should not see\"",
+        "published_at": "2026-12-09T00:56:57Z",
+        "content_hash": "0a7722f48ec07ac0b7474017",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "abe569691bda773bcbbacb94",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/Vzfuw5FNSSuZ4qitibKnSX-1920-80.jpg"
+      },
+      "first_seen": "2026-12-09T11:45:25Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-09T00:20:57Z",
+  "persisted_at": "2026-12-09T11:45:25Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

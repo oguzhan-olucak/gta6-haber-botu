@@ -1,21 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-10T01:47:04Z",
-  "last_successful_fetch_at": "2026-12-10T01:47:04Z",
+  "last_run_at": "2026-12-10T16:00:21Z",
+  "last_successful_fetch_at": "2026-12-10T16:00:21Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "5f6233131852f42ae66171bf": {
-      "first_seen": "2026-11-30T10:02:06Z",
-      "status": "USED",
-      "source": "eurogamer"
-    },
-    "ddfa6dc2531e923649e5a9fb": {
-      "first_seen": "2026-11-30T10:02:06Z",
-      "status": "HELD",
-      "source": "ign"
-    },
     "7d3d4024a1678020120611f9": {
       "first_seen": "2026-11-30T23:19:26Z",
       "status": "HELD",
@@ -1153,22 +1143,22 @@
     },
     "370b76f1096ed74917ada77c": {
       "first_seen": "2026-12-08T13:30:32Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "ac93a8802d7eeb56221bd95e": {
       "first_seen": "2026-12-08T13:30:32Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "56f348ea44512aad4a8c2869": {
       "first_seen": "2026-12-08T13:30:32Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "eurogamer"
     },
     "be3b6dc29d3155cde7526950": {
       "first_seen": "2026-12-08T13:30:32Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "0af902a900ef5a0ecfe2bd2c": {
@@ -1208,12 +1198,12 @@
     },
     "8618bca2660e8128c9608e45": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "1d5ba8bebdf8d18057a04f02": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "f98d8f3c57de7de154e8de51": {
@@ -1233,12 +1223,12 @@
     },
     "0be9abea85f094d225e92bbb": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "33b91d0c4e8eb233f5166426": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "f44b116209eea908286f71e6": {
@@ -1248,7 +1238,7 @@
     },
     "2ebb96681e6af42794dadd4f": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "062c3e63a41fdab5d5786e02": {
@@ -1258,32 +1248,32 @@
     },
     "1abb393e11f8ee995b52430a": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "98ac475814e251a886e67610": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "df916a980a8bf2c968b76220": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "4b7e33580a345adb2372ea71": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "fe3bbc1ec5a94fb51fa37a9c": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "b501ee335c9770bb802c006b": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "17c599c206214a0f69b53ae1": {
@@ -1293,7 +1283,7 @@
     },
     "3c003c343a299d31f1c8a7b8": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "fd5e9f145b51aa459ef4e687": {
@@ -1303,7 +1293,7 @@
     },
     "73f3ca5d9786e6cf2225e4f4": {
       "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "68802d699df54c95ee84a72d": {
@@ -1328,12 +1318,12 @@
     },
     "e3906b23ebe919e9c6bb870b": {
       "first_seen": "2026-12-09T11:45:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "abe569691bda773bcbbacb94": {
       "first_seen": "2026-12-09T11:45:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "6c3e69edb9de943efed2a479": {
@@ -1428,7 +1418,7 @@
     },
     "abbd83fe1f4ee88012765eff": {
       "first_seen": "2026-12-10T01:47:04Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "0223e093ac9d32f71ac4a3f1": {
@@ -1445,6 +1435,51 @@
       "first_seen": "2026-12-10T01:47:04Z",
       "status": "NEW",
       "source": "eurogamer"
+    },
+    "71691ae5bb8c68c94082492a": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "DUPLICATE",
+      "source": "vgc"
+    },
+    "ea0fa209c721027854dc80db": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "REVIEW_HELD",
+      "source": "gamesradar"
+    },
+    "71c96b5f327a87c4443a368a": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "REVIEW_HELD",
+      "source": "vgc"
+    },
+    "b078ce022bbb13aecccbb5fa": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "c2590675d78d5923242f8a4d": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "4ae3a8db219586edcac5a783": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "24f4c475c47672aa2859a8ca": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "168669eb443af7c447f6d7cb": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "f45dbd4684df08a57510010b": {
+      "first_seen": "2026-12-10T16:00:21Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -1463,7 +1498,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-10T01:47:04Z",
+    "GEMINI_MODEL": "2026-12-10T16:00:21Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1472,100 +1507,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-10T01:47:04Z",
+      "checked_at": "2026-12-10T16:00:21Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 35,
-      "relevant": 8,
+      "entries": 33,
+      "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 3,
-      "new": 3,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "relevant": 4,
+      "new": 1,
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 24,
-      "new": 2,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "relevant": 23,
+      "new": 1,
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 11,
-      "new": 10,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "relevant": 8,
+      "new": 4,
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 4,
-      "new": 2,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "new": 0,
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 3,
+      "relevant": 4,
       "new": 3,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
-      "new": 2,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "relevant": 1,
+      "new": 0,
+      "checked_at": "2026-12-10T16:00:21Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-10T01:47:04Z"
+      "checked_at": "2026-12-10T16:00:21Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-20T17:19:49Z",
-      "sources_ok": 10,
-      "new_items": 52,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-20T23:13:52Z",
       "sources_ok": 10,
@@ -2562,219 +2578,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-10T16:00:21Z",
+      "sources_ok": 10,
+      "new_items": 9,
+      "published": 1,
+      "gemini_calls": 3,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "370b76f1096ed74917ada77c": {
-      "item": {
-        "id": "370b76f1096ed74917ada77c",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: All Scarface easter eggs and references",
-        "url": "https://videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references",
-        "summary": "All Scarface easter eggs and the cosmetics that let you cosplay as Tony Montana in Grand Theft Auto 6",
-        "published_at": "2026-12-08T12:53:39Z",
-        "content_hash": "f9fb13496df0d7d831fcd7bd",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "370b76f1096ed74917ada77c",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Scarface-easter-eggs-and-references-13.jpg"
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": true
-    },
-    "ac93a8802d7eeb56221bd95e": {
-      "item": {
-        "id": "ac93a8802d7eeb56221bd95e",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
-        "url": "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch",
-        "summary": "A GTA 6 glitch that allowed players to clip through walls has been fixed, and it undoes several key exploits. The post GTA 6 Update Fixes Notorious Wall-Clipping Glitch appeared first on Insider Gaming .",
-        "published_at": "2026-12-08T12:50:54Z",
-        "content_hash": "4ce5b98720111b6619cddb35",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ac93a8802d7eeb56221bd95e",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": true
-    },
-    "56f348ea44512aad4a8c2869": {
-      "item": {
-        "id": "56f348ea44512aad4a8c2869",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
-        "url": "https://eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-        "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more",
-        "published_at": "2026-12-08T12:21:30Z",
-        "content_hash": "102526628be0246b6b54ad0e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "56f348ea44512aad4a8c2869",
-        "image_url": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": true
-    },
-    "be3b6dc29d3155cde7526950": {
-      "item": {
-        "id": "be3b6dc29d3155cde7526950",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "What Do Family Savings Do in GTA 6—Should You Save $2 Million in BuckMe?",
-        "url": "https://insider-gaming.com/family-savings-gta-6",
-        "summary": "GTA 6 encourages you to save money through the game, but find out what it actually does and if you really need to. The post What Do Family Savings Do in GTA 6—Should You Save $2 Million in BuckMe? appeared first on Insider Gaming .",
-        "published_at": "2026-12-08T12:07:19Z",
-        "content_hash": "5209dce50c72a97aa249bb39",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "be3b6dc29d3155cde7526950",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": true
-    },
-    "0af902a900ef5a0ecfe2bd2c": {
-      "item": {
-        "id": "0af902a900ef5a0ecfe2bd2c",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Here's what you can do with GTA 6 watches",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-watches",
-        "summary": "Watches in GTA 6 aren't a type of loot that can be sold",
-        "published_at": "2026-12-08T11:55:52Z",
-        "content_hash": "c2ea6b8f27e24b335860ad78",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0af902a900ef5a0ecfe2bd2c",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/RcwwozRQAQNX7pmQhE67M3-1920-80.jpg"
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": false
-    },
-    "ce7fdbb7e582903a412fc455": {
-      "item": {
-        "id": "ce7fdbb7e582903a412fc455",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
-        "url": "https://videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs",
-        "summary": "The version 930.087.001 patch is available now",
-        "published_at": "2026-12-08T11:55:01Z",
-        "content_hash": "e9c09d695ed6bec047e6b72d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ce7fdbb7e582903a412fc455",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic27.jpg"
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": false
-    },
-    "520b5a04a3d4068928e32d51": {
-      "item": {
-        "id": "520b5a04a3d4068928e32d51",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems",
-        "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems",
-        "summary": "It looks like the GTA 6 stash bag glitch people were using to make loads of cash has been patched out by Rockstar Games. The post GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems appeared first on Insider Gaming .",
-        "published_at": "2026-12-08T11:46:02Z",
-        "content_hash": "41faf7ee9ef31b78c329c84a",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "520b5a04a3d4068928e32d51",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": false
-    },
-    "ffb587470e96eb8d0ad43110": {
-      "item": {
-        "id": "ffb587470e96eb8d0ad43110",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "New GTA 6 update fixes progression blockers and more",
-        "url": "https://gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone",
-        "summary": "Jason and Lucia can no longer clip through the map when using their phones, either",
-        "published_at": "2026-12-08T11:30:41Z",
-        "content_hash": "55b5bb0fb6dcc2ef6fb0de74",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ffb587470e96eb8d0ad43110",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg"
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": false
-    },
-    "cfda2a0d941a4aa1feef91fb": {
-      "item": {
-        "id": "cfda2a0d941a4aa1feef91fb",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "GTA 6 December 8 Update—Full Patch Notes & Download Size",
-        "url": "https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size",
-        "summary": "Here's everything you need to know about December 8's patch notes for Grand Theft Auto 6, including file size and changes. The post GTA 6 December 8 Update—Full Patch Notes & Download Size appeared first on Insider Gaming .",
-        "published_at": "2026-12-08T11:14:58Z",
-        "content_hash": "9bf2d0659f7547a51b5cf493",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "cfda2a0d941a4aa1feef91fb",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": false
-    },
-    "aafe2dfe6936079e38700d75": {
-      "item": {
-        "id": "aafe2dfe6936079e38700d75",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "New GTA 6 Update Today Features Several Key Mission and Autosave Fixes",
-        "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game",
-        "summary": "Rockstar Games has published a fresh GTA 6 update, pulling more optimizations and improvements into the game a week after the last one. The post New GTA 6 Update Today Features Several Key Mission and Autosave Fixes appeared first on Insider Gaming .",
-        "published_at": "2026-12-08T11:14:41Z",
-        "content_hash": "65e41db7f79dd17ee0ce2f25",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "aafe2dfe6936079e38700d75",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-08T13:30:32Z",
-      "needs_eval": false
-    },
     "8618bca2660e8128c9608e45": {
       "item": {
         "id": "8618bca2660e8128c9608e45",
@@ -2794,7 +2621,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/ZXZG5Fz6pTkbGmN9zrfbvN-1920-80.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "1d5ba8bebdf8d18057a04f02": {
       "item": {
@@ -2815,7 +2642,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/08/gta-6-jason-flashlight-1796756649848.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f98d8f3c57de7de154e8de51": {
       "item": {
@@ -2878,7 +2705,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "33b91d0c4e8eb233f5166426": {
       "item": {
@@ -2899,7 +2726,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f44b116209eea908286f71e6": {
       "item": {
@@ -2941,7 +2768,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Ten-Pin-trophy-and-achievement-guide-1.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "1abb393e11f8ee995b52430a": {
       "item": {
@@ -2962,7 +2789,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Sneakthief-trophy-and-achievement-guide-7.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "98ac475814e251a886e67610": {
       "item": {
@@ -2983,7 +2810,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-In-The-Beginning…-trophy-and-achievement-guide-2.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "df916a980a8bf2c968b76220": {
       "item": {
@@ -3004,7 +2831,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "4b7e33580a345adb2372ea71": {
       "item": {
@@ -3025,112 +2852,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/Wvn7arhVqwtJhFypCn5DnJ-1920-80.jpg"
       },
       "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
-    },
-    "fe3bbc1ec5a94fb51fa37a9c": {
-      "item": {
-        "id": "fe3bbc1ec5a94fb51fa37a9c",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to get a GTA 6 Gallivanter Baller ST-D",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-gallivanter-baller-st-d",
-        "summary": "If you want a GTA 6 Gallivanter Baller ST-D for Randy, here's where you need to look",
-        "published_at": "2026-12-08T15:51:26Z",
-        "content_hash": "40c7a4b1add670d599375a47",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fe3bbc1ec5a94fb51fa37a9c",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/3W3UxRDwea4dm2x4YdQ8FC-1920-80.jpg"
-      },
-      "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
-    },
-    "b501ee335c9770bb802c006b": {
-      "item": {
-        "id": "b501ee335c9770bb802c006b",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Infinite Money Glitch Seemingly Removed in Latest Update",
-        "url": "https://ign.com/articles/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
-        "summary": "The most recent GTA 6 update appears to have put an end to a popular infinite money glitch.",
-        "published_at": "2026-12-08T15:43:26Z",
-        "content_hash": "22114189ac0297f5d45aa4ef",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "b501ee335c9770bb802c006b",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-benefts-1794997452264.jpg"
-      },
-      "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
-    },
-    "17c599c206214a0f69b53ae1": {
-      "item": {
-        "id": "17c599c206214a0f69b53ae1",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Dev makes GTA 6-inspired app to send her boyfriend on real missions – and you can use it too",
-        "url": "https://gamesradar.com/games/grand-theft-auto/dev-makes-gta-6-inspired-app-to-send-her-boyfriend-on-real-missions-like-getting-her-coffee-and-you-can-use-it-too",
-        "summary": "Your partner will appreciate this",
-        "published_at": "2026-12-08T15:24:00Z",
-        "content_hash": "7528f4d0a87280fe8c97d534",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "17c599c206214a0f69b53ae1",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/do7gns8aaX5bUxLXn8uXwZ-1920-80.jpg"
-      },
-      "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
-    },
-    "3c003c343a299d31f1c8a7b8": {
-      "item": {
-        "id": "3c003c343a299d31f1c8a7b8",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Pfister Growler vehicle location",
-        "url": "https://videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location",
-        "summary": "Where to find a Pfister Growler for free in Grand Theft Auto 6",
-        "published_at": "2026-12-08T14:34:22Z",
-        "content_hash": "ea8ffe7ecdc108f9f242a1b0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "3c003c343a299d31f1c8a7b8",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Randys-Wish-List-car-locations-14.jpg"
-      },
-      "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
-    },
-    "73f3ca5d9786e6cf2225e4f4": {
-      "item": {
-        "id": "73f3ca5d9786e6cf2225e4f4",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes",
-        "url": "https://ign.com/articles/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
-        "summary": "A new GTA 6 patch has just been released for PS5 and Xbox Series X/S which addresses autosave issues, problems with wanted levels not being applied correctly, and fixes critical mission bugs.",
-        "published_at": "2026-12-08T12:46:09Z",
-        "content_hash": "9299478309a5994a1f6023c5",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "73f3ca5d9786e6cf2225e4f4",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/19/early-weapons1-1795092418085.jpg"
-      },
-      "first_seen": "2026-12-09T00:20:57Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "573b6f31749d0dbdd082184e": {
       "item": {
@@ -3193,7 +2915,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-09T11:45:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "abe569691bda773bcbbacb94": {
       "item": {
@@ -3214,7 +2936,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/Vzfuw5FNSSuZ4qitibKnSX-1920-80.jpg"
       },
       "first_seen": "2026-12-09T11:45:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "6c3e69edb9de943efed2a479": {
       "item": {
@@ -3592,7 +3314,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/rjG55ZpRjSkqS74tYyuerR-1920-80.jpg"
       },
       "first_seen": "2026-12-10T01:47:04Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "0223e093ac9d32f71ac4a3f1": {
       "item": {
@@ -3656,9 +3378,114 @@
       },
       "first_seen": "2026-12-10T01:47:04Z",
       "needs_eval": true
+    },
+    "c2590675d78d5923242f8a4d": {
+      "item": {
+        "id": "c2590675d78d5923242f8a4d",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
+        "url": "https://videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location",
+        "summary": "How to find and register the fastest car in Grand Theft Auto 6, the Truffade Thrax",
+        "published_at": "2026-12-10T12:16:09Z",
+        "content_hash": "3975adf2f9fe84f175488d71",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "c2590675d78d5923242f8a4d",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Car-Truffade-Thrax-vehicle-location.jpg"
+      },
+      "first_seen": "2026-12-10T16:00:21Z",
+      "needs_eval": true
+    },
+    "4ae3a8db219586edcac5a783": {
+      "item": {
+        "id": "4ae3a8db219586edcac5a783",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Rockstar had doubts over GTA 6's big early twist, lead reveals: \"I really feel bad having a good time in Vice City\"",
+        "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-had-doubts-over-gta-6s-big-early-twist-lead-reveals-i-really-feel-bad-having-a-good-time-in-vice-city",
+        "summary": "But the devs found a way to make it work",
+        "published_at": "2026-12-10T11:57:20Z",
+        "content_hash": "f01ec590088bb6a6c121bc0c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "4ae3a8db219586edcac5a783",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/igwCMw9CEsQDbWE7Waxm6G-1920-80.jpg"
+      },
+      "first_seen": "2026-12-10T16:00:21Z",
+      "needs_eval": true
+    },
+    "24f4c475c47672aa2859a8ca": {
+      "item": {
+        "id": "24f4c475c47672aa2859a8ca",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Where to find a GTA 6 Gauntlet Hellfire",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-gauntlet-hellfire",
+        "summary": "Whether you want the Devil's Rope Gauntlet in GTA 6 or a standard model, here's where to find them",
+        "published_at": "2026-12-10T11:34:56Z",
+        "content_hash": "8d9e931622774dbb2a8537c9",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "24f4c475c47672aa2859a8ca",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/evJBjy8GqxS5ZnDahUfh2J-1920-80.jpg"
+      },
+      "first_seen": "2026-12-10T16:00:21Z",
+      "needs_eval": true
+    },
+    "168669eb443af7c447f6d7cb": {
+      "item": {
+        "id": "168669eb443af7c447f6d7cb",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off",
+        "summary": "I mean, it's not impossible, but the convenience of just dropping a bag is gone",
+        "published_at": "2026-12-10T10:46:53Z",
+        "content_hash": "ff1604f52d4ee25c863b424c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "168669eb443af7c447f6d7cb",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/sxWdBUBimAc5dB53dcoBxh-1920-80.jpg"
+      },
+      "first_seen": "2026-12-10T16:00:21Z",
+      "needs_eval": true
+    },
+    "f45dbd4684df08a57510010b": {
+      "item": {
+        "id": "f45dbd4684df08a57510010b",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They’ve All Fallen in Love With Jason",
+        "url": "https://ign.com/articles/gta-6-82-year-old-player-retirement-home",
+        "summary": "82-year-old Jacqueline Bogais has taken to playing GTA 6 after losing her husband earlier this year.",
+        "published_at": "2026-12-10T10:40:03Z",
+        "content_hash": "6e92655179252c84e4f46eef",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "f45dbd4684df08a57510010b",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/10/ultimate-edition-saras-salon-02-1796899091685.jpg"
+      },
+      "first_seen": "2026-12-10T16:00:21Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-10T01:47:04Z",
+  "persisted_at": "2026-12-10T16:00:21Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

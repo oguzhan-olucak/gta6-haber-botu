@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-10T16:00:21Z",
-    "last_run_at": "2026-12-10T16:00:21Z",
-    "last_successful_fetch_at": "2026-12-10T16:00:21Z",
+    "generated_at": "2026-12-11T08:00:26Z",
+    "last_run_at": "2026-12-11T08:00:26Z",
+    "last_successful_fetch_at": "2026-12-11T08:00:26Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 63,
+    "verified_total": 64,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 33,
-        "relevant": 9,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "entries": 22,
+        "relevant": 6,
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 1,
+        "state": "empty",
+        "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 4,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "relevant": 3,
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 23,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "relevant": 19,
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 8,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "relevant": 4,
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 4,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "relevant": 5,
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 4,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "relevant": 1,
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "checked_at": "2026-12-11T08:00:26Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,50 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-10T16:00:21Z"
+        "checked_at": "2026-12-11T08:00:26Z"
       }
     ]
   },
   "hero_id": "8d7297642701d0bf47ff56cf",
   "featured_ids": [
-    "062c3e63a41fdab5d5786e02",
+    "e22f0ed76c8ec1651f63d195",
     "b078ce022bbb13aecccbb5fa"
   ],
   "items": [
+    {
+      "id": "e22f0ed76c8ec1651f63d195",
+      "title": "Rockstar, oyuncuların hâlâ büyük tek‑oyuncu deneyimleri istediğini belirtti",
+      "summary": "Rockstar'ın yöneticisi Rob Nelson, GTA 6'nın Game of the Year ödülünü kazanmasının ardından, oyuncuların hâlâ büyük tek‑oyuncu deneyimleri istediğini söylediği bildiriliyor. İddialar iki bağımsız medya organı tarafından rapor edildi.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-11T08:00:26Z",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, IGN",
+      "source_strength": 75,
+      "editorial_priority": 88,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/65",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Rockstar says players still want great single‑player experiences",
+      "summary_en": "Rockstar executive Rob Nelson is reported to have said that players still want great single‑player experiences, a comment made after GTA 6 won Game of the Year. The claim is covered by two independent media outlets."
+    },
     {
       "id": "b078ce022bbb13aecccbb5fa",
       "title": "Eurogamer: The Game Awards 2026’da GTA 6’nın tüm ödülleri kazanabileceği iddia ediliyor",
@@ -2080,36 +2114,6 @@
       "image_credit": "PC Gamer",
       "title_en": null,
       "summary_en": null
-    },
-    {
-      "id": "4dfa387a3eccebff79b5bd2b",
-      "title": "Devolver Digital, GTA 6'yi silersen ücretsiz oyun kazanma fırsatı sunuyor",
-      "summary": "Video Games Chronicle'e göre Devolver Digital, GTA 6'yı silen oyunculara ücretsiz bir oyun hediye etmeyi teklif ediyor. Ancak bu teklifin resmi bir duyuru olmadığı ve detayların net olmadığı bildiriliyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "CURIOSITY",
-      "published_at": "2026-11-17T22:30:35Z",
-      "why_this_label": "Tek yayın: Video Games Chronicle",
-      "source_strength": 55,
-      "editorial_priority": 82,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/news/you-can-win-a-free-devolver-digital-game-if-you-delete-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/5",
-      "reactions_total": null,
-      "location_id": "grassrivers",
-      "region": "Grassrivers",
-      "image": "https://www.videogameschronicle.com/files/2026/11/GTA-Volvy.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "Devolver Digital offers free game to those who delete GTA 6",
-      "summary_en": "According to Video Games Chronicle, Devolver Digital is offering a free game to players who delete GTA 6. The claim is not backed by an official announcement and details remain unclear."
     }
   ]
 }

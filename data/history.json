@@ -4654,7 +4654,7 @@
       "content_hashes": [
         "2a977b5185d5c2cbe96adf4b"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -4717,6 +4717,90 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-11T08:00:26Z",
       "message_id": 65
+    },
+    {
+      "content_id": "21aaeeabbe40499b238ad63f",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da M7 Esrar Çiftliği Konumu ve Değerli Eşyalar",
+      "summary_tr": "Insider Gaming, GTA 6'da bulunan M7 Esrar Çiftliği'nin konumunu ve orada bulunabilecek değerli eşyaları açıklıyor. Ancak bu bilgiler resmi olarak doğrulanmadığı için kesinlik taşımıyor.",
+      "title_en": "GTA 6 M7 Weed Grow Location and Key Valuables",
+      "summary_en": "Insider Gaming outlines the location of the M7 Weed Grow operation in GTA 6 and the key valuables that can be obtained there. However, these details have not been officially confirmed, so their accuracy remains uncertain.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables"
+      ],
+      "source_titles": [
+        "How to Find and Complete M7 Weed Grow in GTA 6—Location & All Key Valuables"
+      ],
+      "content_hashes": [
+        "ba3ced9db1982e9d6eebc0a9"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-12T01:24:42Z"
+    },
+    {
+      "content_id": "c93c23bd2cc560639549e068",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "God of War yapımcısı, GTA 6'yı 'gerekmeyen bir başyapıt' olarak nitelendirdi",
+      "summary_tr": "GamesRadar+ haberine göre God of War projesinin lideri, GTA 6'yı 'gerekmeyen bir başyapıt' olarak nitelendirdiğini iddia ediyor. Bu yorum, oyunun beklentileri ve gerçekleşme ihtimali üzerine spekülasyon içeriyor. Ancak bu görüş resmi bir açıklama değildir.",
+      "title_en": "God of War lead calls GTA 6 a 'masterpiece that didn’t have to be'",
+      "summary_en": "According to GamesRadar+, the lead of the God of War project is said to have described GTA 6 as a \"masterpiece that didn’t have to be.\" The comment fuels speculation about the game's expectations and feasibility, but it is not an official statement.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable"
+      ],
+      "source_titles": [
+        "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\""
+      ],
+      "content_hashes": [
+        "7f0baac8c115ca258a42c93f"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-12T01:24:42Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-12T01:24:42Z",
+      "message_id": 66
     }
   ]
 }

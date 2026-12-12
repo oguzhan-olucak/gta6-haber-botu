@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-11T08:00:26Z",
-    "last_run_at": "2026-12-11T08:00:26Z",
-    "last_successful_fetch_at": "2026-12-11T08:00:26Z",
+    "generated_at": "2026-12-12T01:24:42Z",
+    "last_run_at": "2026-12-12T01:24:42Z",
+    "last_successful_fetch_at": "2026-12-12T01:24:42Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 64,
+    "verified_total": 65,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 22,
-        "relevant": 6,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "entries": 20,
+        "relevant": 8,
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "empty",
-        "entries": 0,
+        "state": "ok",
+        "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 3,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "relevant": 1,
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 19,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 4,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "relevant": 6,
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "relevant": 3,
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "checked_at": "2026-12-12T01:24:42Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-11T08:00:26Z"
+        "checked_at": "2026-12-12T01:24:42Z"
       }
     ]
   },
-  "hero_id": "8d7297642701d0bf47ff56cf",
+  "hero_id": "e22f0ed76c8ec1651f63d195",
   "featured_ids": [
-    "e22f0ed76c8ec1651f63d195",
-    "b078ce022bbb13aecccbb5fa"
+    "b078ce022bbb13aecccbb5fa",
+    "323e3ed62a728c305f5221f5"
   ],
   "items": [
+    {
+      "id": "c93c23bd2cc560639549e068",
+      "title": "God of War yapımcısı, GTA 6'yı 'gerekmeyen bir başyapıt' olarak nitelendirdi",
+      "summary": "GamesRadar+ haberine göre God of War projesinin lideri, GTA 6'yı 'gerekmeyen bir başyapıt' olarak nitelendirdiğini iddia ediyor. Bu yorum, oyunun beklentileri ve gerçekleşme ihtimali üzerine spekülasyon içeriyor. Ancak bu görüş resmi bir açıklama değildir.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-12T01:24:42Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/66",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "God of War lead calls GTA 6 a 'masterpiece that didn’t have to be'",
+      "summary_en": "According to GamesRadar+, the lead of the God of War project is said to have described GTA 6 as a \"masterpiece that didn’t have to be.\" The comment fuels speculation about the game's expectations and feasibility, but it is not an official statement."
+    },
     {
       "id": "e22f0ed76c8ec1651f63d195",
       "title": "Rockstar, oyuncuların hâlâ büyük tek‑oyuncu deneyimleri istediğini belirtti",
@@ -2080,40 +2110,6 @@
       "image_credit": "Insider Gaming",
       "title_en": "First-Person Camera Mode in GTA 6 Remains Unconfirmed",
       "summary_en": "Insider Gaming and Video Games Chronicle examine whether GTA 6 includes a first-person camera mode. Both sources note that there is no definitive confirmation yet, keeping the matter uncertain."
-    },
-    {
-      "id": "762a9a08574b73885160b570",
-      "title": "GTA 6'nın Game Awards'ta 8 adaylık aldığı iddia ediliyor",
-      "summary": "PC Gamer ve IGN, GTA 6'nın henüz çıkmadan Game Awards'ta sekiz adaylık aldığına dair haberler yayımladı. Game Awards jüri üyelerinin önceden erişim sağlayabileceği belirtiliyor, ancak bu adaylıkların resmi onayı bulunmuyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-18T03:53:01Z",
-      "why_this_label": "2 bağımsız yayın: PC Gamer, IGN",
-      "source_strength": 75,
-      "editorial_priority": 87,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/gaming-industry/events-conferences/we-got-8-game-awards-nominations-for-gta-6-before-gta-6"
-        },
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/gta-6-fans-baffled-after-jasons-actor-gets-left-out-of-game-awards-nominations"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/6",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://cdn.mos.cms.futurecdn.net/bcmYVV5Dhrt4d4a2BsvB3V-1920-80.jpg",
-      "image_credit": "PC Gamer",
-      "title_en": null,
-      "summary_en": null
     }
   ]
 }

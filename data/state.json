@@ -1,151 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-12T01:24:42Z",
-  "last_successful_fetch_at": "2026-12-12T01:24:42Z",
+  "last_run_at": "2026-12-12T15:49:39Z",
+  "last_successful_fetch_at": "2026-12-12T15:49:39Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "5ab624bf430941e25aa6089b": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "fc93d621e316a5ebbfd2fd8b": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "37e8599193abb6f505dd43d2": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "34223b1a7bb218c4e0df1ea5": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "11a67f9f85865a4e45cc6658": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "5ec5eec72b36e3ade1a8210b": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "a9072b8119f36eb3c42a2bfd": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "467e9bd80c2c32bf90ec70bd": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "7d1f8518e9f32cbeed5b39bf": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "6f9f959ef6437bbffe4404d1": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "cb288e5171bfd1637cb21ee4": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "4ac83c132b0a8e7dd06759d1": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "1ca98e84e94d7e627055229a": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "2bdc5646f0c516278888dc1f": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "7786260faa7e31feb26b4265": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "df511d3c33076bc3c2143758": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "51c328b07fd3c3abc7da1f06": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "c2f81d04baff3ee0200aa7f2": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "983dd3d97af8f9d7f5d7304b": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "7ef344fdb62d0446e65a0001": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "7e34c57c4483bf45f3da998e": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "ff4f8af53076cd11fd480415": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "8820895cb4c3cd55d84df713": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "6d3cfed522644fb0a1510a48": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "d6bab7909473010829a216c5": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "172377a64dfebbe334db11ad": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "6baec2d9442a26b5ffc86cc7": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "0fd8267431037a1021fd1d57": {
-      "first_seen": "2026-12-02T10:43:31Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
     "04cc33a339074108786b804f": {
       "first_seen": "2026-12-03T12:55:30Z",
       "status": "HELD",
@@ -1213,12 +1073,12 @@
     },
     "c2590675d78d5923242f8a4d": {
       "first_seen": "2026-12-10T16:00:21Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "4ae3a8db219586edcac5a783": {
       "first_seen": "2026-12-10T16:00:21Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "24f4c475c47672aa2859a8ca": {
@@ -1258,7 +1118,7 @@
     },
     "3bf6b57a8dcc417c65523007": {
       "first_seen": "2026-12-11T08:00:26Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "d3b75c492e33c6915afd97ca": {
@@ -1278,27 +1138,27 @@
     },
     "922365002d5acfb3257af73d": {
       "first_seen": "2026-12-11T08:00:26Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "6fddc9e1b84d4e99f8a6ed27": {
       "first_seen": "2026-12-11T08:00:26Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "6ad3a0c534ef0f21a2f0df3d": {
       "first_seen": "2026-12-11T08:00:26Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "bc2fc90697a6fdd1407c3479": {
       "first_seen": "2026-12-11T08:00:26Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "0c3aa00ac63216df7e017d10": {
       "first_seen": "2026-12-11T08:00:26Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "21aaeeabbe40499b238ad63f": {
@@ -1343,8 +1203,33 @@
     },
     "d87a38a8980821303f2ca21f": {
       "first_seen": "2026-12-12T01:24:42Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "eurogamer"
+    },
+    "5aa22bd03ca9b63684b3b05f": {
+      "first_seen": "2026-12-12T15:49:39Z",
+      "status": "USED",
+      "source": "insider_gaming"
+    },
+    "733cd05a0f43d23ff95c4727": {
+      "first_seen": "2026-12-12T15:49:39Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "5bcad9d1abad8fc4a1473d04": {
+      "first_seen": "2026-12-12T15:49:39Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "d865a2d2adab348d5ffe6ea6": {
+      "first_seen": "2026-12-12T15:49:39Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "8fd70be646b95d16c5eb06c4": {
+      "first_seen": "2026-12-12T15:49:39Z",
+      "status": "NEW",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -1363,7 +1248,7 @@
     "2026-12-05T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-12T01:24:42Z",
+    "GEMINI_MODEL": "2026-12-12T15:49:39Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1372,100 +1257,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-12T01:24:42Z",
+      "checked_at": "2026-12-12T15:49:39Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
       "entries": 20,
-      "relevant": 8,
+      "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 2,
+      "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 1,
+      "relevant": 2,
       "new": 1,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 19,
-      "new": 2,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "relevant": 18,
+      "new": 0,
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 6,
-      "new": 5,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "new": 1,
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 1,
-      "new": 1,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "relevant": 4,
+      "new": 3,
+      "checked_at": "2026-12-12T15:49:39Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-12T01:24:42Z"
+      "checked_at": "2026-12-12T15:49:39Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-21T12:33:46Z",
-      "sources_ok": 10,
-      "new_items": 8,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-21T19:48:55Z",
       "sources_ok": 10,
@@ -2460,114 +2326,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-12T15:49:39Z",
+      "sources_ok": 10,
+      "new_items": 5,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "c2590675d78d5923242f8a4d": {
-      "item": {
-        "id": "c2590675d78d5923242f8a4d",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
-        "url": "https://videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location",
-        "summary": "How to find and register the fastest car in Grand Theft Auto 6, the Truffade Thrax",
-        "published_at": "2026-12-10T12:16:09Z",
-        "content_hash": "3975adf2f9fe84f175488d71",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "c2590675d78d5923242f8a4d",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Car-Truffade-Thrax-vehicle-location.jpg"
-      },
-      "first_seen": "2026-12-10T16:00:21Z",
-      "needs_eval": true
-    },
-    "4ae3a8db219586edcac5a783": {
-      "item": {
-        "id": "4ae3a8db219586edcac5a783",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Rockstar had doubts over GTA 6's big early twist, lead reveals: \"I really feel bad having a good time in Vice City\"",
-        "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-had-doubts-over-gta-6s-big-early-twist-lead-reveals-i-really-feel-bad-having-a-good-time-in-vice-city",
-        "summary": "But the devs found a way to make it work",
-        "published_at": "2026-12-10T11:57:20Z",
-        "content_hash": "f01ec590088bb6a6c121bc0c",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "4ae3a8db219586edcac5a783",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/igwCMw9CEsQDbWE7Waxm6G-1920-80.jpg"
-      },
-      "first_seen": "2026-12-10T16:00:21Z",
-      "needs_eval": true
-    },
-    "24f4c475c47672aa2859a8ca": {
-      "item": {
-        "id": "24f4c475c47672aa2859a8ca",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to find a GTA 6 Gauntlet Hellfire",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-gauntlet-hellfire",
-        "summary": "Whether you want the Devil's Rope Gauntlet in GTA 6 or a standard model, here's where to find them",
-        "published_at": "2026-12-10T11:34:56Z",
-        "content_hash": "8d9e931622774dbb2a8537c9",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "24f4c475c47672aa2859a8ca",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/evJBjy8GqxS5ZnDahUfh2J-1920-80.jpg"
-      },
-      "first_seen": "2026-12-10T16:00:21Z",
-      "needs_eval": true
-    },
-    "168669eb443af7c447f6d7cb": {
-      "item": {
-        "id": "168669eb443af7c447f6d7cb",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off",
-        "summary": "I mean, it's not impossible, but the convenience of just dropping a bag is gone",
-        "published_at": "2026-12-10T10:46:53Z",
-        "content_hash": "ff1604f52d4ee25c863b424c",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "168669eb443af7c447f6d7cb",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/sxWdBUBimAc5dB53dcoBxh-1920-80.jpg"
-      },
-      "first_seen": "2026-12-10T16:00:21Z",
-      "needs_eval": false
-    },
-    "f45dbd4684df08a57510010b": {
-      "item": {
-        "id": "f45dbd4684df08a57510010b",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They’ve All Fallen in Love With Jason",
-        "url": "https://ign.com/articles/gta-6-82-year-old-player-retirement-home",
-        "summary": "82-year-old Jacqueline Bogais has taken to playing GTA 6 after losing her husband earlier this year.",
-        "published_at": "2026-12-10T10:40:03Z",
-        "content_hash": "6e92655179252c84e4f46eef",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f45dbd4684df08a57510010b",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/10/ultimate-edition-saras-salon-02-1796899091685.jpg"
-      },
-      "first_seen": "2026-12-10T16:00:21Z",
-      "needs_eval": false
-    },
     "65c9182b856f329bf5f78d77": {
       "item": {
         "id": "65c9182b856f329bf5f78d77",
@@ -2629,7 +2409,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg"
       },
       "first_seen": "2026-12-11T08:00:26Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "d3b75c492e33c6915afd97ca": {
       "item": {
@@ -2713,7 +2493,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/taghN58pKxHKxF2DW3dvDA-1920-80.jpg"
       },
       "first_seen": "2026-12-11T08:00:26Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "6fddc9e1b84d4e99f8a6ed27": {
       "item": {
@@ -2734,7 +2514,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/mxFKf9o8duhhygDQSRt9Aj-1920-80.png"
       },
       "first_seen": "2026-12-11T08:00:26Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "6ad3a0c534ef0f21a2f0df3d": {
       "item": {
@@ -2755,7 +2535,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/qrbcWpiXwQczg2ARoHrCDA-1920-80.jpg"
       },
       "first_seen": "2026-12-11T08:00:26Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "bc2fc90697a6fdd1407c3479": {
       "item": {
@@ -2776,7 +2556,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/eBurYDmZJPjA4ekxZTarPV-1920-80.jpg"
       },
       "first_seen": "2026-12-11T08:00:26Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "0c3aa00ac63216df7e017d10": {
       "item": {
@@ -2797,7 +2577,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/HpFRwR5XnQJVXMH7wRAxo4-1920-80.jpg"
       },
       "first_seen": "2026-12-11T08:00:26Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "644406d03b3d5780b46f008e": {
       "item": {
@@ -2944,10 +2724,94 @@
         "image_url": "https://assetsio.gnwcdn.com/Eurogamer_header.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
       "first_seen": "2026-12-12T01:24:42Z",
+      "needs_eval": false
+    },
+    "733cd05a0f43d23ff95c4727": {
+      "item": {
+        "id": "733cd05a0f43d23ff95c4727",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+        "url": "https://ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
+        "summary": "GTA 6 feels nothing like GTA 5, and that's just one of the reasons why we love it.",
+        "published_at": "2026-12-12T14:30:00Z",
+        "content_hash": "2286b6ad1588f01684503b04",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "733cd05a0f43d23ff95c4727",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/12/gta6-is-nothing-like-gta5-blogroll-1797067632553.jpg"
+      },
+      "first_seen": "2026-12-12T15:49:39Z",
+      "needs_eval": true
+    },
+    "5bcad9d1abad8fc4a1473d04": {
+      "item": {
+        "id": "5bcad9d1abad8fc4a1473d04",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted",
+        "summary": "\"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through.\"",
+        "published_at": "2026-12-12T14:04:53Z",
+        "content_hash": "8bf2e2fb3dbd645e36378350",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "5bcad9d1abad8fc4a1473d04",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/CevWitg9Hm9wpqsxxTNTUV-1920-80.jpg"
+      },
+      "first_seen": "2026-12-12T15:49:39Z",
+      "needs_eval": true
+    },
+    "d865a2d2adab348d5ffe6ea6": {
+      "item": {
+        "id": "d865a2d2adab348d5ffe6ea6",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How to Find and Complete Lake Tallaloko House in GTA 6—All Key Valuables",
+        "url": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables",
+        "summary": "Here’s a detailed guide to finding the mysterious Lake Tallaloko House in GTA 6 and grabbing all its key valuables. The post How to Find and Complete Lake Tallaloko House in GTA 6—All Key Valuables appeared first on Insider Gaming .",
+        "published_at": "2026-12-12T10:55:50Z",
+        "content_hash": "a516075e37b67ce2eb347a6e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "d865a2d2adab348d5ffe6ea6",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-12T15:49:39Z",
+      "needs_eval": true
+    },
+    "8fd70be646b95d16c5eb06c4": {
+      "item": {
+        "id": "8fd70be646b95d16c5eb06c4",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How To Get a Camera in GTA 6—Easiest Method, Explained",
+        "url": "https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how",
+        "summary": "Can you unlock a camera in GTA 6? And if you can, where do you find a camera? Find out everything you need to know in this guide. The post How To Get a Camera in GTA 6—Easiest Method, Explained appeared first on Insider Gaming .",
+        "published_at": "2026-12-12T08:46:03Z",
+        "content_hash": "09229d20e72d79ad2e6ef08f",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "8fd70be646b95d16c5eb06c4",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-12T15:49:39Z",
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-12T01:24:42Z",
+  "persisted_at": "2026-12-12T15:49:39Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-12T01:24:42Z",
-    "last_run_at": "2026-12-12T01:24:42Z",
-    "last_successful_fetch_at": "2026-12-12T01:24:42Z",
+    "generated_at": "2026-12-12T15:49:39Z",
+    "last_run_at": "2026-12-12T15:49:39Z",
+    "last_successful_fetch_at": "2026-12-12T15:49:39Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 65,
+    "verified_total": 66,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "rockstar_google_news",
@@ -27,8 +27,8 @@
         "trust_class": "OFFICIAL",
         "state": "ok",
         "entries": 20,
-        "relevant": 8,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "relevant": 7,
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 2,
+        "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 1,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "relevant": 2,
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 19,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "relevant": 18,
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 6,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 1,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "relevant": 4,
+        "checked_at": "2026-12-12T15:49:39Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-12T01:24:42Z"
+        "checked_at": "2026-12-12T15:49:39Z"
       }
     ]
   },
   "hero_id": "e22f0ed76c8ec1651f63d195",
   "featured_ids": [
-    "b078ce022bbb13aecccbb5fa",
-    "323e3ed62a728c305f5221f5"
+    "5aa22bd03ca9b63684b3b05f",
+    "b078ce022bbb13aecccbb5fa"
   ],
   "items": [
+    {
+      "id": "5aa22bd03ca9b63684b3b05f",
+      "title": "GTA 6'da Candy Fish'i Yakalamak İçin Candy Cane Olta ve Balıkçılık Noktaları",
+      "summary": "Insider Gaming, GTA 6'da nadir Candy Fish'i yakalamak için kullanılabilecek Candy Cane Olta'sının nerede bulunabileceğini ve balık tutma noktalarını açıklayan bir rehber yayınladı. Rehbere göre, bu eşya ve balık konumları oyunun belirli bölgelerinde yer alıyor, ancak kesin konumlar detaylı olarak belirtilmemiş.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-12T15:49:39Z",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/67",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Candy-Fish-scaled.jpg",
+      "image_credit": "Insider Gaming",
+      "title_en": "How to Catch the Candy Fish in GTA 6: Candy Cane Lure and Fishing Spot Locations",
+      "summary_en": "Insider Gaming published a guide explaining where to find the Candy Cane Lure and the locations to catch the rare Candy Fish in GTA 6. According to the guide, the lure and fish are located in specific areas of the game, though exact coordinates are not detailed."
+    },
     {
       "id": "c93c23bd2cc560639549e068",
       "title": "God of War yapımcısı, GTA 6'yı 'gerekmeyen bir başyapıt' olarak nitelendirdi",
@@ -2076,40 +2106,6 @@
       "image_credit": "IGN",
       "title_en": "GTA 6 breaks streaming viewership record at launch",
       "summary_en": "According to IGN and Insider Gaming, GTA 6 set a new streaming viewership record within minutes of its release, reaching over 5.3 million viewers early on. The reports note that the record was achieved before the game had been out for a full day."
-    },
-    {
-      "id": "dae4737f045e631d2a884b33",
-      "title": "GTA 6’da Birinci Şahıs Kamera Modu Olup Olmadığı Tartışılıyor",
-      "summary": "Insider Gaming ve Video Games Chronicle, GTA 6’da birinci şahıs kamera modunun bulunup bulunmadığını inceliyor. Her iki kaynak da oyunun bu özelliği sunup sunmadığı konusunda net bir bilgi vermiyor ve konunun hâlâ belirsiz olduğunu belirtiyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "QUESTION",
-      "published_at": "2026-11-18T12:56:45Z",
-      "why_this_label": "2 bağımsız yayın: Insider Gaming, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 89,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/how-to-switch-to-first-person-gta-6"
-        },
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/7",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/first-person-gta-6-scaled.jpg",
-      "image_credit": "Insider Gaming",
-      "title_en": "First-Person Camera Mode in GTA 6 Remains Unconfirmed",
-      "summary_en": "Insider Gaming and Video Games Chronicle examine whether GTA 6 includes a first-person camera mode. Both sources note that there is no definitive confirmation yet, keeping the matter uncertain."
     }
   ]
 }

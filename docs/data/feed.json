@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-12T15:49:39Z",
-    "last_run_at": "2026-12-12T15:49:39Z",
-    "last_successful_fetch_at": "2026-12-12T15:49:39Z",
+    "generated_at": "2026-12-13T06:22:07Z",
+    "last_run_at": "2026-12-13T06:22:07Z",
+    "last_successful_fetch_at": "2026-12-13T06:22:07Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 66,
+    "verified_total": 67,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 20,
+        "entries": 19,
         "relevant": 7,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 2,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "relevant": 1,
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 18,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "relevant": 17,
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 6,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "relevant": 5,
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 3,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "relevant": 2,
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 4,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "checked_at": "2026-12-13T06:22:07Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-12T15:49:39Z"
+        "checked_at": "2026-12-13T06:22:07Z"
       }
     ]
   },
   "hero_id": "e22f0ed76c8ec1651f63d195",
   "featured_ids": [
     "5aa22bd03ca9b63684b3b05f",
-    "b078ce022bbb13aecccbb5fa"
+    "c93c23bd2cc560639549e068"
   ],
   "items": [
+    {
+      "id": "733cd05a0f43d23ff95c4727",
+      "title": "GTA 6’nın GTA 5'ten Farklı Olduğu İddia Ediliyor",
+      "summary": "IGN, GTA 6’nın oynanış ve atmosfer açısından GTA 5'ten çok farklı olduğunu belirtiyor. Yazara göre bu fark, oyunun yeni yönlerini sevdiriyor. Ancak bu görüş resmi bir açıklama olmadan, bir yorum olarak sunuluyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-13T06:22:07Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 70,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/68",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://assets-prd.ignimgs.com/2026/12/12/gta6-is-nothing-like-gta5-blogroll-1797067632553.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "GTA 6 Is Said to Differ from GTA 5",
+      "summary_en": "IGN reports that GTA 6 feels very different from GTA 5 in terms of gameplay and atmosphere. The author says this contrast makes the game appealing. However, this is presented as a personal impression rather than an official statement."
+    },
     {
       "id": "5aa22bd03ca9b63684b3b05f",
       "title": "GTA 6'da Candy Fish'i Yakalamak İçin Candy Cane Olta ve Balıkçılık Noktaları",
@@ -2072,40 +2102,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "How GTA 6 Ultimate Edition content can be accessed",
       "summary_en": "Established outlets such as Video Games Chronicle, IGN, PC Gamer and GamesRadar+ report that certain GTA 6 Ultimate Edition bonuses are usable only in specific story chapters and explain how to claim them. Guides detail ways to obtain extra vendors, vehicles and cosmetic items."
-    },
-    {
-      "id": "9560376f39cf98a1657c0c39",
-      "title": "GTA 6, lansmanında akış izleyici rekoru kırdı",
-      "summary": "IGN ve Insider Gaming'e göre, GTA 6 henüz tam bir gün bile geçmeden akış izleyici rekoru kırdı. İlk dakikalarda 5,3 milyonun üzerinde izleyiciye ulaştığı bildiriliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-18T21:21:23Z",
-      "why_this_label": "2 bağımsız yayın: IGN, Insider Gaming",
-      "source_strength": 75,
-      "editorial_priority": 89,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/gta-6-shatters-streaming-records-before-it-even-launches-globally"
-        },
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/gta-6-streaming-launch-record"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/8",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assets-prd.ignimgs.com/2026/11/18/gta-6-jason-aura-1795024506669.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "image_credit": "IGN",
-      "title_en": "GTA 6 breaks streaming viewership record at launch",
-      "summary_en": "According to IGN and Insider Gaming, GTA 6 set a new streaming viewership record within minutes of its release, reaching over 5.3 million viewers early on. The reports note that the record was achieved before the game had been out for a full day."
     }
   ]
 }

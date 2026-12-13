@@ -4831,7 +4831,7 @@
       "content_hashes": [
         "fa6b6c398940aa2211b9a8ad"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -4889,6 +4889,135 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-13T06:22:07Z",
       "message_id": 68
+    },
+    {
+      "content_id": "309a45747934e5e7f8869b6d",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6": "GamesRadar+",
+        "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak": "Insider Gaming"
+      },
+      "source_strength": 75,
+      "editorial_priority": 89,
+      "publish_reason": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
+      "independent_origins": [
+        "future_plc",
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6",
+        "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak"
+      ],
+      "source_titles": [
+        "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
+        "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6"
+      ],
+      "content_hashes": [
+        "a9ffca508c8458e531deabd3",
+        "cd26c9c5a27963054a08e04b"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-13T21:59:52Z"
+    },
+    {
+      "content_id": "da17ee987bde74da7e14b0ea",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'daki 'Gliding Man' Gizemi Hakkında İddialar Paylaşıldı",
+      "summary_tr": "Video Games Chronicle tarafından yayımlanan bir içerikte, GTA 6'da yer aldığı öne sürülen 'Gliding Man' gizemine dair yangın kulesi konumları ve kulübe şifrelerinin yer aldığı aktarılıyor. Haberde ilgili gizemin ayrıntılarının ele alındığı belirtiliyor.",
+      "title_en": "Details Reported Regarding GTA 6 'Gliding Man' Mystery",
+      "summary_en": "A guide published by Video Games Chronicle reportedly outlines fire tower locations and shed codes connected to a 'Gliding Man' mystery in GTA 6. The publication claims to explain the details and clues behind the in-game mystery.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained"
+      ],
+      "source_titles": [
+        "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained"
+      ],
+      "content_hashes": [
+        "8d615c4ccb0d5c1e8c83803a"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Model needs_review=true döndürdü",
+      "created_at": "2026-12-13T21:59:52Z"
+    },
+    {
+      "content_id": "c27976c2de8c76b9a252cb29",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "FACTUAL",
+      "title_tr": "PC Gamer'a Göre GTA 6 Albümü Listelerde Zirveye Yerleşti",
+      "summary_tr": "PC Gamer tarafından aktarılan bilgilere göre, GTA 6 için hazırlanan yıldızlarla dolu müzik albümünün müzik listelerinde zirveye ulaştığı öne sürülüyor. Haberde ayrıca yapımın orijinal oyun müziklerinin de benzer bir övgüyü hak ettiği belirtiliyor.",
+      "title_en": "GTA 6 Album Reportedly Tops Charts Alongside Praise for Original Score",
+      "summary_en": "According to PC Gamer, GTA 6's star-studded album has reportedly topped music charts. The report also highlights that the game's original score is just as deserving of praise.",
+      "why_this_label": "Tek yayın: PC Gamer",
+      "source_names": {
+        "https://pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise": "PC Gamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "publish_reason": "Tek yayın: PC Gamer",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise"
+      ],
+      "source_titles": [
+        "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise"
+      ],
+      "content_hashes": [
+        "2badc4d40e32a82a1de48a9b"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg",
+      "image_credit": "PC Gamer",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-13T21:59:52Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-13T21:59:52Z",
+      "message_id": 69
     }
   ]
 }

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-13T06:22:07Z",
-    "last_run_at": "2026-12-13T06:22:07Z",
-    "last_successful_fetch_at": "2026-12-13T06:22:07Z",
+    "generated_at": "2026-12-13T21:59:52Z",
+    "last_run_at": "2026-12-13T21:59:52Z",
+    "last_successful_fetch_at": "2026-12-13T21:59:52Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 67,
+    "verified_total": 68,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 19,
-        "relevant": 7,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "entries": 18,
+        "relevant": 8,
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 1,
+        "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 1,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "relevant": 2,
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 17,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "relevant": 16,
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "relevant": 6,
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 2,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "relevant": 3,
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 1,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "relevant": 2,
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 4,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "relevant": 1,
+        "checked_at": "2026-12-13T21:59:52Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-13T06:22:07Z"
+        "checked_at": "2026-12-13T21:59:52Z"
       }
     ]
   },
-  "hero_id": "e22f0ed76c8ec1651f63d195",
+  "hero_id": "5aa22bd03ca9b63684b3b05f",
   "featured_ids": [
-    "5aa22bd03ca9b63684b3b05f",
+    "c27976c2de8c76b9a252cb29",
     "c93c23bd2cc560639549e068"
   ],
   "items": [
+    {
+      "id": "c27976c2de8c76b9a252cb29",
+      "title": "PC Gamer'a Göre GTA 6 Albümü Listelerde Zirveye Yerleşti",
+      "summary": "PC Gamer tarafından aktarılan bilgilere göre, GTA 6 için hazırlanan yıldızlarla dolu müzik albümünün müzik listelerinde zirveye ulaştığı öne sürülüyor. Haberde ayrıca yapımın orijinal oyun müziklerinin de benzer bir övgüyü hak ettiği belirtiliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "OTHER",
+      "category_tr": "Gündem",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-13T21:59:52Z",
+      "why_this_label": "Tek yayın: PC Gamer",
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/69",
+      "reactions_total": null,
+      "location_id": "vice_city",
+      "region": "Vice City",
+      "image": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg",
+      "image_credit": "PC Gamer",
+      "title_en": "GTA 6 Album Reportedly Tops Charts Alongside Praise for Original Score",
+      "summary_en": "According to PC Gamer, GTA 6's star-studded album has reportedly topped music charts. The report also highlights that the game's original score is just as deserving of praise."
+    },
     {
       "id": "733cd05a0f43d23ff95c4727",
       "title": "GTA 6’nın GTA 5'ten Farklı Olduğu İddia Ediliyor",
@@ -2056,52 +2086,6 @@
       "image_credit": "GamesRadar+",
       "title_en": "How to improve the romance between Jason and Lucia in GTA 6?",
       "summary_en": "GamesRadar+ and Video Games Chronicle report that in GTA 6 you can develop the romance between Jason and Lucia and change their relationship status. They claim that raising the relationship level requires specific interactions and choices."
-    },
-    {
-      "id": "958d16af30d8216cf54fa8b9",
-      "title": "GTA 6 Ultimate Edition içerikleri nasıl kullanılmalı?",
-      "summary": "Video Games Chronicle, IGN, PC Gamer ve GamesRadar+ gibi kaynaklar, GTA 6 Ultimate Edition’da bulunan ek içeriklerin belirli hikâye bölümlerinde kullanılabildiğini ve bu içeriklerin nasıl talep edileceğini açıklıyor. Rehberlerde, ekstra satıcılar, araçlar ve kozmetik öğelere ulaşmanın yolları anlatılıyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-19T02:41:48Z",
-      "why_this_label": "4 bağımsız yayın: PC Gamer, IGN, Insider Gaming, Video Games Chronicle",
-      "source_strength": 85,
-      "editorial_priority": 93,
-      "independent_origins": 4,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-ultimate-edition-vs-standard-edition-all-ultimate-edition-pre-order-benefits"
-        },
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/gta-6-how-the-ultimate-edition-content-works"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-ultimate-edition-bonuses"
-        },
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-ultimate-edition-how-to-claim-your-ultimate-edition-benefits-in-gta-6"
-        },
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/9",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://www.videogameschronicle.com/files/2026/06/ULTIMATE_EDITION_01.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "How GTA 6 Ultimate Edition content can be accessed",
-      "summary_en": "Established outlets such as Video Games Chronicle, IGN, PC Gamer and GamesRadar+ report that certain GTA 6 Ultimate Edition bonuses are usable only in specific story chapters and explain how to claim them. Guides detail ways to obtain extra vendors, vehicles and cosmetic items."
     }
   ]
 }

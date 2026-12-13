@@ -1,246 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-13T06:22:07Z",
-  "last_successful_fetch_at": "2026-12-13T06:22:07Z",
+  "last_run_at": "2026-12-13T21:59:52Z",
+  "last_successful_fetch_at": "2026-12-13T21:59:52Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "04cc33a339074108786b804f": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "ae273a74a96792e2a97f13fe": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "3ebcdccf2d8860f89bd43b04": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "USED",
-      "source": "insider_gaming"
-    },
-    "fb476f3545ea9e4846524b54": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "503398c5473249786ed8c9a2": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "7897dc9f6a87dee0bf47e621": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "84021c57cbf4f9c9cee2e260": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "bd3230e842c78428c275c3a6": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "3a9990cdc647c294a097bc14": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "a8cff799445a4ef2e0e90d12": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "876494ad49d43f7f6fe15e00": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "afa68b475ef52f13942fcaa5": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "45ca97ba2590434edbb29c83": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "6e40eeed1e38de4d377e2428": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "a7faa55bd73d857d0d3397ca": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "a9aefa8053f1cb3fd639b063": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "60e2b87f57ed7c8c31e614dc": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "62da62caa089f0a91e641eaf": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "f5a1763863870369d524a04d": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "9fffe3ca2aa8b62b195be56e": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "NEW",
-      "source": "pcgamer"
-    },
-    "1866512a5cf5d65fc17660c2": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "cb5a2253a74d1e98dd8bc6ff": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "af190ea82d2262e91bddac47": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "e9895ccb8b982f02cb2eed88": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "609980c30505b91fe2068e2f": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "f24b1c1738c64c30cf1f4974": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "5290dc97057b7a44c1d950cc": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "d237b1453ab0400fa13d7117": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "1c94619479baba87fcdbe699": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "f335e54e994dcea826cf1edb": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "a34179c004ad87c041940874": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "2271ef6f910342ae23a22433": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "7228b9a62341c3226aa3da15": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "64ab309669f43c0c498d6523": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "95971592b968d69c71fd431f": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "2128c817649618aabe02f182": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "7d2712e65e835127631f99aa": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "71df70218c141ae8670a181b": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "4651db1750fe9c3fdfc1c277": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "6d68811206ea85ca4bbc8900": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "fac0530ffad5d2435479742a": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "a055532539cb061ccea32a84": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "59b969e2fbb2960029ab659a": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "80ec22a28bf8004ad813f5a3": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "ee33f7b780f7110e72945166": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "84786aa23f7f347b4af05e21": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "b0cb4624cfa034734815b8b8": {
-      "first_seen": "2026-12-03T12:55:30Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
     "f2feb82d50784ea57c3f415f": {
       "first_seen": "2026-12-04T08:16:45Z",
       "status": "REVIEW_HELD",
@@ -1173,7 +938,7 @@
     },
     "644406d03b3d5780b46f008e": {
       "first_seen": "2026-12-12T01:24:42Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "a815ea8b8d36e5917e246b1f": {
@@ -1230,6 +995,36 @@
       "first_seen": "2026-12-12T15:49:39Z",
       "status": "NEW",
       "source": "insider_gaming"
+    },
+    "f70f52793cfb101f0e5e3879": {
+      "first_seen": "2026-12-13T21:59:52Z",
+      "status": "REJECTED",
+      "source": "insider_gaming"
+    },
+    "da17ee987bde74da7e14b0ea": {
+      "first_seen": "2026-12-13T21:59:52Z",
+      "status": "REVIEW_HELD",
+      "source": "vgc"
+    },
+    "c27976c2de8c76b9a252cb29": {
+      "first_seen": "2026-12-13T21:59:52Z",
+      "status": "USED",
+      "source": "pcgamer"
+    },
+    "3cabeb29b1dfe3c323be43e4": {
+      "first_seen": "2026-12-13T21:59:52Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "f7f1555b076782b0f7bc24bd": {
+      "first_seen": "2026-12-13T21:59:52Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "309a45747934e5e7f8869b6d": {
+      "first_seen": "2026-12-13T21:59:52Z",
+      "status": "REJECTED",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
@@ -1249,7 +1044,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-13T06:22:07Z",
+    "GEMINI_MODEL": "2026-12-13T21:59:52Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1258,100 +1053,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z",
+      "checked_at": "2026-12-13T21:59:52Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 19,
-      "relevant": 7,
+      "entries": 18,
+      "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 1,
+      "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 1,
-      "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "relevant": 2,
+      "new": 1,
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 17,
+      "relevant": 16,
       "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 5,
-      "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "relevant": 6,
+      "new": 2,
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
-      "relevant": 2,
-      "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "relevant": 3,
+      "new": 1,
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 1,
-      "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "relevant": 2,
+      "new": 1,
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "relevant": 1,
+      "new": 1,
+      "checked_at": "2026-12-13T21:59:52Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-13T06:22:07Z"
+      "checked_at": "2026-12-13T21:59:52Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-22T00:16:15Z",
-      "sources_ok": 10,
-      "new_items": 13,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-22T07:10:11Z",
       "sources_ok": 10,
@@ -2345,156 +2121,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-13T21:59:52Z",
+      "sources_ok": 10,
+      "new_items": 6,
+      "published": 1,
+      "gemini_calls": 3,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:ok",
+        "gemini:ok",
+        "gemini:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "644406d03b3d5780b46f008e": {
-      "item": {
-        "id": "644406d03b3d5780b46f008e",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
-        "url": "https://gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band",
-        "summary": "Slayer's guitarist knows what he enjoys",
-        "published_at": "2026-12-11T17:34:08Z",
-        "content_hash": "b7c261b0066e4c3411ab353f",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "644406d03b3d5780b46f008e",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg"
-      },
-      "first_seen": "2026-12-12T01:24:42Z",
-      "needs_eval": true
-    },
-    "a815ea8b8d36e5917e246b1f": {
-      "item": {
-        "id": "a815ea8b8d36e5917e246b1f",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
-        "url": "https://gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night",
-        "summary": "Rockstar had two statues going in",
-        "published_at": "2026-12-11T16:38:31Z",
-        "content_hash": "b96908da3d980ab5ebcac5db",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a815ea8b8d36e5917e246b1f",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/CG3GQCJ9xpUCooLVxwVPSo-1920-80.jpg"
-      },
-      "first_seen": "2026-12-12T01:24:42Z",
-      "needs_eval": false
-    },
-    "379439be27536e46cd7e3e48": {
-      "item": {
-        "id": "379439be27536e46cd7e3e48",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
-        "url": "https://eurogamer.net/the-game-awards-2026-gta-6-award-winners",
-        "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for the Player's Voice award. Additionally, Manni L. Perez was the extremely well-deserved winner in the Best Performance category for her portrayal of Lucia in GTA 6. Read more",
-        "published_at": "2026-12-11T15:09:20Z",
-        "content_hash": "1a05988ddbc90e8ac26beef1",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "379439be27536e46cd7e3e48",
-        "image_url": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-12T01:24:42Z",
-      "needs_eval": false
-    },
-    "fd48f7435b8bc2d6750fa328": {
-      "item": {
-        "id": "fd48f7435b8bc2d6750fa328",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
-        "url": "https://ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
-        "summary": "The Witcher 4's game director discusses the GTA 5 to GTA 6-like generational leap between Wild Hunt and Ciri's upcoming adventure.",
-        "published_at": "2026-12-11T14:30:00Z",
-        "content_hash": "b355d344060c4c9b1ef4b797",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fd48f7435b8bc2d6750fa328",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg"
-      },
-      "first_seen": "2026-12-12T01:24:42Z",
-      "needs_eval": false
-    },
-    "5a22c211cb15680a5f0a7da4": {
-      "item": {
-        "id": "5a22c211cb15680a5f0a7da4",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to sell and register cars with advanced trackers in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker",
-        "summary": "Advanced tracker cars in GTA 6 are a pain to deal with, and the ability to register them isn't available until late in the game",
-        "published_at": "2026-12-11T11:53:29Z",
-        "content_hash": "4b1bb7b949d6847af69dc287",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "5a22c211cb15680a5f0a7da4",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/3i5GS6qkpJ2rgk5NG4MmhC-1920-80.jpg"
-      },
-      "first_seen": "2026-12-12T01:24:42Z",
-      "needs_eval": false
-    },
-    "a2d6f2622d52d2a4e796cdfe": {
-      "item": {
-        "id": "a2d6f2622d52d2a4e796cdfe",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that",
-        "summary": "\"Who greenlit this?\"",
-        "published_at": "2026-12-11T11:38:35Z",
-        "content_hash": "ae160843833c247936b2d408",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a2d6f2622d52d2a4e796cdfe",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg"
-      },
-      "first_seen": "2026-12-12T01:24:42Z",
-      "needs_eval": false
-    },
-    "d87a38a8980821303f2ca21f": {
-      "item": {
-        "id": "d87a38a8980821303f2ca21f",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
-        "url": "https://eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
-        "summary": "Somehow another year has passed, and what a year in gaming it's been! A year mostly defined by GTA 6 , perhaps, whose juggernaut impact was felt well before its eventual arrival this November. But as all-consuming as GTA 6 was, there's been plenty of other good stuff too. Read more",
-        "published_at": "2026-12-11T09:00:00Z",
-        "content_hash": "161e234327404bb63db024a9",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "d87a38a8980821303f2ca21f",
-        "image_url": "https://assetsio.gnwcdn.com/Eurogamer_header.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-12T01:24:42Z",
-      "needs_eval": false
-    },
     "5bcad9d1abad8fc4a1473d04": {
       "item": {
         "id": "5bcad9d1abad8fc4a1473d04",
@@ -2557,9 +2207,51 @@
       },
       "first_seen": "2026-12-12T15:49:39Z",
       "needs_eval": true
+    },
+    "3cabeb29b1dfe3c323be43e4": {
+      "item": {
+        "id": "3cabeb29b1dfe3c323be43e4",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry",
+        "summary": "\"Where was there for us to go?\"",
+        "published_at": "2026-12-13T15:03:04Z",
+        "content_hash": "2bd799d5c8ab06c31f13f5f4",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "3cabeb29b1dfe3c323be43e4",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/wbHUESLuprZGDdT4t55WzQ-1920-80.jpg"
+      },
+      "first_seen": "2026-12-13T21:59:52Z",
+      "needs_eval": true
+    },
+    "f7f1555b076782b0f7bc24bd": {
+      "item": {
+        "id": "f7f1555b076782b0f7bc24bd",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+        "url": "https://ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+        "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
+        "published_at": "2026-12-13T12:30:00Z",
+        "content_hash": "b0ec699706dfff422c95bf86",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "f7f1555b076782b0f7bc24bd",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-13T21:59:52Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-13T06:22:07Z",
+  "persisted_at": "2026-12-13T21:59:52Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

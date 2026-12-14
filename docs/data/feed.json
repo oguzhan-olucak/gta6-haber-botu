@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-13T21:59:52Z",
-    "last_run_at": "2026-12-13T21:59:52Z",
-    "last_successful_fetch_at": "2026-12-13T21:59:52Z",
+    "generated_at": "2026-12-14T09:57:04Z",
+    "last_run_at": "2026-12-14T09:57:04Z",
+    "last_successful_fetch_at": "2026-12-14T09:57:04Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 68,
+    "verified_total": 69,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "rockstar_google_news",
@@ -27,8 +27,8 @@
         "trust_class": "OFFICIAL",
         "state": "ok",
         "entries": 18,
-        "relevant": 8,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "relevant": 9,
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 2,
+        "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 2,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "relevant": 3,
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 16,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 6,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "relevant": 5,
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-13T21:59:52Z"
+        "checked_at": "2026-12-14T09:57:04Z"
       }
     ]
   },
   "hero_id": "5aa22bd03ca9b63684b3b05f",
   "featured_ids": [
-    "c27976c2de8c76b9a252cb29",
-    "c93c23bd2cc560639549e068"
+    "368f830ac5d3ab01aa79481f",
+    "c27976c2de8c76b9a252cb29"
   ],
   "items": [
+    {
+      "id": "368f830ac5d3ab01aa79481f",
+      "title": "Microsoft, AI denetim aracının GTA 6 başarısı nedeniyle Xbox kullanıcılarını hatalı banladığını açıkladı",
+      "summary": "IGN'e göre, Microsoft AI denetim araçlarının, GTA 6'da küfür içeren bir başarıyı açan Xbox kullanıcılarını yanlış bir şekilde banladığını belirtti. Şirket, bu hatanın yapay zeka moderasyon sisteminden kaynaklandığını kabul etti.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-14T09:57:04Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/70",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Microsoft says AI moderation mistakenly banned Xbox users over GTA 6 profanity achievement",
+      "summary_en": "According to IGN, Microsoft stated that its AI moderation tools mistakenly banned Xbox users who unlocked a profanity‑laden GTA 6 achievement. The company acknowledged the error stemmed from its artificial‑intelligence moderation system."
+    },
     {
       "id": "c27976c2de8c76b9a252cb29",
       "title": "PC Gamer'a Göre GTA 6 Albümü Listelerde Zirveye Yerleşti",
@@ -2052,40 +2082,6 @@
       "image_credit": "IGN",
       "title_en": "43 soldiers reenlisted to get paid time off for GTA 6",
       "summary_en": "IGN and PC Gamer claim that 43 U.S. soldiers reenlisted in order to receive four days of paid leave to play GTA 6. The reports contain no official confirmation and are presented as unverified rumors."
-    },
-    {
-      "id": "600de629588b9d43672cdf23",
-      "title": "GTA 6’da Jason ve Lucia arasındaki romantik ilişki nasıl geliştirilebilir?",
-      "summary": "GamesRadar+ ve Video Games Chronicle, GTA 6’da Jason ve Lucia arasındaki romantik ilişkiyi geliştirebileceğinizi ve ilişki durumunu değiştirebileceğinizi bildiriyor. İlişki seviyelerini yükseltmek için çeşitli etkileşimler ve seçimler gerektiği iddia ediliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "QUESTION",
-      "published_at": "2026-11-19T10:46:54Z",
-      "why_this_label": "2 bağımsız yayın: GamesRadar+, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 90,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance"
-        },
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/10",
-      "reactions_total": null,
-      "location_id": "port_gellhorn",
-      "region": "Port Gellhorn & Ambrosia",
-      "image": "https://cdn.mos.cms.futurecdn.net/2Koq4tnASC3dBJcxVeJtPP-1920-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": "How to improve the romance between Jason and Lucia in GTA 6?",
-      "summary_en": "GamesRadar+ and Video Games Chronicle report that in GTA 6 you can develop the romance between Jason and Lucia and change their relationship status. They claim that raising the relationship level requires specific interactions and choices."
     }
   ]
 }

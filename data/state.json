@@ -1,86 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-13T21:59:52Z",
-  "last_successful_fetch_at": "2026-12-13T21:59:52Z",
+  "last_run_at": "2026-12-14T09:57:04Z",
+  "last_successful_fetch_at": "2026-12-14T09:57:04Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "f2feb82d50784ea57c3f415f": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "REVIEW_HELD",
-      "source": "pcgamer"
-    },
-    "db31ada57aa0b1e904c39e63": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "REVIEW_HELD",
-      "source": "pcgamer"
-    },
-    "f0e27ff349f66e36cc717d4a": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "c722db71f84e720ec6a54677": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "151f3ee0ee7753ede975a5f8": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "85d2d733d14366be6716ae8f": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "04ea61eff23b707a00ea83b5": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "48fda875affdb7fa1b4de1b0": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "d7041f2839c7550015c499e0": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "57eff567048c9e79a33e661e": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "DUPLICATE",
-      "source": "vgc"
-    },
-    "9571d4a79462bb7b5331cd06": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "8d470e1cbec710f52f8b451f": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "c80f1ea70d7c077c9777237b": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "7b38c08ff0775c2fa8d4f5f9": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "2754affd522a13d059602e47": {
-      "first_seen": "2026-12-04T08:16:45Z",
-      "status": "HELD",
-      "source": "ign"
-    },
     "e9ed1d517b618596f03985d4": {
       "first_seen": "2026-12-04T17:12:07Z",
       "status": "HELD",
@@ -983,17 +908,17 @@
     },
     "5bcad9d1abad8fc4a1473d04": {
       "first_seen": "2026-12-12T15:49:39Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "d865a2d2adab348d5ffe6ea6": {
       "first_seen": "2026-12-12T15:49:39Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "8fd70be646b95d16c5eb06c4": {
       "first_seen": "2026-12-12T15:49:39Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "f70f52793cfb101f0e5e3879": {
@@ -1025,6 +950,31 @@
       "first_seen": "2026-12-13T21:59:52Z",
       "status": "REJECTED",
       "source": "gamesradar"
+    },
+    "368f830ac5d3ab01aa79481f": {
+      "first_seen": "2026-12-14T09:57:04Z",
+      "status": "USED",
+      "source": "ign"
+    },
+    "cac6199adb0e7babe2d6118a": {
+      "first_seen": "2026-12-14T09:57:04Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "af8d778ee82aa7d1d678f89c": {
+      "first_seen": "2026-12-14T09:57:04Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "3ba7aae33a0a1fa3504d2c78": {
+      "first_seen": "2026-12-14T09:57:04Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "8978f1729f70ed0d39b62646": {
+      "first_seen": "2026-12-14T09:57:04Z",
+      "status": "NEW",
+      "source": "vgc"
     }
   },
   "digests_sent": [
@@ -1044,7 +994,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-13T21:59:52Z",
+    "GEMINI_MODEL": "2026-12-14T09:57:04Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1053,100 +1003,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-13T21:59:52Z",
+      "checked_at": "2026-12-14T09:57:04Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
       "entries": 18,
-      "relevant": 8,
+      "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 2,
+      "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 2,
+      "relevant": 3,
       "new": 1,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 16,
       "new": 0,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 6,
-      "new": 2,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "new": 0,
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "new": 0,
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
-      "new": 1,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "relevant": 5,
+      "new": 4,
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
-      "new": 1,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "new": 0,
+      "checked_at": "2026-12-14T09:57:04Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-13T21:59:52Z"
+      "checked_at": "2026-12-14T09:57:04Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-22T07:10:11Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-22T15:29:14Z",
       "sources_ok": 10,
@@ -2142,6 +2073,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-14T09:57:04Z",
+      "sources_ok": 10,
+      "new_items": 5,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2164,7 +2114,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/CevWitg9Hm9wpqsxxTNTUV-1920-80.jpg"
       },
       "first_seen": "2026-12-12T15:49:39Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "d865a2d2adab348d5ffe6ea6": {
       "item": {
@@ -2185,28 +2135,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-12T15:49:39Z",
-      "needs_eval": true
-    },
-    "8fd70be646b95d16c5eb06c4": {
-      "item": {
-        "id": "8fd70be646b95d16c5eb06c4",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "How To Get a Camera in GTA 6—Easiest Method, Explained",
-        "url": "https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how",
-        "summary": "Can you unlock a camera in GTA 6? And if you can, where do you find a camera? Find out everything you need to know in this guide. The post How To Get a Camera in GTA 6—Easiest Method, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-12T08:46:03Z",
-        "content_hash": "09229d20e72d79ad2e6ef08f",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "8fd70be646b95d16c5eb06c4",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-12T15:49:39Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "3cabeb29b1dfe3c323be43e4": {
       "item": {
@@ -2249,9 +2178,93 @@
       },
       "first_seen": "2026-12-13T21:59:52Z",
       "needs_eval": true
+    },
+    "cac6199adb0e7babe2d6118a": {
+      "item": {
+        "id": "cac6199adb0e7babe2d6118a",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
+        "url": "https://videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission",
+        "summary": "Find out how to complete the GTA 6 Spin On This mission, locate the motel laboratory key, destroy the vats, chase Rocky and unlock all rewards.",
+        "published_at": "2026-12-14T01:06:28Z",
+        "content_hash": "54e6abcc4246e154f6a7e6d6",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "cac6199adb0e7babe2d6118a",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/gta-6-spin-on-this-walkthrough-4.jpg"
+      },
+      "first_seen": "2026-12-14T09:57:04Z",
+      "needs_eval": true
+    },
+    "af8d778ee82aa7d1d678f89c": {
+      "item": {
+        "id": "af8d778ee82aa7d1d678f89c",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
+        "url": "https://videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations",
+        "summary": "Find all 20 Kitty Litter lab locations in GTA 6 with our complete guide. Discover every drug lab, the Balsero keypad code and how to unlock Spin On This",
+        "published_at": "2026-12-13T23:00:53Z",
+        "content_hash": "39a860581898c9623b438d1a",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "af8d778ee82aa7d1d678f89c",
+        "image_url": "https://www.videogameschronicle.com/files/2026/11/all-kitty-litter-labs-gta-6-1.jpg"
+      },
+      "first_seen": "2026-12-14T09:57:04Z",
+      "needs_eval": true
+    },
+    "3ba7aae33a0a1fa3504d2c78": {
+      "item": {
+        "id": "3ba7aae33a0a1fa3504d2c78",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "Should you kill or spare Halifax in GTA 6?",
+        "url": "https://videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance",
+        "summary": "What happens if you shoot Benjamin Halifax?",
+        "published_at": "2026-12-13T23:00:05Z",
+        "content_hash": "54f256ae2150f2dbfd91b986",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "3ba7aae33a0a1fa3504d2c78",
+        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Dubious-Provenance-Mission-Walkthrough-6.jpg"
+      },
+      "first_seen": "2026-12-14T09:57:04Z",
+      "needs_eval": true
+    },
+    "8978f1729f70ed0d39b62646": {
+      "item": {
+        "id": "8978f1729f70ed0d39b62646",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "All Paranormal, Hidden and Secret missions in GTA 6",
+        "url": "https://videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6",
+        "summary": "All of GTA 6's weird and creepy missions",
+        "published_at": "2026-12-13T20:00:06Z",
+        "content_hash": "d3a01977930aab1b3433d901",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "8978f1729f70ed0d39b62646",
+        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Marbelle-Hotel-Silent-Hill-4.jpg"
+      },
+      "first_seen": "2026-12-14T09:57:04Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-13T21:59:52Z",
+  "persisted_at": "2026-12-14T09:57:04Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

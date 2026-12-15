@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-14T09:57:04Z",
-    "last_run_at": "2026-12-14T09:57:04Z",
-    "last_successful_fetch_at": "2026-12-14T09:57:04Z",
+    "generated_at": "2026-12-15T07:33:10Z",
+    "last_run_at": "2026-12-15T07:33:10Z",
+    "last_successful_fetch_at": "2026-12-15T07:33:10Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 69,
+    "verified_total": 70,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 18,
-        "relevant": 9,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "entries": 20,
+        "relevant": 10,
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 1,
+        "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 16,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "relevant": 11,
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 6,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 3,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "relevant": 1,
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 5,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 1,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "relevant": 2,
+        "checked_at": "2026-12-15T07:33:10Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-14T09:57:04Z"
+        "checked_at": "2026-12-15T07:33:10Z"
       }
     ]
   },
-  "hero_id": "5aa22bd03ca9b63684b3b05f",
+  "hero_id": "368f830ac5d3ab01aa79481f",
   "featured_ids": [
-    "368f830ac5d3ab01aa79481f",
-    "c27976c2de8c76b9a252cb29"
+    "c27976c2de8c76b9a252cb29",
+    "b6d0575e4e256a46f641961a"
   ],
   "items": [
+    {
+      "id": "b6d0575e4e256a46f641961a",
+      "title": "Epic Games COO, GTA 6 benzeri bir oyunun AI ile aylar içinde yapılabileceğini söylüyor",
+      "summary": "Epic Games'in COO'su Daniel Vogel, yapay zekânın birkaç ay içinde GTA 6'ya benzer bir oyun üretebileceğini iddia ediyor. Ancak bu iddia resmi bir doğrulama içermiyor ve henüz somut bir proje duyurulmadı.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-15T07:33:10Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 77,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/71",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Epic Games COO says AI could create a GTA 6‑like game within months",
+      "summary_en": "Epic Games COO Daniel Vogel claims that artificial intelligence could produce a game comparable to GTA 6 within a few months. The statement lacks official confirmation and no concrete project has been announced yet."
+    },
     {
       "id": "368f830ac5d3ab01aa79481f",
       "title": "Microsoft, AI denetim aracının GTA 6 başarısı nedeniyle Xbox kullanıcılarını hatalı banladığını açıkladı",
@@ -2048,40 +2078,6 @@
       "image_credit": "PC Gamer",
       "title_en": "All GTA 6 missions and chapters listed",
       "summary_en": "PC Gamer, GamesRadar+ and Video Games Chronicle have published a spoiler‑free list of GTA 6’s missions and chapters. The list follows the story of Jason and Lucia, but it is not based on an official announcement."
-    },
-    {
-      "id": "a9190015ee883f2cc2cbd2d0",
-      "title": "43 asker, GTA 6 oynamak için yeniden kaydoldu",
-      "summary": "IGN ve PC Gamer, 43 ABD askerinin GTA 6 oynamak amacıyla yeniden kaydolduklarını ve bunun karşılığında dört günlük ücretli izin aldıklarını iddia ediyor. Bu iddialar resmi bir açıklama içermiyor ve doğrulanmamış olarak bildiriliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-19T19:12:11Z",
-      "why_this_label": "2 bağımsız yayın: PC Gamer, IGN",
-      "source_strength": 75,
-      "editorial_priority": 88,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/43-army-members-reenlisted-in-exchange-for-paid-time-off-to-play-gta-6"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/im-all-about-the-heist-43-soldiers-re-enlisted-in-the-us-army-to-get-a-4-day-weekend-to-play-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/11",
-      "reactions_total": null,
-      "location_id": "grassrivers",
-      "region": "Grassrivers",
-      "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "image_credit": "IGN",
-      "title_en": "43 soldiers reenlisted to get paid time off for GTA 6",
-      "summary_en": "IGN and PC Gamer claim that 43 U.S. soldiers reenlisted in order to receive four days of paid leave to play GTA 6. The reports contain no official confirmation and are presented as unverified rumors."
     }
   ]
 }

@@ -1,56 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-16T14:39:49Z",
-  "last_successful_fetch_at": "2026-12-16T14:39:49Z",
+  "last_run_at": "2026-12-16T22:23:07Z",
+  "last_successful_fetch_at": "2026-12-16T22:23:07Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "669aa8f50b8e34be3b4bb553": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "d05ae4005f592fec86b2644d": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "bb10e3362ac986e7a4404685": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "afc6ef431fee745c191a1c77": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "9044f5097d3cb23c180fa13e": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "7eefc7d204956a0049c4b223": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "4d48e690b643fbc6022b231a": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "82eef7f80da35cecb8a29f65": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "509bf4c3763e9eeade4f0c0c": {
-      "first_seen": "2026-12-06T21:24:33Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
     "730f1cc3f0aca967bdc5a7c3": {
       "first_seen": "2026-12-07T02:44:59Z",
       "status": "USED",
@@ -828,7 +783,7 @@
     },
     "6020c3320156ea0a7e87c054": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "d155e141481f4279f5ee43b3": {
@@ -883,7 +838,7 @@
     },
     "82905f1a1e689a20a53a28a4": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "eurogamer"
     },
     "bd0a0edfd87aa9455d690cd4": {
@@ -985,6 +940,51 @@
       "first_seen": "2026-12-16T14:39:49Z",
       "status": "NEW",
       "source": "ign"
+    },
+    "89a43e53231c6d245c300dc0": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "USED",
+      "source": "ign"
+    },
+    "ac317895e2c208a5795e5b9e": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "7f9d52e76be083527b955d89": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "7130e42d102dfdc03993e61f": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "206f5aca7057435b1987dfc2": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "44edced855835f306c518159": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "a165b0a371a0365f61e843b0": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "abeabe1c481719bcc792ee84": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "pcgamer"
+    },
+    "562538fbe4049d7b3042fd3a": {
+      "first_seen": "2026-12-16T22:23:07Z",
+      "status": "NEW",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
@@ -1004,7 +1004,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-16T14:39:49Z",
+    "GEMINI_MODEL": "2026-12-16T22:23:07Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1013,100 +1013,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-16T14:39:49Z",
+      "checked_at": "2026-12-16T22:23:07Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 28,
-      "relevant": 7,
+      "entries": 30,
+      "relevant": 6,
       "new": 0,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 1,
+      "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 4,
+      "relevant": 5,
       "new": 2,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 16,
-      "new": 2,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "relevant": 14,
+      "new": 0,
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 8,
-      "new": 2,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "relevant": 10,
+      "new": 6,
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
-      "relevant": 2,
-      "new": 0,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "relevant": 3,
+      "new": 1,
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 7,
-      "new": 6,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "new": 0,
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "checked_at": "2026-12-16T22:23:07Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-16T14:39:49Z"
+      "checked_at": "2026-12-16T22:23:07Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-23T10:40:02Z",
-      "sources_ok": 10,
-      "new_items": 4,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-23T22:15:00Z",
       "sources_ok": 10,
@@ -2103,177 +2084,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-16T22:23:07Z",
+      "sources_ok": 10,
+      "new_items": 9,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "eb8bdb164d2bab0b226757d6": {
-      "item": {
-        "id": "eb8bdb164d2bab0b226757d6",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
-        "url": "https://gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun",
-        "summary": "GPT 6.3 Astra was a \"turning point,\" exec says",
-        "published_at": "2026-12-14T21:49:12Z",
-        "content_hash": "dde7dec83ce6e23262a88982",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "eb8bdb164d2bab0b226757d6",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/VN2gVwqfJLyPHiQu2F2ZNA-1920-80.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": false
-    },
-    "707d2a70f92b6878e5cefb27": {
-      "item": {
-        "id": "707d2a70f92b6878e5cefb27",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games thanks to new consoles",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-boss-says-its-harder-to-know-where-to-stop-with-complexity-in-games-as-new-consoles-like-ps6-and-xbox-helix-loom",
-        "summary": "Rob Nelson says \"you have to figure out where you draw that line\" when it comes to that sophistication",
-        "published_at": "2026-12-14T17:34:28Z",
-        "content_hash": "b9c646d4dae69db612fc0a31",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "707d2a70f92b6878e5cefb27",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/SP7nn8rYzBL4MseZshjQfX-1920-80.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": false
-    },
-    "bd8a385a9d3b328d2f855716": {
-      "item": {
-        "id": "bd8a385a9d3b328d2f855716",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
-        "url": "https://ign.com/articles/final-fantasy-7-pc-system-requirements",
-        "summary": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite reasonable, you're going to need a lot of storage to play it.",
-        "published_at": "2026-12-14T16:24:32Z",
-        "content_hash": "2fea3f173e099b2d36cb0f5c",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "bd8a385a9d3b328d2f855716",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/14/ss-08ac266ff651e59f3af6021e46ce7391b60fdeae-1920x1080-1797265386871.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": true
-    },
-    "74f4d66f4d3d2e7daa0eb8cf": {
-      "item": {
-        "id": "74f4d66f4d3d2e7daa0eb8cf",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Players Have Already Found a Way To Break the Game's Physics and Go Flying Into the Air",
-        "url": "https://ign.com/articles/gta-6-exploit-flying-physics-broken",
-        "summary": "Like other GTA games before it, GTA 6 has a bug that launches you right into the sky. Here's how it works.",
-        "published_at": "2026-12-14T15:53:10Z",
-        "content_hash": "6e28b090e25ddec32040e92d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "74f4d66f4d3d2e7daa0eb8cf",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/25/gta-6-lucia-airpods-1795627820907.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": false
-    },
-    "eefa9b2ebf3f2cd08e699269": {
-      "item": {
-        "id": "eefa9b2ebf3f2cd08e699269",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "‘Fewer than 100 people knew’: The Witcher 4 director on keeping Lady Gaga secret",
-        "url": "https://videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret",
-        "summary": "CD Projekt's Sebastian Kalemba discusses the Game Awards reveal, and what it's like building an open-world game in a post-GTA 6 world",
-        "published_at": "2026-12-14T15:45:11Z",
-        "content_hash": "1498b692b6b4896887c8098d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "eefa9b2ebf3f2cd08e699269",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/unnamed-11.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": false
-    },
-    "60dc8ae15b52bd575b1c24ae": {
-      "item": {
-        "id": "60dc8ae15b52bd575b1c24ae",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 deals are back in action, and now they're cheaper than Black Friday",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-just-took-an-extra-discount-on-ps5-now-cheaper-than-black-friday",
-        "summary": "GTA 6 deals took us by surprise over Black Friday, now this retailer has beaten its old record.",
-        "published_at": "2026-12-14T15:40:04Z",
-        "content_hash": "d4c63a6670356fd3a5c619ba",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "60dc8ae15b52bd575b1c24ae",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/Md2bqHJj9aiXRkjWHmwbuV-1920-80.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": false
-    },
-    "41b004b047df8182d326109c": {
-      "item": {
-        "id": "41b004b047df8182d326109c",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 feels like a blend of my beloved Watch Dogs 2 and Yakuza, juggling seriousness and silliness with ease",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-feels-like-a-blend-of-my-beloved-watch-dogs-2-and-yakuza",
-        "summary": "This crime caper has been far from developed in a vacuum",
-        "published_at": "2026-12-14T15:00:00Z",
-        "content_hash": "84b945288ccf82ac6a0420ef",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "41b004b047df8182d326109c",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/Awy5pADpQxm93jjTKQ6kqB-1920-80.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": false
-    },
-    "a0d5376f1efb6590f99b7163": {
-      "item": {
-        "id": "a0d5376f1efb6590f99b7163",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG",
-        "url": "https://gamesradar.com/games/the-witcher/gta-6-and-cyberpunk-2077-inspired-the-witcher-4-devs-to-up-their-game-for-their-next-rpg-were-exploring-doing-better-on-every-front",
-        "summary": "A touch of Leonida in Cintra and Kovir, anyone?",
-        "published_at": "2026-12-14T14:46:52Z",
-        "content_hash": "1004e41dfa025011ff4773f0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a0d5376f1efb6590f99b7163",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fjVp9Tr4ThbSfsEgPba9N4-1920-80.jpg"
-      },
-      "first_seen": "2026-12-15T07:33:10Z",
-      "needs_eval": false
-    },
     "6020c3320156ea0a7e87c054": {
       "item": {
         "id": "6020c3320156ea0a7e87c054",
@@ -2293,7 +2125,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/11/manni-perez-1280-1796952010720.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "d155e141481f4279f5ee43b3": {
       "item": {
@@ -2482,7 +2314,7 @@
         "image_url": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "bd0a0edfd87aa9455d690cd4": {
       "item": {
@@ -2840,9 +2672,177 @@
       },
       "first_seen": "2026-12-16T14:39:49Z",
       "needs_eval": true
+    },
+    "ac317895e2c208a5795e5b9e": {
+      "item": {
+        "id": "ac317895e2c208a5795e5b9e",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "What to Expect from GTA 6 in 2027",
+        "url": "https://ign.com/articles/what-to-expect-from-gta-6-in-2027",
+        "summary": "Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and Online, here's what to expect from GTA 6 in 2027.",
+        "published_at": "2026-12-16T18:00:00Z",
+        "content_hash": "c014b5951bc69270aab20121",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ac317895e2c208a5795e5b9e",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
+    },
+    "7f9d52e76be083527b955d89": {
+      "item": {
+        "id": "7f9d52e76be083527b955d89",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "PlayStation's 2026 will be defined by one game, but other factors will shape it for years to come",
+        "url": "https://gamesradar.com/games/playstations-2026-will-be-defined-by-one-game-but-other-factors-will-shape-it-for-years-to-come",
+        "summary": "Year in Review 2026 | The shadow of GTA 6 stands tall, and PS5 is the place to play it, but it doesn't erase everything else",
+        "published_at": "2026-12-16T18:00:00Z",
+        "content_hash": "ddf99dc145a00092c8f073a2",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "7f9d52e76be083527b955d89",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/3jAKPjc4bTNs5aAP5qxegB-1920-80.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
+    },
+    "7130e42d102dfdc03993e61f": {
+      "item": {
+        "id": "7130e42d102dfdc03993e61f",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "How to find a Nutria in GTA 6",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-nutria",
+        "summary": "Bret tasks you with hunting a nutria in Grand Theft Auto 6, but where do you find them?",
+        "published_at": "2026-12-16T17:37:57Z",
+        "content_hash": "ba535fcd8629d0bffd58e7dc",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "7130e42d102dfdc03993e61f",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/BUnbb4viRmthRiNjv5WcuK-1920-80.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
+    },
+    "206f5aca7057435b1987dfc2": {
+      "item": {
+        "id": "206f5aca7057435b1987dfc2",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "How to get a manure spreader in GTA 6 to carry out robberies",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader",
+        "summary": "A manure truck can be used to rob jewelry stores unchallenged in GTA 6, and there's several waiting in Belville",
+        "published_at": "2026-12-16T17:33:06Z",
+        "content_hash": "98bd0273e5ce66701ae1e6e1",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "206f5aca7057435b1987dfc2",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/fypn86JstrMdSVdNbg98nS-1920-80.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
+    },
+    "44edced855835f306c518159": {
+      "item": {
+        "id": "44edced855835f306c518159",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "All Strangers and Freaks missions in GTA 6 and how to start them",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-strangers-and-freaks",
+        "summary": "We show you where to start every Strangers and Freaks mission chain in Grand Theft Auto 6",
+        "published_at": "2026-12-16T17:31:22Z",
+        "content_hash": "e692ea4572d801aee001c05d",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "44edced855835f306c518159",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/8i6F72r6qpRsemevwfs7q4-1920-80.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
+    },
+    "a165b0a371a0365f61e843b0": {
+      "item": {
+        "id": "a165b0a371a0365f61e843b0",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Where to get the best GTA 6 tattoos for Lucia and Jason",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-tattoos",
+        "summary": "Here, I'll take you through which styles each parlor specializes in, as well as the best GTA 6 tattoos to get",
+        "published_at": "2026-12-16T16:33:27Z",
+        "content_hash": "9a73efa691a07fdeb0b87f69",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a165b0a371a0365f61e843b0",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/oS7G2S8gnbpqYoPbu22ReN-1920-80.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
+    },
+    "abeabe1c481719bcc792ee84": {
+      "item": {
+        "id": "abeabe1c481719bcc792ee84",
+        "source_id": "pcgamer",
+        "source_name": "PC Gamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+        "url": "https://pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
+        "summary": "\"It's a great game. I enjoyed it.\"",
+        "published_at": "2026-12-16T16:30:39Z",
+        "content_hash": "4356c90a42b0cb9741e3b431",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "abeabe1c481719bcc792ee84",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT-1920-80.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
+    },
+    "562538fbe4049d7b3042fd3a": {
+      "item": {
+        "id": "562538fbe4049d7b3042fd3a",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "I'm obsessed with GTA 6's bags",
+        "url": "https://gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags",
+        "summary": "Get that bag",
+        "published_at": "2026-12-16T15:00:00Z",
+        "content_hash": "85e6261dc5ba57adf0bb30ee",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "562538fbe4049d7b3042fd3a",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/QsQyQXtMitiDd7U2PF29sQ-1920-80.jpg"
+      },
+      "first_seen": "2026-12-16T22:23:07Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-16T14:39:49Z",
+  "persisted_at": "2026-12-16T22:23:07Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

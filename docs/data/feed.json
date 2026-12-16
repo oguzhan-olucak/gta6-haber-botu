@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-15T07:33:10Z",
-    "last_run_at": "2026-12-15T07:33:10Z",
-    "last_successful_fetch_at": "2026-12-15T07:33:10Z",
+    "generated_at": "2026-12-16T03:13:25Z",
+    "last_run_at": "2026-12-16T03:13:25Z",
+    "last_successful_fetch_at": "2026-12-16T03:13:25Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 70,
+    "verified_total": 71,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 20,
-        "relevant": 10,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "entries": 26,
+        "relevant": 7,
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 2,
+        "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 3,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "relevant": 2,
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 11,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "relevant": 14,
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 6,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "relevant": 7,
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 1,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "relevant": 3,
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 5,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "checked_at": "2026-12-16T03:13:25Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,54 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-15T07:33:10Z"
+        "checked_at": "2026-12-16T03:13:25Z"
       }
     ]
   },
-  "hero_id": "368f830ac5d3ab01aa79481f",
+  "hero_id": "7b91f86a637598242655c1b1",
   "featured_ids": [
-    "c27976c2de8c76b9a252cb29",
+    "368f830ac5d3ab01aa79481f",
     "b6d0575e4e256a46f641961a"
   ],
   "items": [
+    {
+      "id": "7b91f86a637598242655c1b1",
+      "title": "Xbox, GTA 6 başarısı nedeniyle oyuncuların hatalı olarak askıya alındığını belirtiyor",
+      "summary": "Xbox, bazı oyuncuların GTA 6 başarısını elde ettikten sonra, başlıkta küfür içermesi nedeniyle hatalı bir şekilde askıya alındığını bildiriyor. İddialara göre, bu durum platformun yapay zeka moderasyon araçlarıyla ilgili bir sorun ve Microsoft'un bir düzeltme yayınladığı söyleniyor, ancak bazı kullanıcıların hâlâ geçici yasaklarla karşılaştığı rapor ediliyor.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-16T03:13:25Z",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, Video Games Chronicle",
+      "source_strength": 75,
+      "editorial_priority": 82,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/72",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "Xbox says players are being incorrectly suspended after earning GTA 6 achievement",
+      "summary_en": "Xbox reports that some players have been mistakenly suspended after earning a GTA 6 achievement that contains profanity in its title. The issue is said to stem from the platform's AI moderation tools, and Microsoft has issued a fix, though reports indicate some users are still experiencing temporary bans."
+    },
     {
       "id": "b6d0575e4e256a46f641961a",
       "title": "Epic Games COO, GTA 6 benzeri bir oyunun AI ile aylar içinde yapılabileceğini söylüyor",
@@ -2040,44 +2078,6 @@
       "image_credit": "IGN",
       "title_en": "Sony Says PS5 Firmware 14.23 Update Is Required for GTA 6",
       "summary_en": "IGN and PC Gamer report that Sony announced via social media that the new PS5 firmware 14.23 update is required to play GTA 6. The requirement is claimed to be mandatory, and the PS5 controller is said to offer new features in the game."
-    },
-    {
-      "id": "1fec106c47ba87878a41016b",
-      "title": "GTA 6’nın tüm görev ve bölümleri listelendi",
-      "summary": "PC Gamer, GamesRadar+ ve Video Games Chronicle, GTA 6’nın görev ve bölümlerine dair bir liste yayınladı. Listede Jason ve Lucia’nın macerasını kapsayan görevler yer alıyor, ancak içerik resmi bir açıklama olmadan derlenmiş.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-20T01:22:13Z",
-      "why_this_label": "2 bağımsız yayın: PC Gamer, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 89,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-mission-list"
-        },
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-mission-list"
-        },
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-chapters-and-mission-list-how-many-chapters-in-gta-6-spoiler-free"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/12",
-      "reactions_total": null,
-      "location_id": "port_gellhorn",
-      "region": "Port Gellhorn & Ambrosia",
-      "image": "https://cdn.mos.cms.futurecdn.net/8neHNYHhxRj7aR2GcKDRCV-2560-80.jpg",
-      "image_credit": "PC Gamer",
-      "title_en": "All GTA 6 missions and chapters listed",
-      "summary_en": "PC Gamer, GamesRadar+ and Video Games Chronicle have published a spoiler‑free list of GTA 6’s missions and chapters. The list follows the story of Jason and Lucia, but it is not based on an official announcement."
     }
   ]
 }

@@ -5048,7 +5048,7 @@
       "content_hashes": [
         "058d826cc0a8665e01d1773e"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -5150,6 +5150,104 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-15T07:33:10Z",
       "message_id": 71
+    },
+    {
+      "content_id": "c33e75698c0fdeb711607ffd",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "CURIOSITY",
+      "title_tr": "GTA 6 radyo istasyonunda Slayer'ın Kerry King'i bazı grupları veto ettiği iddia edildi",
+      "summary_tr": "IGN ve PC Gamer, Slayer'ın Kerry King'inin GTA 6 radyo istasyonunda bazı grupları ve şarkıları veto ettiğini bildirdi. Avenged Sevenfold'ın da bu veto edilen gruplar arasında olabileceği, grup üyesi M. Shadows'ın sosyal medya gönderisiyle ima edildi. Ancak bu iddiaların doğruluğu resmi olarak teyit edilmedi.",
+      "title_en": "GTA 6 radio station allegedly vetoed bands by Slayer’s Kerry King",
+      "summary_en": "IGN and PC Gamer reported that Slayer’s Kerry King vetoed certain bands and songs for the GTA 6 radio station. A post by Avenged Sevenfold’s M. Shadows suggests the band may have been among those vetoed. The claims have not been officially confirmed.",
+      "why_this_label": "2 bağımsız yayın: PC Gamer, IGN",
+      "source_names": {
+        "https://pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band": "PC Gamer",
+        "https://ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station": "IGN"
+      },
+      "source_strength": 75,
+      "editorial_priority": 85,
+      "publish_reason": "2 bağımsız yayın: PC Gamer, IGN",
+      "independent_origins": [
+        "future_plc",
+        "ign"
+      ],
+      "source_urls": [
+        "https://pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band",
+        "https://ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station"
+      ],
+      "source_titles": [
+        "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
+        "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'"
+      ],
+      "content_hashes": [
+        "521439fb5136e6a45b396de7",
+        "7ce66f1bbeea82cdf878b1b7"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-16T03:13:25Z"
+    },
+    {
+      "content_id": "7b91f86a637598242655c1b1",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "Xbox, GTA 6 başarısı nedeniyle oyuncuların hatalı olarak askıya alındığını belirtiyor",
+      "summary_tr": "Xbox, bazı oyuncuların GTA 6 başarısını elde ettikten sonra, başlıkta küfür içermesi nedeniyle hatalı bir şekilde askıya alındığını bildiriyor. İddialara göre, bu durum platformun yapay zeka moderasyon araçlarıyla ilgili bir sorun ve Microsoft'un bir düzeltme yayınladığı söyleniyor, ancak bazı kullanıcıların hâlâ geçici yasaklarla karşılaştığı rapor ediliyor.",
+      "title_en": "Xbox says players are being incorrectly suspended after earning GTA 6 achievement",
+      "summary_en": "Xbox reports that some players have been mistakenly suspended after earning a GTA 6 achievement that contains profanity in its title. The issue is said to stem from the platform's AI moderation tools, and Microsoft has issued a fix, though reports indicate some users are still experiencing temporary bans.",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title": "Video Games Chronicle",
+        "https://gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools": "GamesRadar+",
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already": "GamesRadar+"
+      },
+      "source_strength": 75,
+      "editorial_priority": 82,
+      "publish_reason": "2 bağımsız yayın: GamesRadar+, Video Games Chronicle",
+      "independent_origins": [
+        "future_plc",
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
+        "https://gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools",
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already"
+      ],
+      "source_titles": [
+        "Microsoft responds after GTA 6 achievement leaves suspended Xbox users cursing AI moderation tools",
+        "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
+        "GTA 6 achievement seemingly still causing suspensions despite Xbox having \"issued a fix\" already"
+      ],
+      "content_hashes": [
+        "1e71b4ca8b26d1fbbfcf14f9",
+        "3b086d64dbb9a7b379487059",
+        "f2b03be2c46c46b2b201badf"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox.jpg",
+      "image_credit": "Video Games Chronicle",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-16T03:13:25Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-16T03:13:25Z",
+      "message_id": 72
     }
   ]
 }

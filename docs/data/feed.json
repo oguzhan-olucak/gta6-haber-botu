@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-17T02:37:07Z",
-    "last_run_at": "2026-12-17T02:37:07Z",
-    "last_successful_fetch_at": "2026-12-17T02:37:07Z",
+    "generated_at": "2026-12-17T08:54:49Z",
+    "last_run_at": "2026-12-17T08:54:49Z",
+    "last_successful_fetch_at": "2026-12-17T08:54:49Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 74,
+    "verified_total": 75,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 29,
-        "relevant": 6,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "entries": 31,
+        "relevant": 5,
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 4,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 14,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 9,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 7,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T02:37:07Z"
+        "checked_at": "2026-12-17T08:54:49Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "89a43e53231c6d245c300dc0"
   ],
   "items": [
+    {
+      "id": "206f5aca7057435b1987dfc2",
+      "title": "GTA 6'da Gübre Kamyonu ile Mücevher Dükkanı Soygunu",
+      "summary": "GamesRadar+, GTA 6'da bir gübre kamyonunun mücevher dükkanlarını sorunsuz soymak için kullanılabileceği ve Belville'de birkaç tanesinin beklediği iddia edildi.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-17T08:54:49Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 71,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/76",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://cdn.mos.cms.futurecdn.net/fypn86JstrMdSVdNbg98nS-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Using a Manure Truck for Jewelry Store Heists in GTA 6",
+      "summary_en": "GamesRadar+ reports that a manure truck could be used to rob jewelry stores unchallenged in GTA 6, with several reportedly waiting in Belville."
+    },
     {
       "id": "ac317895e2c208a5795e5b9e",
       "title": "GTA 6’nın 2027’de Beklenen Genişlemeleri",
@@ -2028,40 +2058,6 @@
       "image_credit": "Insider Gaming",
       "title_en": "Can Xbox Ban You for GTA 6 Auto-Uploads?",
       "summary_en": "Two separate outlets report that automatically uploading GTA 6 clips containing sex or nudity to the Xbox Network could result in a ban, though no official statement confirming this policy has been released. The reports suggest the risk exists but the details remain unclear."
-    },
-    {
-      "id": "5a6bbaa0b2ba5d8fd00e03f0",
-      "title": "GTA 6'da Kingpin Bowling Alley Kasasının Kodu Nasıl Bulunur?",
-      "summary": "GamesRadar+ ve Video Games Chronicle, GTA 6'da Kingpin Bowling Alley adlı mekânda bulunan kasanın kodunun oyunun içinde bulunabileceğini ve bu kodun kasayı açmanın en kolay yolu olduğunu bildiriyor. Ancak kodun tam içeriği ve elde edilme yöntemi hakkında detaylar paylaşılmadı.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "CURIOSITY",
-      "published_at": "2026-11-21T04:06:24Z",
-      "why_this_label": "2 bağımsız yayın: GamesRadar+, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 85,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-bowling-alley-safe-code"
-        },
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/how-to-open-the-gta-6-kingpin-bowling-alley-safe"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/16",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://cdn.mos.cms.futurecdn.net/oWf9Vr4xgqVdXE6tRFencG-1920-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": "How to Find the Kingpin Bowling Alley Safe Code in GTA 6",
-      "summary_en": "GamesRadar+ and Video Games Chronicle report that the safe in GTA 6’s Kingpin Bowling Alley can be opened by finding a code, which they claim is the easiest way to access the safe. The exact code and how to obtain it are not disclosed."
     }
   ]
 }

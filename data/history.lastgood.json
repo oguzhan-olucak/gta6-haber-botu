@@ -5234,7 +5234,7 @@
         "3b086d64dbb9a7b379487059",
         "f2b03be2c46c46b2b201badf"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -5420,6 +5420,90 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-17T02:37:07Z",
       "message_id": 75
+    },
+    {
+      "content_id": "7130e42d102dfdc03993e61f",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "QUESTION",
+      "title_tr": "GTA 6'te Nutria Nerede Bulunur?",
+      "summary_tr": "GamesRadar+, GTA 6'ta Bret'in bir nutria avlamanızı istediği bir görev olduğu bildiriyor. Ancak nutriaların oyunda nerede bulunabileceği konusunda kesin bir bilgi verilmemiş.",
+      "title_en": "Where to Find a Nutria in GTA 6?",
+      "summary_en": "GamesRadar+ reports that GTA 6 includes a task where Bret asks the player to hunt a nutria. However, the exact locations of nutria in the game have not been confirmed.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-nutria": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 71,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-nutria"
+      ],
+      "source_titles": [
+        "How to find a Nutria in GTA 6"
+      ],
+      "content_hashes": [
+        "ba535fcd8629d0bffd58e7dc"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
+      "created_at": "2026-12-17T08:54:49Z"
+    },
+    {
+      "content_id": "206f5aca7057435b1987dfc2",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Gübre Kamyonu ile Mücevher Dükkanı Soygunu",
+      "summary_tr": "GamesRadar+, GTA 6'da bir gübre kamyonunun mücevher dükkanlarını sorunsuz soymak için kullanılabileceği ve Belville'de birkaç tanesinin beklediği iddia edildi.",
+      "title_en": "Using a Manure Truck for Jewelry Store Heists in GTA 6",
+      "summary_en": "GamesRadar+ reports that a manure truck could be used to rob jewelry stores unchallenged in GTA 6, with several reportedly waiting in Belville.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 71,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader"
+      ],
+      "source_titles": [
+        "How to get a manure spreader in GTA 6 to carry out robberies"
+      ],
+      "content_hashes": [
+        "98bd0273e5ce66701ae1e6e1"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/fypn86JstrMdSVdNbg98nS-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-17T08:54:49Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-17T08:54:49Z",
+      "message_id": 76
     }
   ]
 }

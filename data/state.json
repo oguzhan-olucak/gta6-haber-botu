@@ -1,36 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-17T02:37:07Z",
-  "last_successful_fetch_at": "2026-12-17T02:37:07Z",
+  "last_run_at": "2026-12-17T08:54:49Z",
+  "last_successful_fetch_at": "2026-12-17T08:54:49Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "730f1cc3f0aca967bdc5a7c3": {
-      "first_seen": "2026-12-07T02:44:59Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "96650e80db23ab79145a4a6c": {
-      "first_seen": "2026-12-07T02:44:59Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "59d73604c0f3d9506879345f": {
-      "first_seen": "2026-12-07T02:44:59Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "96e1a71a464e6bb890b74a23": {
-      "first_seen": "2026-12-07T02:44:59Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "78c2a7ac3eff3622e60f389c": {
-      "first_seen": "2026-12-07T02:44:59Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
     "4f2da73890382a930ee5c846": {
       "first_seen": "2026-12-07T12:11:45Z",
       "status": "USED",
@@ -798,37 +773,37 @@
     },
     "601531bca5af74fa153f7bc8": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "becd8ae088cd3fc6ab32cfeb": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "49efa86359ecc8c4d07ae4bb": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "02eb1f11a23898471a22e030": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "33bd64b46acc9d2874013f14": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "3ea8aadd315b63ab2565d630": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "4114d48c2ead8758ea05d75e": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "ad9c97f0b72ecfd24780bfea": {
@@ -843,17 +818,17 @@
     },
     "bd0a0edfd87aa9455d690cd4": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "f803789e7f9fdb08ef19116f": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "1a3fbf56f5bea5c7ff6fe65f": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "c33e75698c0fdeb711607ffd": {
@@ -863,12 +838,12 @@
     },
     "7bf891c696215462f0eebd3c": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "ac0d80c9c6eade44905590ad": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "0b9ba7574f5e57565086fa47": {
@@ -958,12 +933,12 @@
     },
     "7130e42d102dfdc03993e61f": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "gamesradar"
     },
     "206f5aca7057435b1987dfc2": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "gamesradar"
     },
     "44edced855835f306c518159": {
@@ -1009,7 +984,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-16T22:23:07Z",
+    "GEMINI_MODEL": "2026-12-17T08:54:49Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1018,100 +993,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z",
+      "checked_at": "2026-12-17T08:54:49Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 29,
-      "relevant": 6,
+      "entries": 31,
+      "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 14,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
-      "new": 1,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "new": 0,
+      "checked_at": "2026-12-17T08:54:49Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-17T02:37:07Z"
+      "checked_at": "2026-12-17T08:54:49Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-24T06:11:09Z",
-      "sources_ok": 10,
-      "new_items": 20,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-24T17:59:38Z",
       "sources_ok": 10,
@@ -2109,6 +2065,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-17T08:54:49Z",
+      "sources_ok": 10,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2173,7 +2149,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "becd8ae088cd3fc6ab32cfeb": {
       "item": {
@@ -2194,7 +2170,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/LfHQES2KA44H96Ti8tKZnf-1920-80.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "49efa86359ecc8c4d07ae4bb": {
       "item": {
@@ -2215,7 +2191,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Biker-Hideout-safe-code-location-1.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "02eb1f11a23898471a22e030": {
       "item": {
@@ -2236,7 +2212,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-How-to-whistle-in-Grand-Theft-Auto-6-1.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "33bd64b46acc9d2874013f14": {
       "item": {
@@ -2257,7 +2233,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "3ea8aadd315b63ab2565d630": {
       "item": {
@@ -2278,7 +2254,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/YaXqSvqbEtcWx9jFDoBfKo-1920-80.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "4114d48c2ead8758ea05d75e": {
       "item": {
@@ -2299,7 +2275,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "82905f1a1e689a20a53a28a4": {
       "item": {
@@ -2341,7 +2317,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/DgZZhCeENPALnXwXn7QhyA-1920-80.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f803789e7f9fdb08ef19116f": {
       "item": {
@@ -2362,7 +2338,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "1a3fbf56f5bea5c7ff6fe65f": {
       "item": {
@@ -2383,7 +2359,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Bike-Nagasaki-SFB-1000-motorcycle-location-2.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7bf891c696215462f0eebd3c": {
       "item": {
@@ -2404,7 +2380,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/XfgDMfTEQguC9DU9sLUX4T-1920-80.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ac0d80c9c6eade44905590ad": {
       "item": {
@@ -2425,7 +2401,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Leviathan-Sea-Monster-roar-easter-egg-walkthrough-18.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "0b9ba7574f5e57565086fa47": {
       "item": {
@@ -2700,48 +2676,6 @@
       "first_seen": "2026-12-16T22:23:07Z",
       "needs_eval": true
     },
-    "7130e42d102dfdc03993e61f": {
-      "item": {
-        "id": "7130e42d102dfdc03993e61f",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to find a Nutria in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-nutria",
-        "summary": "Bret tasks you with hunting a nutria in Grand Theft Auto 6, but where do you find them?",
-        "published_at": "2026-12-16T17:37:57Z",
-        "content_hash": "ba535fcd8629d0bffd58e7dc",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7130e42d102dfdc03993e61f",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/BUnbb4viRmthRiNjv5WcuK-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
-    },
-    "206f5aca7057435b1987dfc2": {
-      "item": {
-        "id": "206f5aca7057435b1987dfc2",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to get a manure spreader in GTA 6 to carry out robberies",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-manure-spreader",
-        "summary": "A manure truck can be used to rob jewelry stores unchallenged in GTA 6, and there's several waiting in Belville",
-        "published_at": "2026-12-16T17:33:06Z",
-        "content_hash": "98bd0273e5ce66701ae1e6e1",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "206f5aca7057435b1987dfc2",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fypn86JstrMdSVdNbg98nS-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
-    },
     "44edced855835f306c518159": {
       "item": {
         "id": "44edced855835f306c518159",
@@ -2827,7 +2761,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-17T02:37:07Z",
+  "persisted_at": "2026-12-17T08:54:49Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

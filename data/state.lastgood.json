@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-17T20:00:34Z",
-  "last_successful_fetch_at": "2026-12-17T20:00:34Z",
+  "last_run_at": "2026-12-17T23:31:35Z",
+  "last_successful_fetch_at": "2026-12-17T23:31:35Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -1045,6 +1045,16 @@
       "first_seen": "2026-12-17T20:00:34Z",
       "status": "NEW",
       "source": "ign"
+    },
+    "17af230bba31a62ba757e2fe": {
+      "first_seen": "2026-12-17T23:31:35Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "37c30a8df23566930fc26f21": {
+      "first_seen": "2026-12-17T23:31:35Z",
+      "status": "USED",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -1064,7 +1074,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-17T15:44:45Z",
+    "GEMINI_MODEL": "2026-12-17T23:31:35Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -1073,100 +1083,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T20:00:34Z",
+      "checked_at": "2026-12-17T23:31:35Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 33,
-      "relevant": 4,
+      "entries": 32,
+      "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 5,
-      "new": 2,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "new": 0,
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 14,
       "new": 0,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 8,
-      "new": 4,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "relevant": 7,
+      "new": 0,
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "new": 0,
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 4,
-      "new": 1,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "new": 0,
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 1,
-      "new": 1,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "relevant": 2,
+      "new": 2,
+      "checked_at": "2026-12-17T23:31:35Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-17T20:00:34Z"
+      "checked_at": "2026-12-17T23:31:35Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-25T11:29:53Z",
-      "sources_ok": 10,
-      "new_items": 8,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-25T20:40:39Z",
       "sources_ok": 10,
@@ -2165,51 +2156,29 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-17T23:31:35Z",
+      "sources_ok": 10,
+      "new_items": 2,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "6020c3320156ea0a7e87c054": {
-      "item": {
-        "id": "6020c3320156ea0a7e87c054",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Manni L. Perez’s Game Awards Win Has Fans Going Down the Rabbit Hole of Her Past Roles",
-        "url": "https://ign.com/articles/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbit-hole-of-her-past-roles",
-        "summary": "Manni L. Perez is best known for playing Lucia Caminos in GTA 6, but did you know that she’s also performed in major shows like Law and Order: SVU and Jessica Jones?",
-        "published_at": "2026-12-15T21:13:25Z",
-        "content_hash": "25d3df4a3bde972fef212e18",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "6020c3320156ea0a7e87c054",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/11/manni-perez-1280-1796952010720.jpg"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "d155e141481f4279f5ee43b3": {
-      "item": {
-        "id": "d155e141481f4279f5ee43b3",
-        "source_id": "pcgamer",
-        "source_name": "PC Gamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-        "url": "https://pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months",
-        "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
-        "published_at": "2026-12-15T20:18:58Z",
-        "content_hash": "c864a05f5a62a02daf1b541b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "d155e141481f4279f5ee43b3",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
     "30aa661de8922014c59adf2d": {
       "item": {
         "id": "30aa661de8922014c59adf2d",
@@ -2862,7 +2831,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-17T20:00:34Z",
+  "persisted_at": "2026-12-17T23:31:35Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

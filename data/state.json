@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-16T22:23:07Z",
-  "last_successful_fetch_at": "2026-12-16T22:23:07Z",
+  "last_run_at": "2026-12-17T02:37:07Z",
+  "last_successful_fetch_at": "2026-12-17T02:37:07Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -873,12 +873,12 @@
     },
     "0b9ba7574f5e57565086fa47": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "eurogamer"
     },
     "286123a4e3e172e44d02337b": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "eurogamer"
     },
     "120ea238f1ae8238c9effce6": {
@@ -948,7 +948,7 @@
     },
     "ac317895e2c208a5795e5b9e": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "ign"
     },
     "7f9d52e76be083527b955d89": {
@@ -985,6 +985,11 @@
       "first_seen": "2026-12-16T22:23:07Z",
       "status": "NEW",
       "source": "gamesradar"
+    },
+    "995c9011a79efcd09ab8313d": {
+      "first_seen": "2026-12-17T02:37:07Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -1013,100 +1018,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-16T22:23:07Z",
+      "checked_at": "2026-12-17T02:37:07Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 30,
+      "entries": 29,
       "relevant": 6,
       "new": 0,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 5,
-      "new": 2,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "relevant": 4,
+      "new": 0,
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 14,
       "new": 0,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 10,
-      "new": 6,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "relevant": 9,
+      "new": 0,
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "new": 0,
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 0,
-      "new": 0,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "relevant": 1,
+      "new": 1,
+      "checked_at": "2026-12-17T02:37:07Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-16T22:23:07Z"
+      "checked_at": "2026-12-17T02:37:07Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-23T22:15:00Z",
-      "sources_ok": 10,
-      "new_items": 60,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-24T06:11:09Z",
       "sources_ok": 10,
@@ -2103,6 +2089,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-17T02:37:07Z",
+      "sources_ok": 10,
+      "new_items": 1,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2440,7 +2446,7 @@
         "image_url": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "286123a4e3e172e44d02337b": {
       "item": {
@@ -2461,7 +2467,7 @@
         "image_url": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "30aa661de8922014c59adf2d": {
       "item": {
@@ -2673,27 +2679,6 @@
       "first_seen": "2026-12-16T14:39:49Z",
       "needs_eval": true
     },
-    "ac317895e2c208a5795e5b9e": {
-      "item": {
-        "id": "ac317895e2c208a5795e5b9e",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "What to Expect from GTA 6 in 2027",
-        "url": "https://ign.com/articles/what-to-expect-from-gta-6-in-2027",
-        "summary": "Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and Online, here's what to expect from GTA 6 in 2027.",
-        "published_at": "2026-12-16T18:00:00Z",
-        "content_hash": "c014b5951bc69270aab20121",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ac317895e2c208a5795e5b9e",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
-    },
     "7f9d52e76be083527b955d89": {
       "item": {
         "id": "7f9d52e76be083527b955d89",
@@ -2842,7 +2827,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-16T22:23:07Z",
+  "persisted_at": "2026-12-17T02:37:07Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-16T22:23:07Z",
-    "last_run_at": "2026-12-16T22:23:07Z",
-    "last_successful_fetch_at": "2026-12-16T22:23:07Z",
+    "generated_at": "2026-12-17T02:37:07Z",
+    "last_run_at": "2026-12-17T02:37:07Z",
+    "last_successful_fetch_at": "2026-12-17T02:37:07Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 73,
+    "verified_total": 74,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 30,
+        "entries": 29,
         "relevant": 6,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 5,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "relevant": 4,
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 14,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 10,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "relevant": 9,
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 7,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 0,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "relevant": 1,
+        "checked_at": "2026-12-17T02:37:07Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-16T22:23:07Z"
+        "checked_at": "2026-12-17T02:37:07Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "89a43e53231c6d245c300dc0"
   ],
   "items": [
+    {
+      "id": "ac317895e2c208a5795e5b9e",
+      "title": "GTA 6’nın 2027’de Beklenen Genişlemeleri",
+      "summary": "IGN, GTA 6’nın 2027’de yeni içeriklerle genişleyeceğini iddia ediyor. Makaleye göre, yan genişleme, hikaye DLC’si, PC sürümü ve Online güncellemeleri planlanmış olabilir. Ancak bu bilgiler resmi bir açıklama içermiyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "CURIOSITY",
+      "published_at": "2026-12-17T02:37:07Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 76,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/what-to-expect-from-gta-6-in-2027"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/75",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Expected GTA 6 Expansions in 2027",
+      "summary_en": "IGN claims that GTA 6 may see new content in 2027. The article suggests possible side expansions, story DLC, a PC version, and Online updates, but no official announcement confirms these details."
+    },
     {
       "id": "89a43e53231c6d245c300dc0",
       "title": "GTA 6’da 24 saatten az sürede dünya rekoru kırıldı",
@@ -2032,44 +2062,6 @@
       "image_credit": "GamesRadar+",
       "title_en": "How to Find the Kingpin Bowling Alley Safe Code in GTA 6",
       "summary_en": "GamesRadar+ and Video Games Chronicle report that the safe in GTA 6’s Kingpin Bowling Alley can be opened by finding a code, which they claim is the easiest way to access the safe. The exact code and how to obtain it are not disclosed."
-    },
-    {
-      "id": "1730c5484b4e25d95fa0317f",
-      "title": "Florida Joker Olarak Bilinen Lawrence Sullivan'ın GTA 6'da Yer Aldığı Bildirildi",
-      "summary": "Rockstar Games'i benzerliğini izinsiz kullanmakla suçlayan 'Florida Joker' lakaplı Lawrence Sullivan'ın GTA 6 kadrosunda yer aldığı iddia ediliyor. Çeşitli kaynaklara göre Sullivan, oyunda özel bir seslendirme veya cameo rolü üstlenerek oyunun jeneriğine dahil edildi.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-20T23:13:52Z",
-      "why_this_label": "2 bağımsız yayın: Eurogamer, GamesRadar+",
-      "source_strength": 75,
-      "editorial_priority": 89,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/after-accusing-rockstar-of-stealing-his-likeness-for-gta-6-florida-joker-gets-his-wish-of-a-cameo-and-a-spot-in-the-cast-gta-boys-for-life"
-        },
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/gta-6-credits-florida-joker-rockstar"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/florida-joker-gets-his-wish-hes-a-special-voice-actor-in-grand-theft-auto-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/15",
-      "reactions_total": null,
-      "location_id": "grassrivers",
-      "region": "Grassrivers",
-      "image": "https://cdn.mos.cms.futurecdn.net/zX3QQTvZ2TL7aDNHScKXA-1920-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": "Lawrence Sullivan, Known as Florida Joker, Reportedly Features in GTA 6",
-      "summary_en": "Lawrence Sullivan, known online as the 'Florida Joker' after accusing Rockstar Games of using his likeness, is reportedly featured in GTA 6. According to multiple media reports, Sullivan appears in the game's credits with a cameo or voice role."
     }
   ]
 }

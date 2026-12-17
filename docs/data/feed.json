@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-17T08:54:49Z",
-    "last_run_at": "2026-12-17T08:54:49Z",
-    "last_successful_fetch_at": "2026-12-17T08:54:49Z",
+    "generated_at": "2026-12-17T15:44:45Z",
+    "last_run_at": "2026-12-17T15:44:45Z",
+    "last_successful_fetch_at": "2026-12-17T15:44:45Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 75,
+    "verified_total": 76,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 31,
-        "relevant": 5,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "entries": 32,
+        "relevant": 6,
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 4,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "relevant": 5,
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 14,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 9,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "relevant": 10,
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 7,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "relevant": 4,
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 1,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "relevant": 2,
+        "checked_at": "2026-12-17T15:44:45Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,50 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T08:54:49Z"
+        "checked_at": "2026-12-17T15:44:45Z"
       }
     ]
   },
-  "hero_id": "7b91f86a637598242655c1b1",
+  "hero_id": "cf94e5ff21eaa3ff60be136c",
   "featured_ids": [
-    "120ea238f1ae8238c9effce6",
-    "89a43e53231c6d245c300dc0"
+    "7b91f86a637598242655c1b1",
+    "120ea238f1ae8238c9effce6"
   ],
   "items": [
+    {
+      "id": "cf94e5ff21eaa3ff60be136c",
+      "title": "GTA 6, ABD tarihindeki en büyük oyun lansmanını yaptı",
+      "summary": "Eurogamer ve Video Games Chronicle, GTA 6'nın Kasım 2026'da ABD'de en yüksek satış rakamına ulaştığını ve 2026'nın en çok satan oyunu olduğunu bildiriyor. Bu satış başarısının sektörün diğer segmentlerini de olumlu etkilediği iddia ediliyor.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-17T15:44:45Z",
+      "why_this_label": "2 bağımsız yayın: Eurogamer, Video Games Chronicle",
+      "source_strength": 75,
+      "editorial_priority": 90,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
+        },
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/77",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "title_en": "GTA 6 records biggest video game launch in US history",
+      "summary_en": "Eurogamer and Video Games Chronicle report that GTA 6 achieved the highest sales ever recorded for a video game launch in the United States in November 2026, making it the best‑selling title of the year. The claim suggests the sales surge also boosted other segments of the games industry."
+    },
     {
       "id": "206f5aca7057435b1987dfc2",
       "title": "GTA 6'da Gübre Kamyonu ile Mücevher Dükkanı Soygunu",
@@ -2024,40 +2058,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "Tips for Earning Money and Repeating Heists in GTA 6",
       "summary_en": "Video Games Chronicle and Insider Gaming report tips on how to earn money in GTA 6 and whether heists can be repeated. The articles suggest that repeating heists may yield additional cash, but no official confirmation is provided."
-    },
-    {
-      "id": "03ad5b45d08f27e9bc24f72b",
-      "title": "Xbox, GTA 6 otomatik yüklemelerinde yasaklama yapabilir mi?",
-      "summary": "İki ayrı haber, Xbox Network’te GTA 6 kliplerinin otomatik olarak yüklenmesinin cinsellik ve çıplaklık içermesi durumunda hesabın yasaklanabileceğini bildiriyor. Ancak bu konuda resmi bir açıklama bulunmadığı belirtiliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "QUESTION",
-      "published_at": "2026-11-21T12:33:46Z",
-      "why_this_label": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
-      "source_strength": 75,
-      "editorial_priority": 89,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/gta-6-xbox-auto-upload-ban-explained"
-        },
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-xbox-auto-uploads"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/17",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/5fbbc6e9-9cc5-4916-a556-09a66777da83-1-1024x576.png",
-      "image_credit": "Insider Gaming",
-      "title_en": "Can Xbox Ban You for GTA 6 Auto-Uploads?",
-      "summary_en": "Two separate outlets report that automatically uploading GTA 6 clips containing sex or nudity to the Xbox Network could result in a ban, though no official statement confirming this policy has been released. The reports suggest the risk exists but the details remain unclear."
     }
   ]
 }

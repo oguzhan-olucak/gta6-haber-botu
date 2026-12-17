@@ -1,31 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-17T08:54:49Z",
-  "last_successful_fetch_at": "2026-12-17T08:54:49Z",
+  "last_run_at": "2026-12-17T15:44:45Z",
+  "last_successful_fetch_at": "2026-12-17T15:44:45Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "4f2da73890382a930ee5c846": {
-      "first_seen": "2026-12-07T12:11:45Z",
-      "status": "USED",
-      "source": "eurogamer"
-    },
-    "fc208f807a75157dca2e4e04": {
-      "first_seen": "2026-12-07T12:11:45Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "a4d925319fc0204013c15cd1": {
-      "first_seen": "2026-12-07T12:11:45Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "b7157e021a47f13a30ed5af4": {
-      "first_seen": "2026-12-07T12:11:45Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
     "85205710787ae8fa9dfdb957": {
       "first_seen": "2026-12-08T02:23:37Z",
       "status": "USED",
@@ -763,7 +743,7 @@
     },
     "d155e141481f4279f5ee43b3": {
       "first_seen": "2026-12-16T03:13:25Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "e7b3ee7ff0cd22e1568867dd": {
@@ -928,7 +908,7 @@
     },
     "7f9d52e76be083527b955d89": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "7130e42d102dfdc03993e61f": {
@@ -965,6 +945,61 @@
       "first_seen": "2026-12-17T02:37:07Z",
       "status": "REVIEW_HELD",
       "source": "insider_gaming"
+    },
+    "089a1d997a27d39660470a06": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "USED",
+      "source": "vgc"
+    },
+    "5b101627932249c588ab655e": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "4441295e14b0819b7e8ed66c": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "624b5e37ba72dad93cf19080": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "cf94e5ff21eaa3ff60be136c": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "614937c082c35aae6c0d499f": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "eurogamer"
+    },
+    "b451e35f833055b758583c53": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "9d2e4fedff5cdbf3d9a56675": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "6ec24436b8695cee052f44da": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "93934729ee88ac5446a84961": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "7677b487d2ff3eb426b29a2b": {
+      "first_seen": "2026-12-17T15:44:45Z",
+      "status": "NEW",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -984,7 +1019,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-17T08:54:49Z",
+    "GEMINI_MODEL": "2026-12-17T15:44:45Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -993,100 +1028,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z",
+      "checked_at": "2026-12-17T15:44:45Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 31,
-      "relevant": 5,
+      "entries": 32,
+      "relevant": 6,
       "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "relevant": 5,
+      "new": 3,
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 14,
-      "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "new": 2,
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 9,
-      "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "relevant": 10,
+      "new": 3,
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 7,
-      "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "relevant": 4,
+      "new": 1,
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 1,
-      "new": 0,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "relevant": 2,
+      "new": 2,
+      "checked_at": "2026-12-17T15:44:45Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-17T08:54:49Z"
+      "checked_at": "2026-12-17T15:44:45Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-24T17:59:38Z",
-      "sources_ok": 10,
-      "new_items": 43,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-25T02:17:09Z",
       "sources_ok": 10,
@@ -2085,6 +2101,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-17T15:44:45Z",
+      "sources_ok": 10,
+      "new_items": 11,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2128,7 +2163,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg"
       },
       "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "601531bca5af74fa153f7bc8": {
       "item": {
@@ -2273,174 +2308,6 @@
         "via": "rss",
         "raw_id": "4114d48c2ead8758ea05d75e",
         "image_url": ""
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "82905f1a1e689a20a53a28a4": {
-      "item": {
-        "id": "82905f1a1e689a20a53a28a4",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
-        "url": "https://eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
-        "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
-        "published_at": "2026-12-15T15:43:10Z",
-        "content_hash": "f965a75f011bdced23cce05b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "82905f1a1e689a20a53a28a4",
-        "image_url": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "bd0a0edfd87aa9455d690cd4": {
-      "item": {
-        "id": "bd0a0edfd87aa9455d690cd4",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "What are meteorites in GTA 6 and where did they come from?",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-meteorites",
-        "summary": "You can sell GTA 6 meteorites, but dig deeper and you'll uncover a mystery surrounding their origin and powers",
-        "published_at": "2026-12-15T15:39:14Z",
-        "content_hash": "5a5494e99d0dda085fc42b77",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "bd0a0edfd87aa9455d690cd4",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/DgZZhCeENPALnXwXn7QhyA-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "f803789e7f9fdb08ef19116f": {
-      "item": {
-        "id": "f803789e7f9fdb08ef19116f",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "Grand Theft Auto 6 complete walkthrough hub",
-        "url": "https://videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub",
-        "summary": "How to get started with GTA 6, secret mission walkthroughs, easter eggs, vehicle locations, and much more",
-        "published_at": "2026-12-15T15:30:06Z",
-        "content_hash": "1082dce2f8db2391977ff711",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f803789e7f9fdb08ef19116f",
-        "image_url": "https://www.videogameschronicle.com/files/2026/10/grand-theft-auto-gta-6.jpg"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "1a3fbf56f5bea5c7ff6fe65f": {
-      "item": {
-        "id": "1a3fbf56f5bea5c7ff6fe65f",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Fastest Bike: Nagasaki SFB 1000 motorcycle location",
-        "url": "https://videogameschronicle.com/guide/gta-6-fastest-bike-nagasaki-sfb-1000-motorcycle-location",
-        "summary": "How to get the fastest motorcycle in Grand Theft Auto 6, the SFB 1000, for free",
-        "published_at": "2026-12-15T15:11:05Z",
-        "content_hash": "63dc0a641861ad348132ea0e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "1a3fbf56f5bea5c7ff6fe65f",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Bike-Nagasaki-SFB-1000-motorcycle-location-2.jpg"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "7bf891c696215462f0eebd3c": {
-      "item": {
-        "id": "7bf891c696215462f0eebd3c",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Crushing police cars under my tires in GTA 6, I finally understand the appeal of the big American truck (and wish I didn't)",
-        "url": "https://gamesradar.com/games/grand-theft-auto/crushing-police-cars-under-my-tires-in-gta-6-i-finally-understand-the-appeal-of-the-big-american-truck-and-wish-i-didnt",
-        "summary": "Too many gridlock getaways have led to me living the big truck lifestyle",
-        "published_at": "2026-12-15T15:00:00Z",
-        "content_hash": "ede86da74c27244916df8555",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7bf891c696215462f0eebd3c",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/XfgDMfTEQguC9DU9sLUX4T-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "ac0d80c9c6eade44905590ad": {
-      "item": {
-        "id": "ac0d80c9c6eade44905590ad",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Full Leviathan Sea Monster roar easter egg walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-leviathan-sea-monster-roar-easter-egg-walkthrough",
-        "summary": "All sea monster carcass locations to unlock the Leviathan roar easter egg in Grand Theft Auto 6",
-        "published_at": "2026-12-15T14:29:30Z",
-        "content_hash": "4ea3dcae0f15e6963879fab3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ac0d80c9c6eade44905590ad",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Full-Leviathan-Sea-Monster-roar-easter-egg-walkthrough-18.jpg"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "0b9ba7574f5e57565086fa47": {
-      "item": {
-        "id": "0b9ba7574f5e57565086fa47",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-        "url": "https://eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-        "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
-        "published_at": "2026-12-15T11:28:50Z",
-        "content_hash": "08813526f3e00f2ea7a96db7",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0b9ba7574f5e57565086fa47",
-        "image_url": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-16T03:13:25Z",
-      "needs_eval": false
-    },
-    "286123a4e3e172e44d02337b": {
-      "item": {
-        "id": "286123a4e3e172e44d02337b",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-        "url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-        "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - the final specs have been released. And, like a meteor making contact with the earth, the damage is worse than I could have imagined. Read more",
-        "published_at": "2026-12-15T11:07:40Z",
-        "content_hash": "7a146119bcb2ff8485f31217",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "286123a4e3e172e44d02337b",
-        "image_url": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp"
       },
       "first_seen": "2026-12-16T03:13:25Z",
       "needs_eval": false
@@ -2674,7 +2541,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/3jAKPjc4bTNs5aAP5qxegB-1920-80.jpg"
       },
       "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "44edced855835f306c518159": {
       "item": {
@@ -2759,9 +2626,198 @@
       },
       "first_seen": "2026-12-16T22:23:07Z",
       "needs_eval": true
+    },
+    "5b101627932249c588ab655e": {
+      "item": {
+        "id": "5b101627932249c588ab655e",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 Vectre location and guide",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-vectre",
+        "summary": "The Emperor Vectre is a good sports car that works as a street racer in Grand Theft Auto 6",
+        "published_at": "2026-12-17T14:37:22Z",
+        "content_hash": "8d5e8eca6e4838141b261a51",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "5b101627932249c588ab655e",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LFPdhQp4MTRp49QB7D5wfX-1920-80.jpg"
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "4441295e14b0819b7e8ed66c": {
+      "item": {
+        "id": "4441295e14b0819b7e8ed66c",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Where to find a GTA 6 Pegassi Tempesta",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-pegassi-tempesta",
+        "summary": "This gorgeous sports car is one of the nicest to drive, so here's where to grab a GTA 6 Pegassi Tempesta",
+        "published_at": "2026-12-17T14:14:35Z",
+        "content_hash": "6b1dd1952aa67293d34a3892",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "4441295e14b0819b7e8ed66c",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/UUDJBw8n5yAAYwQDHq6Erc-1920-80.jpg"
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "624b5e37ba72dad93cf19080": {
+      "item": {
+        "id": "624b5e37ba72dad93cf19080",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 US Sales Performance Revealed, PS5 and Xbox Series X and S Boost Confirmed",
+        "url": "https://ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
+        "summary": "GTA 6 is already the best-selling game ever in the US across both PlayStation 5 and Xbox Series X and S following its record-breaking November launch.",
+        "published_at": "2026-12-17T14:00:00Z",
+        "content_hash": "3c7a758840e1273d76b2ebba",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "624b5e37ba72dad93cf19080",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/17/vintage-vice-city-weapon-pattern-01-1797515495736.jpg"
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "614937c082c35aae6c0d499f": {
+      "item": {
+        "id": "614937c082c35aae6c0d499f",
+        "source_id": "eurogamer",
+        "source_name": "Eurogamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "eurogamer",
+        "title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
+        "url": "https://eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+        "summary": "Lucia Caminos is the grand star of Grand Theft Auto 6 . Even when I'm not playing as her, she can't escape Jason Duval's – and, by proxy, my own – thoughts. In the early hours of the game I play as her partner Jason, for instance, and as him, I fix the stairs for Lucia. I ponder what colour I think Lucia would like the room to be painted. (My answer is pink. I think she would definitely like the pink.) I make Jason work out, so he'll be in good shape for Lucia. Each time I drink a coffee, I place the empty mug carefully in the sink, because I think Lucia would be happier if the house is cleaner when she arrives home. She is present in every action and every press of a button – even here…",
+        "published_at": "2026-12-17T13:29:40Z",
+        "content_hash": "29c4a9a7fc954e615b95d66b",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "614937c082c35aae6c0d499f",
+        "image_url": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "b451e35f833055b758583c53": {
+      "item": {
+        "id": "b451e35f833055b758583c53",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
+        "url": "https://ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
+        "summary": "Nexus Mods has encouraged users to wait for an official GTA 6 PC port instead of messing with unofficial AI-generated ports of Rockstar’s open-world crime-’em-up. The recommendation comes as clips of modded GTA 6 gameplay go viral across social media.",
+        "published_at": "2026-12-17T13:25:05Z",
+        "content_hash": "3873f1fec89cafabe97a25ab",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "b451e35f833055b758583c53",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/17/vintage-vice-city-pack-exclusive-looks-04-1797513615540.jpg"
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "9d2e4fedff5cdbf3d9a56675": {
+      "item": {
+        "id": "9d2e4fedff5cdbf3d9a56675",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "How to find a Golden Fox in GTA 6",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-golden-fox",
+        "summary": "For one of Bret's Target Deck hunting missions in GTA 6, you need to bag a Golden Fox",
+        "published_at": "2026-12-17T12:13:06Z",
+        "content_hash": "9745873bffebc938f8573bf0",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "9d2e4fedff5cdbf3d9a56675",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/vPE7YkjMtcX63uPzcAgCPB-1920-80.jpg"
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "6ec24436b8695cee052f44da": {
+      "item": {
+        "id": "6ec24436b8695cee052f44da",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
+        "url": "https://ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
+        "summary": "Cheryl Stern, the actor behind Peggy in GTA 6, has shared a clip of herself playing the game. In the clip, she found the side mission involving her and laughed while robbing her character’s mobility scooter.",
+        "published_at": "2026-12-17T11:19:38Z",
+        "content_hash": "296c0da9abd95e0f70d839fc",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "6ec24436b8695cee052f44da",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/17/peggy-gta-6-1797506124616.png"
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "93934729ee88ac5446a84961": {
+      "item": {
+        "id": "93934729ee88ac5446a84961",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
+        "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours",
+        "summary": "A PlayStation 5 user has completed GTA 6 in under 24 hours, securing a world record for a speedrun of the open-world epic. The post Someone Has Completed GTA 6 in a 22-Hour Speedrun appeared first on Insider Gaming .",
+        "published_at": "2026-12-17T11:10:53Z",
+        "content_hash": "b98e8627474727e509cc7490",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "93934729ee88ac5446a84961",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
+    },
+    "7677b487d2ff3eb426b29a2b": {
+      "item": {
+        "id": "7677b487d2ff3eb426b29a2b",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 6’s NSFW Real Dimez Song Is Out Now, and The ‘True’ Lyrics Are Confirmed",
+        "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed",
+        "summary": "Rockstar has release the Real Dimez track from GTA 6 as an actual song, confirming which lyrics from the game are canonical The post GTA 6’s NSFW Real Dimez Song Is Out Now, and The ‘True’ Lyrics Are Confirmed appeared first on Insider Gaming .",
+        "published_at": "2026-12-17T10:52:32Z",
+        "content_hash": "17b90398bb594b0a905ec95e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "7677b487d2ff3eb426b29a2b",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-17T15:44:45Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-17T08:54:49Z",
+  "persisted_at": "2026-12-17T15:44:45Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

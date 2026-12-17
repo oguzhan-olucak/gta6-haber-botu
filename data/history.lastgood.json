@@ -5278,7 +5278,7 @@
       "content_hashes": [
         "d3cde9a26260e79a28120a46"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -5504,6 +5504,55 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-17T08:54:49Z",
       "message_id": 76
+    },
+    {
+      "content_id": "cf94e5ff21eaa3ff60be136c",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6, ABD tarihindeki en büyük oyun lansmanını yaptı",
+      "summary_tr": "Eurogamer ve Video Games Chronicle, GTA 6'nın Kasım 2026'da ABD'de en yüksek satış rakamına ulaştığını ve 2026'nın en çok satan oyunu olduğunu bildiriyor. Bu satış başarısının sektörün diğer segmentlerini de olumlu etkilediği iddia ediliyor.",
+      "title_en": "GTA 6 records biggest video game launch in US history",
+      "summary_en": "Eurogamer and Video Games Chronicle report that GTA 6 achieved the highest sales ever recorded for a video game launch in the United States in November 2026, making it the best‑selling title of the year. The claim suggests the sales surge also boosted other segments of the games industry.",
+      "why_this_label": "2 bağımsız yayın: Eurogamer, Video Games Chronicle",
+      "source_names": {
+        "https://eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report": "Eurogamer",
+        "https://videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record": "Video Games Chronicle"
+      },
+      "source_strength": 75,
+      "editorial_priority": 90,
+      "publish_reason": "2 bağımsız yayın: Eurogamer, Video Games Chronicle",
+      "independent_origins": [
+        "eurogamer",
+        "vgc"
+      ],
+      "source_urls": [
+        "https://eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+        "https://videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record"
+      ],
+      "source_titles": [
+        "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+        "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
+      ],
+      "content_hashes": [
+        "0ae5d4b11ff07d9e452313ff",
+        "5946ad0170b11eb6d164e85b"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-17T15:44:45Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-17T15:44:45Z",
+      "message_id": 77
     }
   ]
 }

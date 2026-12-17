@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-17T15:44:45Z",
-    "last_run_at": "2026-12-17T15:44:45Z",
-    "last_successful_fetch_at": "2026-12-17T15:44:45Z",
+    "generated_at": "2026-12-17T20:00:34Z",
+    "last_run_at": "2026-12-17T20:00:34Z",
+    "last_successful_fetch_at": "2026-12-17T20:00:34Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 76,
+    "verified_total": 77,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 32,
-        "relevant": 6,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "entries": 33,
+        "relevant": 4,
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 5,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 14,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 10,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "relevant": 8,
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 4,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "relevant": 1,
+        "checked_at": "2026-12-17T20:00:34Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,50 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T15:44:45Z"
+        "checked_at": "2026-12-17T20:00:34Z"
       }
     ]
   },
   "hero_id": "cf94e5ff21eaa3ff60be136c",
   "featured_ids": [
-    "7b91f86a637598242655c1b1",
-    "120ea238f1ae8238c9effce6"
+    "ab28d9749b65edb7c154c17b",
+    "7b91f86a637598242655c1b1"
   ],
   "items": [
+    {
+      "id": "ab28d9749b65edb7c154c17b",
+      "title": "GTA 6’nın başarısı, CD Projekt Red’in The Witcher 4’e güvenini artırıyor",
+      "summary": "Eurogamer ve GamesRadar+ haberlerine göre, GTA 6’nın rekor satışları ve tek oyunculu oyunlara olan talebin artması, CD Projekt Red’in The Witcher 4 projesine olan güvenini artırdığı bildiriliyor. Şirket, Game Awards 2026’da tek oyunculu oyunların hâlâ büyük bir ilgi gördüğünü vurguluyor.",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "trust_group": "multi",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-17T20:00:34Z",
+      "why_this_label": "2 bağımsız yayın: Eurogamer, GamesRadar+",
+      "source_strength": 75,
+      "editorial_priority": 87,
+      "independent_origins": 2,
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/the-witcher-4-grand-theft-auto-6-impact"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/78",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "cf94e5ff21eaa3ff60be136c",
       "title": "GTA 6, ABD tarihindeki en büyük oyun lansmanını yaptı",
@@ -2024,40 +2058,6 @@
       "image_credit": "GamesRadar+",
       "title_en": "PS5 error CE-108255-1 reported in GTA 6",
       "summary_en": "PlayStation 5 users report that error code CE-108255-1 frequently causes crashes in GTA 6, hindering story progression. The issue remains unresolved, with both Rockstar and Sony yet to provide a fix."
-    },
-    {
-      "id": "d193af451d277718f4956f76",
-      "title": "GTA 6’da Para Kazanma ve Soygun Tekrarı İpuçları",
-      "summary": "Video Games Chronicle ve Insider Gaming, GTA 6’da para kazanma yöntemleri ve soyunların tekrarlanıp tekrarlanamayacağı konusunda ipuçları sunduğunu bildiriyor. Makalelerde, tekrar edilebilen soyunların daha fazla para kazandırabileceği öne sürülüyor, ancak bu konuda resmi bir teyit bulunmadığı belirtiliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-21T19:48:55Z",
-      "why_this_label": "2 bağımsız yayın: Insider Gaming, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 89,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/how-to-make-money-in-gta-6"
-        },
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/can-you-repeat-robberies-in-gta-6-make-more-money-fast"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/18",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://www.videogameschronicle.com/files/2026/11/How-to-make-money-in-GTA-6-4.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "Tips for Earning Money and Repeating Heists in GTA 6",
-      "summary_en": "Video Games Chronicle and Insider Gaming report tips on how to earn money in GTA 6 and whether heists can be repeated. The articles suggest that repeating heists may yield additional cash, but no official confirmation is provided."
     }
   ]
 }

@@ -5490,7 +5490,7 @@
       "content_hashes": [
         "98bd0273e5ce66701ae1e6e1"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -5890,6 +5890,55 @@
       "publish_status": "REVIEW_HELD",
       "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
       "created_at": "2026-12-18T08:52:23Z"
+    },
+    {
+      "content_id": "af67a14d858d136b698ff65c",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Tank ve Diğer Yasak Araçları Kayıt Etme Açığı Bulundu",
+      "summary_tr": "IGN ve Insider Gaming, GTA 6'da oyuncuların bir tank ya da diğer kısıtlı araçları kaydetmelerine izin veren bir açık bulduklarını bildiriyor. Bu açık, oyunun belirli bir anında araç kaydı yapılabilmesini sağlıyor. Ancak raporlar, bu durumun geçici bir pencere olduğunu ve resmi bir onay olmadığını belirtiyor.",
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "2 bağımsız yayın: IGN, Insider Gaming",
+      "source_names": {
+        "https://ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit": "IGN",
+        "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank": "Insider Gaming"
+      },
+      "source_strength": 75,
+      "editorial_priority": 90,
+      "publish_reason": "2 bağımsız yayın: IGN, Insider Gaming",
+      "independent_origins": [
+        "ign",
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+        "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank"
+      ],
+      "source_titles": [
+        "GTA 6 Exploit Allows Players to Register a Tank",
+        "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice"
+      ],
+      "content_hashes": [
+        "23d37adc54638083fbf7b352",
+        "421059aa2d7fea538b3758a7"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-18T15:42:07Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-18T15:42:07Z",
+      "message_id": 81
     }
   ]
 }

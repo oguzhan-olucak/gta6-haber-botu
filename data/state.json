@@ -1,66 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-18T08:52:23Z",
-  "last_successful_fetch_at": "2026-12-18T08:52:23Z",
+  "last_run_at": "2026-12-18T15:42:07Z",
+  "last_successful_fetch_at": "2026-12-18T15:42:07Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "f3bc36b8778b04d40c3c49f7": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "USED",
-      "source": "insider_gaming"
-    },
-    "370b76f1096ed74917ada77c": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "ac93a8802d7eeb56221bd95e": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "56f348ea44512aad4a8c2869": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "be3b6dc29d3155cde7526950": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "0af902a900ef5a0ecfe2bd2c": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "ce7fdbb7e582903a412fc455": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "520b5a04a3d4068928e32d51": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "ffb587470e96eb8d0ad43110": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "cfda2a0d941a4aa1feef91fb": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "aafe2dfe6936079e38700d75": {
-      "first_seen": "2026-12-08T13:30:32Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
     "fd0a9e3b5eb4cd42d1860265": {
       "first_seen": "2026-12-09T00:20:57Z",
       "status": "USED",
@@ -935,6 +880,56 @@
       "first_seen": "2026-12-18T02:45:47Z",
       "status": "REJECTED",
       "source": "ign"
+    },
+    "d2cddc04cd931ec893e6965b": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "USED",
+      "source": "insider_gaming"
+    },
+    "4321cc731c9bad7f9fbfe191": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "1b11bdb0e4677ec22505c120": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "fa3f14b9ad053a5dc01148a1": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "0ae157a29c9dc1c9203d8af0": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "b0284e9bfd5858f60696cdbc": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "pcgamer"
+    },
+    "a4f07dcd6572b4854ddafcf2": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "a58c2b66137793767ac91ee7": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "3310506ce577713ab3cff46a": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "NEW",
+      "source": "vgc"
+    },
+    "af67a14d858d136b698ff65c": {
+      "first_seen": "2026-12-18T15:42:07Z",
+      "status": "USED",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -954,7 +949,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-18T08:52:23Z",
+    "GEMINI_MODEL": "2026-12-18T15:42:07Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -963,100 +958,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z",
+      "checked_at": "2026-12-18T15:42:07Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 32,
-      "relevant": 4,
+      "entries": 30,
+      "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 1,
+      "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "new": 2,
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 14,
       "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 8,
-      "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "relevant": 6,
+      "new": 1,
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
-      "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "new": 1,
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "relevant": 5,
+      "new": 3,
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
-      "new": 0,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "relevant": 3,
+      "new": 3,
+      "checked_at": "2026-12-18T15:42:07Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-18T08:52:23Z"
+      "checked_at": "2026-12-18T15:42:07Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-26T12:55:49Z",
-      "sources_ok": 10,
-      "new_items": 6,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-26T22:15:18Z",
       "sources_ok": 10,
@@ -2057,198 +2033,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-18T15:42:07Z",
+      "sources_ok": 10,
+      "new_items": 10,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "30aa661de8922014c59adf2d": {
-      "item": {
-        "id": "30aa661de8922014c59adf2d",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-        "url": "https://eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
-        "summary": "Bud is a star-gazer, a space-dreamer, a UFO-spotter. You find him driving about Lummox and Kelly County, but only after the sun has gone down. I encountered him in a car park near Dawson Dam, perched on top of his pick-up truck, chugging beers and ripping a bong. He was enraptured by the twinklingly perfect night sky. So was I. \"You're plugged into the vibrations,\" he said to me. Bud was right. So I grabbed a beer, lit a joint and joined him for the evening. \"I'm hella open-minded and kinda lonely,\" Bud said a while later, catching me off guard, breaking my heart. \"So inter-spatial relationships are all good with me.\" Read more",
-        "published_at": "2026-12-16T12:55:30Z",
-        "content_hash": "6bdb19c83c68163302bf8c47",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "30aa661de8922014c59adf2d",
-        "image_url": "https://assetsio.gnwcdn.com/gta-6-leonida-1.jpeg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "42d599d48b29838c5cce1b11": {
-      "item": {
-        "id": "42d599d48b29838c5cce1b11",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Full Vice City retro easter egg walkthrough, all rewards",
-        "url": "https://videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards",
-        "summary": "Everything you need to complete the retro Vice City easter egg in Grand Theft Auto 6",
-        "published_at": "2026-12-16T11:30:02Z",
-        "content_hash": "ce2b7a92c1e6778abf29617f",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "42d599d48b29838c5cce1b11",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Full-Vice-City-retro-easter-egg-walkthrough-all-rewards-29.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "fce88eeba5330580a59f6f62": {
-      "item": {
-        "id": "fce88eeba5330580a59f6f62",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
-        "url": "https://ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
-        "summary": "The song that we help write in GTA 6 has finally been released, and the credits include a nod to Jason's contributions to the very NSFW lyrics.",
-        "published_at": "2026-12-16T11:29:36Z",
-        "content_hash": "9e791c8e8a4c1c31c6d67096",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fce88eeba5330580a59f6f62",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-real-dimez-1797418518258.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "6794772f9667237a4d1db4bf": {
-      "item": {
-        "id": "6794772f9667237a4d1db4bf",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to find Domestobot in GTA 6 and how to access his hidden loot",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-domestobot",
-        "summary": "This secret robot in GTA 6 hides a luxury watch, drugs, and cash, though you need a specific gesture to access them",
-        "published_at": "2026-12-16T11:26:43Z",
-        "content_hash": "1042dfeb0279d5a3d56c39a5",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "6794772f9667237a4d1db4bf",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/bW7Uo2mPafkZzpFKBx8txN-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "5f74c00334746efa83759e05": {
-      "item": {
-        "id": "5f74c00334746efa83759e05",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return",
-        "url": "https://videogameschronicle.com/guide/gta-6-chapter-2-mission-list",
-        "summary": "How many missions are in GTA 6 Chapter 2? All missions listed",
-        "published_at": "2026-12-16T11:00:39Z",
-        "content_hash": "6f4455775bec259258936628",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "5f74c00334746efa83759e05",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Chapter-List-2.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "b6c43a92728bd557450b5cab": {
-      "item": {
-        "id": "b6c43a92728bd557450b5cab",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 Chapter 4 Mission List: Every Mission in Order & Point of No Return",
-        "url": "https://videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return",
-        "summary": "How many missions are in GTA 6 Chapter 4? All missions listed",
-        "published_at": "2026-12-16T11:00:37Z",
-        "content_hash": "c8c8d6d6622472ea37964cab",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "b6c43a92728bd557450b5cab",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/gta-6-chapter-4-mission-list-2.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "4bdf6572944e65d27aa29617": {
-      "item": {
-        "id": "4bdf6572944e65d27aa29617",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
-        "url": "https://videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit",
-        "summary": "How and when to sell Papa AudaCity's Dacity Coin for maximum profit in Grand Theft Auto 6",
-        "published_at": "2026-12-16T11:00:22Z",
-        "content_hash": "fbf8004289caac1a71aac0e3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "4bdf6572944e65d27aa29617",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-When-to-sell-AudaCitys-Dacity-Coin-for-maximum-profit-2.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "aa9a023070ee779d672989ae": {
-      "item": {
-        "id": "aa9a023070ee779d672989ae",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Full Alien UFO questline walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough",
-        "summary": "Unlock and complete the alien UFO easter egg questline in Grand Theft Auto 6",
-        "published_at": "2026-12-16T10:25:15Z",
-        "content_hash": "644f2091e383c6883aa9dcca",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "aa9a023070ee779d672989ae",
-        "image_url": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Full-Alien-UFO-questline-walkthrough-5.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
-    "50e2902806d7905b5873415d": {
-      "item": {
-        "id": "50e2902806d7905b5873415d",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
-        "url": "https://ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point",
-        "summary": "The sedate pacing at the start of GTA 6 is a perfect onramp to the Bonnie & Clyde relationship between Jason and Lucia.",
-        "published_at": "2026-12-16T10:13:06Z",
-        "content_hash": "d9da9a749609e170ff46e352",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "50e2902806d7905b5873415d",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/16/gtavi-16-1797415795629.jpg"
-      },
-      "first_seen": "2026-12-16T14:39:49Z",
-      "needs_eval": false
-    },
     "7f9d52e76be083527b955d89": {
       "item": {
         "id": "7f9d52e76be083527b955d89",
@@ -2329,27 +2135,6 @@
         "via": "rss",
         "raw_id": "abeabe1c481719bcc792ee84",
         "image_url": "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": false
-    },
-    "562538fbe4049d7b3042fd3a": {
-      "item": {
-        "id": "562538fbe4049d7b3042fd3a",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "I'm obsessed with GTA 6's bags",
-        "url": "https://gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags",
-        "summary": "Get that bag",
-        "published_at": "2026-12-16T15:00:00Z",
-        "content_hash": "85e6261dc5ba57adf0bb30ee",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "562538fbe4049d7b3042fd3a",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/QsQyQXtMitiDd7U2PF29sQ-1920-80.jpg"
       },
       "first_seen": "2026-12-16T22:23:07Z",
       "needs_eval": false
@@ -2647,9 +2432,177 @@
       },
       "first_seen": "2026-12-17T20:00:34Z",
       "needs_eval": true
+    },
+    "4321cc731c9bad7f9fbfe191": {
+      "item": {
+        "id": "4321cc731c9bad7f9fbfe191",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
+        "url": "https://videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location",
+        "summary": "The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6",
+        "published_at": "2026-12-18T14:55:53Z",
+        "content_hash": "5bd4dc2e5c9f354cd768daab",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "4321cc731c9bad7f9fbfe191",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Gallivanter-Baller-ST-D-vehicle-location-1.jpg"
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
+    },
+    "1b11bdb0e4677ec22505c120": {
+      "item": {
+        "id": "1b11bdb0e4677ec22505c120",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
+        "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says",
+        "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's. Here are more details. The post GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says appeared first on Insider Gaming .",
+        "published_at": "2026-12-18T14:41:34Z",
+        "content_hash": "5ca65a4b71165e398fd4d557",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "1b11bdb0e4677ec22505c120",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
+    },
+    "fa3f14b9ad053a5dc01148a1": {
+      "item": {
+        "id": "fa3f14b9ad053a5dc01148a1",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+        "url": "https://videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough",
+        "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6",
+        "published_at": "2026-12-18T14:29:45Z",
+        "content_hash": "ab535e3f2c65449cb5a86001",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "fa3f14b9ad053a5dc01148a1",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-1010-Mural-locations-secret-mission-walkthrough-4-1.jpg"
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
+    },
+    "0ae157a29c9dc1c9203d8af0": {
+      "item": {
+        "id": "0ae157a29c9dc1c9203d8af0",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+        "url": "https://ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
+        "summary": "The CEO of IO Interactive shared his thoughts on GTA 6's sweep at The Game Awards and how high the bar for gaming has gotten after the reveal of 007: First Light's sequel.",
+        "published_at": "2026-12-18T14:00:00Z",
+        "content_hash": "a69b7363635b551cfca46f5c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "0ae157a29c9dc1c9203d8af0",
+        "image_url": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg"
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
+    },
+    "b0284e9bfd5858f60696cdbc": {
+      "item": {
+        "id": "b0284e9bfd5858f60696cdbc",
+        "source_id": "pcgamer",
+        "source_name": "PC Gamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+        "url": "https://pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people",
+        "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
+        "published_at": "2026-12-18T13:27:54Z",
+        "content_hash": "1764218df96c0948535f06eb",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "b0284e9bfd5858f60696cdbc",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-1920-80.jpg"
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
+    },
+    "a4f07dcd6572b4854ddafcf2": {
+      "item": {
+        "id": "a4f07dcd6572b4854ddafcf2",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Should you buy a PlayStation Portal for GTA 6?",
+        "url": "https://gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6",
+        "summary": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?",
+        "published_at": "2026-12-18T12:56:48Z",
+        "content_hash": "d0bfdcfef0f4a7d24e6221c4",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a4f07dcd6572b4854ddafcf2",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/u5auVNnTKkXcZ4nuh2MBBG-1920-80.jpg"
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
+    },
+    "a58c2b66137793767ac91ee7": {
+      "item": {
+        "id": "a58c2b66137793767ac91ee7",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
+        "url": "https://insider-gaming.com/best-mobile-games-like-gta-6-explained",
+        "summary": "What are the best mobile games like Grand Theft Auto 6? Are there any open-world crime games on mobile? Find out everything you need here. The post Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained appeared first on Insider Gaming .",
+        "published_at": "2026-12-18T12:04:56Z",
+        "content_hash": "7431707f737a80b8f15010ee",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a58c2b66137793767ac91ee7",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
+    },
+    "3310506ce577713ab3cff46a": {
+      "item": {
+        "id": "3310506ce577713ab3cff46a",
+        "source_id": "vgc",
+        "source_name": "Video Games Chronicle",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "vgc",
+        "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
+        "url": "https://videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location",
+        "summary": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36",
+        "published_at": "2026-12-18T11:39:15Z",
+        "content_hash": "5abf0ed6f8cd62d51257b41e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "3310506ce577713ab3cff46a",
+        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-New-Fastest-Car-Fathom-FR36-vehicle-location-3.jpg"
+      },
+      "first_seen": "2026-12-18T15:42:07Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-18T08:52:23Z",
+  "persisted_at": "2026-12-18T15:42:07Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

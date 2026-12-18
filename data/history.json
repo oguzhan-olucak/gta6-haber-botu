@@ -5730,6 +5730,166 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-18T02:45:47Z",
       "message_id": 80
+    },
+    {
+      "content_id": "5207572599cd8ddcbeabe55d",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 74,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open"
+      ],
+      "source_titles": [
+        "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open"
+      ],
+      "content_hashes": [
+        "dc5e14cd753a996ac3d935d0"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-18T08:52:23Z"
+    },
+    {
+      "content_id": "0044e64e69efd0e34cbd4fea",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: PC Gamer",
+      "source_names": {
+        "https://pcgamer.com/games/grand-theft-auto/gta-6-mods": "PC Gamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 72,
+      "publish_reason": "Tek yayın: PC Gamer",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://pcgamer.com/games/grand-theft-auto/gta-6-mods"
+      ],
+      "source_titles": [
+        "The first 10 GTA 6 mods we want when it comes to PC"
+      ],
+      "content_hashes": [
+        "094405921249f01e11d18807"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-18T08:52:23Z"
+    },
+    {
+      "content_id": "a1302f86ada779e663f2d9ac",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-leonida-black-panther": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 71,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-leonida-black-panther"
+      ],
+      "source_titles": [
+        "How to find a Leonida Black Panther in GTA 6"
+      ],
+      "content_hashes": [
+        "2d884ae42e1f271a352de061"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-18T08:52:23Z"
+    },
+    {
+      "content_id": "76fdfe50e00104761125d3a2",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da nadir Black Fox nasıl bulunur?",
+      "summary_tr": "GamesRadar+, GTA 6'da Bret'in beşinci Target Deck görevinde nadir bir Black Fox bulunması gerektiğini bildiriyor. Ancak bu bilginin resmi bir doğrulaması bulunmadığı belirtiliyor.",
+      "title_en": "How to find the rare Black Fox in GTA 6",
+      "summary_en": "GamesRadar+ reports that the fifth Target Deck mission in GTA 6 tasks players with locating a rare Black Fox. No official confirmation of this detail has been provided.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-black-fox": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 71,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-black-fox"
+      ],
+      "source_titles": [
+        "How to find a Black Fox in GTA 6"
+      ],
+      "content_hashes": [
+        "020be6535b0f81f4806fbeb7"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
+      "created_at": "2026-12-18T08:52:23Z"
     }
   ]
 }

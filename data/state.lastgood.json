@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-18T02:45:47Z",
-  "last_successful_fetch_at": "2026-12-18T02:45:47Z",
+  "last_run_at": "2026-12-18T08:52:23Z",
+  "last_successful_fetch_at": "2026-12-18T08:52:23Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -793,22 +793,22 @@
     },
     "44edced855835f306c518159": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "a165b0a371a0365f61e843b0": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "abeabe1c481719bcc792ee84": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "562538fbe4049d7b3042fd3a": {
       "first_seen": "2026-12-16T22:23:07Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "995c9011a79efcd09ab8313d": {
@@ -873,17 +873,17 @@
     },
     "0044e64e69efd0e34cbd4fea": {
       "first_seen": "2026-12-17T20:00:34Z",
-      "status": "NEW",
+      "status": "REJECTED",
       "source": "pcgamer"
     },
     "a1302f86ada779e663f2d9ac": {
       "first_seen": "2026-12-17T20:00:34Z",
-      "status": "NEW",
+      "status": "REJECTED",
       "source": "gamesradar"
     },
     "76fdfe50e00104761125d3a2": {
       "first_seen": "2026-12-17T20:00:34Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "gamesradar"
     },
     "27e4398f98a153fc7989dff2": {
@@ -933,7 +933,7 @@
     },
     "5207572599cd8ddcbeabe55d": {
       "first_seen": "2026-12-18T02:45:47Z",
-      "status": "NEW",
+      "status": "REJECTED",
       "source": "ign"
     }
   },
@@ -954,7 +954,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-17T23:31:35Z",
+    "GEMINI_MODEL": "2026-12-18T08:52:23Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -963,104 +963,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z",
+      "checked_at": "2026-12-18T08:52:23Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
       "entries": 32,
-      "relevant": 5,
+      "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 2,
+      "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 5,
-      "new": 1,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "relevant": 4,
+      "new": 0,
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 14,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 8,
-      "new": 1,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "new": 0,
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-18T02:45:47Z"
+      "checked_at": "2026-12-18T08:52:23Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-26T03:09:57Z",
-      "sources_ok": 10,
-      "new_items": 8,
-      "published": 1,
-      "gemini_calls": 4,
-      "error_classes": [
-        "RSS_PARSE_ERROR",
-        "UNEXPECTED_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok",
-        "groq:UNEXPECTED_ERROR",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-26T12:55:49Z",
       "sources_ok": 10,
@@ -2055,6 +2032,31 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-18T08:52:23Z",
+      "sources_ok": 10,
+      "new_items": 0,
+      "published": 0,
+      "gemini_calls": 4,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "GEMINI_SCHEMA_ERROR",
+        "GEMINI_SCHEMA_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:ok",
+        "gemini:ok",
+        "gemini:ok",
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2287,7 +2289,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/8i6F72r6qpRsemevwfs7q4-1920-80.jpg"
       },
       "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "a165b0a371a0365f61e843b0": {
       "item": {
@@ -2308,7 +2310,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/oS7G2S8gnbpqYoPbu22ReN-1920-80.jpg"
       },
       "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "abeabe1c481719bcc792ee84": {
       "item": {
@@ -2329,7 +2331,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT-1920-80.jpg"
       },
       "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "562538fbe4049d7b3042fd3a": {
       "item": {
@@ -2350,7 +2352,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/QsQyQXtMitiDd7U2PF29sQ-1920-80.jpg"
       },
       "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "5b101627932249c588ab655e": {
       "item": {
@@ -2541,69 +2543,6 @@
       "first_seen": "2026-12-17T15:44:45Z",
       "needs_eval": true
     },
-    "0044e64e69efd0e34cbd4fea": {
-      "item": {
-        "id": "0044e64e69efd0e34cbd4fea",
-        "source_id": "pcgamer",
-        "source_name": "PC Gamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "The first 10 GTA 6 mods we want when it comes to PC",
-        "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-mods",
-        "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
-        "published_at": "2026-12-17T19:28:13Z",
-        "content_hash": "094405921249f01e11d18807",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0044e64e69efd0e34cbd4fea",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/GiHMgpjWfcavDaW57cSuHF-1920-80.jpg"
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": true
-    },
-    "a1302f86ada779e663f2d9ac": {
-      "item": {
-        "id": "a1302f86ada779e663f2d9ac",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to find a Leonida Black Panther in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-leonida-black-panther",
-        "summary": "Here's where you find black panthers in GTA 6 but come prepared for a fight",
-        "published_at": "2026-12-17T17:07:39Z",
-        "content_hash": "2d884ae42e1f271a352de061",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a1302f86ada779e663f2d9ac",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/eJTypW4LaryZM5Gdjsm6FL-1920-80.jpg"
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": true
-    },
-    "76fdfe50e00104761125d3a2": {
-      "item": {
-        "id": "76fdfe50e00104761125d3a2",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to find a Black Fox in GTA 6",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-black-fox",
-        "summary": "Bret's fifth Target Deck tasks you with finding a rare Black Fox in GTA 6",
-        "published_at": "2026-12-17T17:07:24Z",
-        "content_hash": "020be6535b0f81f4806fbeb7",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "76fdfe50e00104761125d3a2",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/XYgrK4apGUcmWLszzMTrnT-1920-80.jpg"
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": true
-    },
     "27e4398f98a153fc7989dff2": {
       "item": {
         "id": "27e4398f98a153fc7989dff2",
@@ -2708,30 +2647,9 @@
       },
       "first_seen": "2026-12-17T20:00:34Z",
       "needs_eval": true
-    },
-    "5207572599cd8ddcbeabe55d": {
-      "item": {
-        "id": "5207572599cd8ddcbeabe55d",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
-        "url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
-        "summary": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
-        "published_at": "2026-12-17T22:14:34Z",
-        "content_hash": "dc5e14cd753a996ac3d935d0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "5207572599cd8ddcbeabe55d",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/17/rockstarsideshow-1797544833075.png"
-      },
-      "first_seen": "2026-12-18T02:45:47Z",
-      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-18T02:45:47Z",
+  "persisted_at": "2026-12-18T08:52:23Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

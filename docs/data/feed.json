@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-17T23:31:35Z",
-    "last_run_at": "2026-12-17T23:31:35Z",
-    "last_successful_fetch_at": "2026-12-17T23:31:35Z",
+    "generated_at": "2026-12-18T02:45:47Z",
+    "last_run_at": "2026-12-18T02:45:47Z",
+    "last_successful_fetch_at": "2026-12-18T02:45:47Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 78,
+    "verified_total": 79,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 32,
         "relevant": 5,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 5,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 14,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 7,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "relevant": 8,
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 4,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-17T23:31:35Z"
+        "checked_at": "2026-12-18T02:45:47Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "7b91f86a637598242655c1b1"
   ],
   "items": [
+    {
+      "id": "867ce20220e458a024e35b53",
+      "title": "The Witcher 4 yapımcıları GTA 6'ya hayran, ancak karşılaştırma yapmadıklarını söylüyor",
+      "summary": "GamesRadar+ haberine göre, The Witcher 4 yapımcıları Rockstar’ın GTA 6 oyunundan etkilendiklerini belirtiyor. Ancak projelerini bu oyunla karşılaştırmadıklarını ve önceliklerini kendi oyunlarına göre belirleyeceklerini ifade ediyorlar.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-18T02:45:47Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/80",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://cdn.mos.cms.futurecdn.net/HPgP38Qg9EhcgopyPh9gXS-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "The Witcher 4 developers say they’re in awe of GTA 6 but won’t compare",
+      "summary_en": "According to GamesRadar+, developers of The Witcher 4 say they are impressed by Rockstar’s GTA 6. They added, however, that they will not compare their project to it and will focus on what matters most for their own game."
+    },
     {
       "id": "37c30a8df23566930fc26f21",
       "title": "Sideshow Collectibles, Rockstar ile GTA 6 Figürleri Üretmek İçin Ortaklık Kurdu",
@@ -2016,44 +2046,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "How to Find Backyard Wrestling in GTA 6",
       "summary_en": "Video Games Chronicle and Insider Gaming report that GTA 6 includes a backyard wrestling activity, and that defeating the opponent known as The Gentrifier yields a Luchador mask. These details are presented without an official announcement, suggesting they stem from in‑game discovery."
-    },
-    {
-      "id": "57af9b76aa4fc174c4cf4ec7",
-      "title": "GTA 6 Avery Piyon Dükkanı Kasasının Şifresi Nasıl Bulunur",
-      "summary": "GamesRadar+, PC Gamer ve Video Games Chronicle gibi birkaç güvenilir medya, GTA 6'da Avery Piyon Dükkanı'ndaki kasanın şifresini bulmak için izlenebilecek adımları paylaştı. Kaynaklar, görevin \"Hit Avery Pawn\" adlı bölümde gerçekleştiğini ve belirli ipuçlarını takip ederek güvenliğin açılabileceğini belirtiyor. Ancak bu bilgiler resmi bir açıklama olmaktan ziyade topluluk rehberleri olarak sunuluyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-22T07:10:11Z",
-      "why_this_label": "2 bağımsız yayın: GamesRadar+, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 82,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code"
-        },
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-avery-pawn-shop-safe-code-how-to-find-and-open-the-safe"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/20",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://cdn.mos.cms.futurecdn.net/LKyCmnN6THXp5mPVGr7rGg-1920-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": "How to Find the Avery Pawn Shop Safe Code in GTA 6",
-      "summary_en": "Several reputable outlets such as GamesRadar+, PC Gamer and Video Games Chronicle have shared steps to locate the safe code in GTA 6's Avery Pawn Shop. They note that the task occurs in the \"Hit Avery Pawn\" mission and can be solved by following specific clues. However, this information is presented as a community guide rather than an official announcement."
     }
   ]
 }

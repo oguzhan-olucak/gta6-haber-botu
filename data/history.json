@@ -5539,7 +5539,7 @@
         "0ae5d4b11ff07d9e452313ff",
         "5946ad0170b11eb6d164e85b"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -5588,7 +5588,7 @@
         "7771a5976a47d93d753fafd9",
         "87ba6b4c8fbcc3a0cc5f89a8"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -5939,6 +5939,55 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-18T15:42:07Z",
       "message_id": 81
+    },
+    {
+      "content_id": "9c3b22a97899e97b65aa6d22",
+      "label": "MULTI_SOURCE",
+      "label_text": "ÇOKLU KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "Michael’ın oyuncusu, GTA 6’nın hikayesinin GTA 5’inkinden daha iyi olduğunu iddia ediyor",
+      "summary_tr": "GamesRadar+ ve Insider Gaming, GTA 5’te Michael karakterini canlandıran oyuncunun, GTA 6’nın hikayesinin GTA 5’inkinden daha iyi olduğunu söylediğini bildirdi. Oyuncu, GTA 5’te \"biraz bir senaryo\" olduğunu, GTA 6’da ise daha iyi bir hikaye olduğunu belirttiği iddia ediliyor. Ancak bu yorumun resmi bir açıklama olmadığı belirtiliyor.",
+      "title_en": "Actor who plays Michael says GTA 6’s story is better than GTA 5’s",
+      "summary_en": "GamesRadar+ and Insider Gaming reported that the actor portraying Michael in GTA 5 claimed the story of GTA 6 is better than that of GTA 5. The actor is said to have described GTA 5’s plot as limited and GTA 6’s as superior, though this is not an official statement.",
+      "why_this_label": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/your-head-is-up-your-ass-if-you-think-gta-5s-story-is-better-than-gta-6-michael-actor-ned-luke-says": "GamesRadar+",
+        "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says": "Insider Gaming"
+      },
+      "source_strength": 75,
+      "editorial_priority": 86,
+      "publish_reason": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
+      "independent_origins": [
+        "future_plc",
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/your-head-is-up-your-ass-if-you-think-gta-5s-story-is-better-than-gta-6-michael-actor-ned-luke-says",
+        "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says"
+      ],
+      "source_titles": [
+        "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor says",
+        "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says"
+      ],
+      "content_hashes": [
+        "5ca65a4b71165e398fd4d557",
+        "813ddc3f0d6c5934ed050790"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/6wkBw7S8q9nKY7VCzXrD3L-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-18T20:06:14Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-18T20:06:14Z",
+      "message_id": 82
     }
   ]
 }

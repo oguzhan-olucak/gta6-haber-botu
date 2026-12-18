@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-18T15:42:07Z",
-  "last_successful_fetch_at": "2026-12-18T15:42:07Z",
+  "last_run_at": "2026-12-18T20:06:14Z",
+  "last_successful_fetch_at": "2026-12-18T20:06:14Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -838,7 +838,7 @@
     },
     "9c3b22a97899e97b65aa6d22": {
       "first_seen": "2026-12-17T20:00:34Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "gamesradar"
     },
     "6f94b73a6bf96e3010dda407": {
@@ -893,7 +893,7 @@
     },
     "1b11bdb0e4677ec22505c120": {
       "first_seen": "2026-12-18T15:42:07Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "insider_gaming"
     },
     "fa3f14b9ad053a5dc01148a1": {
@@ -930,6 +930,21 @@
       "first_seen": "2026-12-18T15:42:07Z",
       "status": "USED",
       "source": "ign"
+    },
+    "fb6cf7eecf6bc36241de801b": {
+      "first_seen": "2026-12-18T20:06:14Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "50b1152d1cab8ad1b6731319": {
+      "first_seen": "2026-12-18T20:06:14Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "23039470ef42e8ac98015350": {
+      "first_seen": "2026-12-18T20:06:14Z",
+      "status": "NEW",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
@@ -958,100 +973,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T15:42:07Z",
+      "checked_at": "2026-12-18T20:06:14Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 30,
+      "entries": 28,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 4,
-      "new": 2,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "relevant": 3,
+      "new": 0,
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 14,
+      "relevant": 13,
       "new": 0,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 6,
-      "new": 1,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "relevant": 5,
+      "new": 3,
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "new": 0,
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 5,
-      "new": 3,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "new": 0,
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 3,
-      "new": 3,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "relevant": 0,
+      "new": 0,
+      "checked_at": "2026-12-18T20:06:14Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-18T15:42:07Z"
+      "checked_at": "2026-12-18T20:06:14Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-26T22:15:18Z",
-      "sources_ok": 10,
-      "new_items": 38,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-27T04:21:53Z",
       "sources_ok": 10,
@@ -2052,93 +2048,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-18T20:06:14Z",
+      "sources_ok": 10,
+      "new_items": 3,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "7f9d52e76be083527b955d89": {
-      "item": {
-        "id": "7f9d52e76be083527b955d89",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "PlayStation's 2026 will be defined by one game, but other factors will shape it for years to come",
-        "url": "https://gamesradar.com/games/playstations-2026-will-be-defined-by-one-game-but-other-factors-will-shape-it-for-years-to-come",
-        "summary": "Year in Review 2026 | The shadow of GTA 6 stands tall, and PS5 is the place to play it, but it doesn't erase everything else",
-        "published_at": "2026-12-16T18:00:00Z",
-        "content_hash": "ddf99dc145a00092c8f073a2",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "7f9d52e76be083527b955d89",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/3jAKPjc4bTNs5aAP5qxegB-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": false
-    },
-    "44edced855835f306c518159": {
-      "item": {
-        "id": "44edced855835f306c518159",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "All Strangers and Freaks missions in GTA 6 and how to start them",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-strangers-and-freaks",
-        "summary": "We show you where to start every Strangers and Freaks mission chain in Grand Theft Auto 6",
-        "published_at": "2026-12-16T17:31:22Z",
-        "content_hash": "e692ea4572d801aee001c05d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "44edced855835f306c518159",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/8i6F72r6qpRsemevwfs7q4-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": false
-    },
-    "a165b0a371a0365f61e843b0": {
-      "item": {
-        "id": "a165b0a371a0365f61e843b0",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to get the best GTA 6 tattoos for Lucia and Jason",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-tattoos",
-        "summary": "Here, I'll take you through which styles each parlor specializes in, as well as the best GTA 6 tattoos to get",
-        "published_at": "2026-12-16T16:33:27Z",
-        "content_hash": "9a73efa691a07fdeb0b87f69",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a165b0a371a0365f61e843b0",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/oS7G2S8gnbpqYoPbu22ReN-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": false
-    },
-    "abeabe1c481719bcc792ee84": {
-      "item": {
-        "id": "abeabe1c481719bcc792ee84",
-        "source_id": "pcgamer",
-        "source_name": "PC Gamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
-        "url": "https://pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
-        "summary": "\"It's a great game. I enjoyed it.\"",
-        "published_at": "2026-12-16T16:30:39Z",
-        "content_hash": "4356c90a42b0cb9741e3b431",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "abeabe1c481719bcc792ee84",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT-1920-80.jpg"
-      },
-      "first_seen": "2026-12-16T22:23:07Z",
-      "needs_eval": false
-    },
     "5b101627932249c588ab655e": {
       "item": {
         "id": "5b101627932249c588ab655e",
@@ -2349,27 +2280,6 @@
       "first_seen": "2026-12-17T20:00:34Z",
       "needs_eval": true
     },
-    "9c3b22a97899e97b65aa6d22": {
-      "item": {
-        "id": "9c3b22a97899e97b65aa6d22",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor says",
-        "url": "https://gamesradar.com/games/grand-theft-auto/your-head-is-up-your-ass-if-you-think-gta-5s-story-is-better-than-gta-6-michael-actor-ned-luke-says",
-        "summary": "\"We kind of had a plot\" in Grand Theft Auto 5, \"but not really\"",
-        "published_at": "2026-12-17T16:34:05Z",
-        "content_hash": "813ddc3f0d6c5934ed050790",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "9c3b22a97899e97b65aa6d22",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/6wkBw7S8q9nKY7VCzXrD3L-1920-80.jpg"
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": true
-    },
     "6f94b73a6bf96e3010dda407": {
       "item": {
         "id": "6f94b73a6bf96e3010dda407",
@@ -2450,27 +2360,6 @@
         "via": "rss",
         "raw_id": "4321cc731c9bad7f9fbfe191",
         "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Gallivanter-Baller-ST-D-vehicle-location-1.jpg"
-      },
-      "first_seen": "2026-12-18T15:42:07Z",
-      "needs_eval": true
-    },
-    "1b11bdb0e4677ec22505c120": {
-      "item": {
-        "id": "1b11bdb0e4677ec22505c120",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
-        "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says",
-        "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's. Here are more details. The post GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says appeared first on Insider Gaming .",
-        "published_at": "2026-12-18T14:41:34Z",
-        "content_hash": "5ca65a4b71165e398fd4d557",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "1b11bdb0e4677ec22505c120",
-        "image_url": ""
       },
       "first_seen": "2026-12-18T15:42:07Z",
       "needs_eval": true
@@ -2600,9 +2489,72 @@
       },
       "first_seen": "2026-12-18T15:42:07Z",
       "needs_eval": true
+    },
+    "fb6cf7eecf6bc36241de801b": {
+      "item": {
+        "id": "fb6cf7eecf6bc36241de801b",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags",
+        "summary": "Scanning GTA 6 No Flusher Tags sends you further down the DNA conspiracy rabbit hole but gives you access to one of the best cars",
+        "published_at": "2026-12-18T18:20:01Z",
+        "content_hash": "9077fbc32a1ce8b415b8f7b6",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "fb6cf7eecf6bc36241de801b",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/e9p8YDZToPQZfegZhxubjd-1920-80.jpg"
+      },
+      "first_seen": "2026-12-18T20:06:14Z",
+      "needs_eval": true
+    },
+    "50b1152d1cab8ad1b6731319": {
+      "item": {
+        "id": "50b1152d1cab8ad1b6731319",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon",
+        "summary": "Leonida's version of NASA is among them",
+        "published_at": "2026-12-18T17:54:52Z",
+        "content_hash": "8007187e1182f033d7bfd87c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "50b1152d1cab8ad1b6731319",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg"
+      },
+      "first_seen": "2026-12-18T20:06:14Z",
+      "needs_eval": true
+    },
+    "23039470ef42e8ac98015350": {
+      "item": {
+        "id": "23039470ef42e8ac98015350",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax",
+        "summary": "Here are three ways to get a Truffade Thrax in Grand Theft Auto 6",
+        "published_at": "2026-12-18T16:14:05Z",
+        "content_hash": "2faa410e0203d88ddfd50f8e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "23039470ef42e8ac98015350",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/f9VyShUzecPRB5vdLiRWPZ-1920-80.jpg"
+      },
+      "first_seen": "2026-12-18T20:06:14Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-18T15:42:07Z",
+  "persisted_at": "2026-12-18T20:06:14Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

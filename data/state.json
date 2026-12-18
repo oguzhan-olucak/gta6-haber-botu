@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-18T20:06:14Z",
-  "last_successful_fetch_at": "2026-12-18T20:06:14Z",
+  "last_run_at": "2026-12-18T23:37:30Z",
+  "last_successful_fetch_at": "2026-12-18T23:37:30Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -933,17 +933,22 @@
     },
     "fb6cf7eecf6bc36241de801b": {
       "first_seen": "2026-12-18T20:06:14Z",
-      "status": "NEW",
+      "status": "REJECTED",
       "source": "gamesradar"
     },
     "50b1152d1cab8ad1b6731319": {
       "first_seen": "2026-12-18T20:06:14Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "gamesradar"
     },
     "23039470ef42e8ac98015350": {
       "first_seen": "2026-12-18T20:06:14Z",
       "status": "NEW",
+      "source": "gamesradar"
+    },
+    "4ee35f12cad9329b67f8a6e0": {
+      "first_seen": "2026-12-18T23:37:30Z",
+      "status": "REJECTED",
       "source": "gamesradar"
     }
   },
@@ -964,7 +969,7 @@
     "2026-12-13T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-18T15:42:07Z",
+    "GEMINI_MODEL": "2026-12-18T23:37:30Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -973,100 +978,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z",
+      "checked_at": "2026-12-18T23:37:30Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 28,
-      "relevant": 2,
+      "entries": 29,
+      "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 2,
+      "entries": 3,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 13,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 5,
-      "new": 3,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "relevant": 6,
+      "new": 1,
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-18T20:06:14Z"
+      "checked_at": "2026-12-18T23:37:30Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-27T04:21:53Z",
-      "sources_ok": 10,
-      "new_items": 2,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-27T14:04:20Z",
       "sources_ok": 10,
@@ -2067,6 +2053,28 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-18T23:37:30Z",
+      "sources_ok": 10,
+      "new_items": 1,
+      "published": 1,
+      "gemini_calls": 3,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "GEMINI_SCHEMA_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:ok",
+        "gemini:ok",
+        "gemini:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2490,48 +2498,6 @@
       "first_seen": "2026-12-18T15:42:07Z",
       "needs_eval": true
     },
-    "fb6cf7eecf6bc36241de801b": {
-      "item": {
-        "id": "fb6cf7eecf6bc36241de801b",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags",
-        "summary": "Scanning GTA 6 No Flusher Tags sends you further down the DNA conspiracy rabbit hole but gives you access to one of the best cars",
-        "published_at": "2026-12-18T18:20:01Z",
-        "content_hash": "9077fbc32a1ce8b415b8f7b6",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fb6cf7eecf6bc36241de801b",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/e9p8YDZToPQZfegZhxubjd-1920-80.jpg"
-      },
-      "first_seen": "2026-12-18T20:06:14Z",
-      "needs_eval": true
-    },
-    "50b1152d1cab8ad1b6731319": {
-      "item": {
-        "id": "50b1152d1cab8ad1b6731319",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon",
-        "summary": "Leonida's version of NASA is among them",
-        "published_at": "2026-12-18T17:54:52Z",
-        "content_hash": "8007187e1182f033d7bfd87c",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "50b1152d1cab8ad1b6731319",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg"
-      },
-      "first_seen": "2026-12-18T20:06:14Z",
-      "needs_eval": true
-    },
     "23039470ef42e8ac98015350": {
       "item": {
         "id": "23039470ef42e8ac98015350",
@@ -2554,7 +2520,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-18T20:06:14Z",
+  "persisted_at": "2026-12-18T23:37:30Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

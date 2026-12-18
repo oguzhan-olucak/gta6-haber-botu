@@ -5672,7 +5672,7 @@
       "content_hashes": [
         "756f820cc551c8442cdba249"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -5988,6 +5988,130 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-18T20:06:14Z",
       "message_id": 82
+    },
+    {
+      "content_id": "4ee35f12cad9329b67f8a6e0",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories"
+      ],
+      "source_titles": [
+        "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories"
+      ],
+      "content_hashes": [
+        "e09e3805a66fd28edfa6a119"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-18T23:37:30Z"
+    },
+    {
+      "content_id": "fb6cf7eecf6bc36241de801b",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags"
+      ],
+      "source_titles": [
+        "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar"
+      ],
+      "content_hashes": [
+        "9077fbc32a1ce8b415b8f7b6"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-18T23:37:30Z"
+    },
+    {
+      "content_id": "50b1152d1cab8ad1b6731319",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6 DLC İpuçlarının Üç Olası Yeni Bölgeye İşaret Ettiği Öne Sürüldü",
+      "summary_tr": "Rockstar topluluğu araştırmacılarının, GTA 6 için tespit edilen ipuçlarından yola çıkarak üç muhtemel yeni konuma işaret ettiği bildiriliyor. Söz konusu olası bölgeler arasında Leonida eyaletinin NASA benzeri versiyonunun da yer aldığı öne sürülüyor.",
+      "title_en": "GTA 6 DLC Clues Reportedly Point Toward Three Possible New Locations",
+      "summary_en": "Rockstar community researchers reportedly believe clues point toward three potential new locations for GTA 6. Leonida's version of NASA is said to be among these possible areas.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon"
+      ],
+      "source_titles": [
+        "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon"
+      ],
+      "content_hashes": [
+        "8007187e1182f033d7bfd87c"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-18T23:37:30Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-18T23:37:30Z",
+      "message_id": 83
     }
   ]
 }

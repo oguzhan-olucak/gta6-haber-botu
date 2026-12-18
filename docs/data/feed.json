@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-18T20:06:14Z",
-    "last_run_at": "2026-12-18T20:06:14Z",
-    "last_successful_fetch_at": "2026-12-18T20:06:14Z",
+    "generated_at": "2026-12-18T23:37:30Z",
+    "last_run_at": "2026-12-18T23:37:30Z",
+    "last_successful_fetch_at": "2026-12-18T23:37:30Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 81,
+    "verified_total": 82,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 28,
-        "relevant": 2,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "entries": 29,
+        "relevant": 3,
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 2,
+        "entries": 3,
         "relevant": 0,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 13,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "relevant": 6,
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 5,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-18T20:06:14Z"
+        "checked_at": "2026-12-18T23:37:30Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "ab28d9749b65edb7c154c17b"
   ],
   "items": [
+    {
+      "id": "50b1152d1cab8ad1b6731319",
+      "title": "GTA 6 DLC İpuçlarının Üç Olası Yeni Bölgeye İşaret Ettiği Öne Sürüldü",
+      "summary": "Rockstar topluluğu araştırmacılarının, GTA 6 için tespit edilen ipuçlarından yola çıkarak üç muhtemel yeni konuma işaret ettiği bildiriliyor. Söz konusu olası bölgeler arasında Leonida eyaletinin NASA benzeri versiyonunun da yer aldığı öne sürülüyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-18T23:37:30Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/83",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "GTA 6 DLC Clues Reportedly Point Toward Three Possible New Locations",
+      "summary_en": "Rockstar community researchers reportedly believe clues point toward three potential new locations for GTA 6. Leonida's version of NASA is said to be among these possible areas."
+    },
     {
       "id": "9c3b22a97899e97b65aa6d22",
       "title": "Michael’ın oyuncusu, GTA 6’nın hikayesinin GTA 5’inkinden daha iyi olduğunu iddia ediyor",
@@ -2012,40 +2042,6 @@
       "image_credit": "GamesRadar+",
       "title_en": "GTA 6 reportedly includes two shoutouts to George R.R. Martin",
       "summary_en": "GamesRadar+ reports that GTA 6 is said to contain two references to Game of Thrones creator George R.R. Martin. This claim is presented without any official confirmation, remaining a rumor."
-    },
-    {
-      "id": "e6f04f194564aebb5c37c3db",
-      "title": "GTA 6'da Moses için Declasse Vamos aracını çalmak üzere kapı kodu",
-      "summary": "Video Games Chronicle ve PC Gamer, GTA 6'da Moses görevinde Declasse Vamos aracını çalmak için bir kapı kodu bulunduğunu bildiriyor. Kodun garajı açtığı ve aracı çalmak için kullanılabileceği iddia ediliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-23T01:51:49Z",
-      "why_this_label": "2 bağımsız yayın: PC Gamer, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 84,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-moses-declasse-vamos-door-code"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-declasse-vamos-code"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/23",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Door-code-for-Moses-Declasse-Vamos-vehicle-mission-1.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "GTA 6: Door code to steal Declasse Vamos for Moses",
-      "summary_en": "Video Games Chronicle and PC Gamer report that a door code exists to steal the Declasse Vamos in the Moses mission of GTA 6. The code is said to unlock a garage and enable the vehicle theft."
     }
   ]
 }

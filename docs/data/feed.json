@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-19T02:41:59Z",
-    "last_run_at": "2026-12-19T02:41:59Z",
-    "last_successful_fetch_at": "2026-12-19T02:41:59Z",
+    "generated_at": "2026-12-19T08:38:32Z",
+    "last_run_at": "2026-12-19T08:38:32Z",
+    "last_successful_fetch_at": "2026-12-19T08:38:32Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 82,
+    "verified_total": 83,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 29,
+        "entries": 30,
         "relevant": 3,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 3,
+        "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 3,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "relevant": 2,
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 13,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 6,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 5,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-19T02:41:59Z"
+        "checked_at": "2026-12-19T08:38:32Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "ab28d9749b65edb7c154c17b"
   ],
   "items": [
+    {
+      "id": "0ae157a29c9dc1c9203d8af0",
+      "title": "IO Interactive CEO'su GTA 6 Ödül Zaferini Değerlendirdi",
+      "summary": "IGN, IO Interactive CEO'sunun GTA 6'nin Game Awards'taki başarısı üzerine yaptığı yorumları bildirdi. CEO, ödül galasını ve 007: First Light'in devamının ortaya koyduğu yüksek standartları vurguladı.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-19T08:38:32Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 68,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/84",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "IO Interactive CEO Comments on GTA 6's Game Awards Sweep",
+      "summary_en": "IGN reported the IO Interactive CEO's remarks on GTA 6's sweep at the Game Awards. The CEO highlighted the awards success and the high standards set by the sequel to 007: First Light."
+    },
     {
       "id": "50b1152d1cab8ad1b6731319",
       "title": "GTA 6 DLC İpuçlarının Üç Olası Yeni Bölgeye İşaret Ettiği Öne Sürüldü",
@@ -2012,36 +2042,6 @@
       "image_credit": "GamesRadar+",
       "title_en": null,
       "summary_en": null
-    },
-    {
-      "id": "e60eab828d72bb1222d34608",
-      "title": "GTA 6'da George R.R. Martin’e iki gönderme olduğu iddia ediliyor",
-      "summary": "GamesRadar+ sitesinde, GTA 6’nın oyunda Game of Thrones yaratıcısı George R.R. Martin’e iki gönderme içerdiği iddia ediliyor. Bu iddia resmi bir açıklama olmadan, sadece bir söylenti olarak paylaşılmış.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-23T10:40:02Z",
-      "why_this_label": "Tek yayın: GamesRadar+",
-      "source_strength": 55,
-      "editorial_priority": 82,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/entertainment/fantasy-shows/we-got-gta-6-before-winds-of-winter-and-now-the-game-features-two-shoutouts-to-game-of-thrones-creator-george-r-r-martin"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/24",
-      "reactions_total": null,
-      "location_id": "grassrivers",
-      "region": "Grassrivers",
-      "image": "https://cdn.mos.cms.futurecdn.net/kDR6MSXp4HvJEhogLrUZDk-1920-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": "GTA 6 reportedly includes two shoutouts to George R.R. Martin",
-      "summary_en": "GamesRadar+ reports that GTA 6 is said to contain two references to Game of Thrones creator George R.R. Martin. This claim is presented without any official confirmation, remaining a rumor."
     }
   ]
 }

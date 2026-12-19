@@ -5716,7 +5716,7 @@
       "content_hashes": [
         "4bac33be1be57a17a4315ef8"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -6232,6 +6232,50 @@
       "publish_status": "REVIEW_HELD",
       "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
       "created_at": "2026-12-19T02:41:59Z"
+    },
+    {
+      "content_id": "0ae157a29c9dc1c9203d8af0",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "IO Interactive CEO'su GTA 6 Ödül Zaferini Değerlendirdi",
+      "summary_tr": "IGN, IO Interactive CEO'sunun GTA 6'nin Game Awards'taki başarısı üzerine yaptığı yorumları bildirdi. CEO, ödül galasını ve 007: First Light'in devamının ortaya koyduğu yüksek standartları vurguladı.",
+      "title_en": "IO Interactive CEO Comments on GTA 6's Game Awards Sweep",
+      "summary_en": "IGN reported the IO Interactive CEO's remarks on GTA 6's sweep at the Game Awards. The CEO highlighted the awards success and the high standards set by the sequel to 007: First Light.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 68,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep"
+      ],
+      "source_titles": [
+        "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep"
+      ],
+      "content_hashes": [
+        "a69b7363635b551cfca46f5c"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-19T08:38:32Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-19T08:38:32Z",
+      "message_id": 84
     }
   ]
 }

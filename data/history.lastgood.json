@@ -6112,6 +6112,126 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-18T23:37:30Z",
       "message_id": 83
+    },
+    {
+      "content_id": "23039470ef42e8ac98015350",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "QUESTION",
+      "title_tr": "GTA 6'te Truffade Thrax Nasıl Alınır?",
+      "summary_tr": "GamesRadar+, GTA 6'te Truffade Thrax aracını elde etmenin üç farklı yolunu paylaştığını bildiriyor. Ancak bu yöntemlerin oyunun resmi sürümünde doğrulanıp doğrulanmadığı belirtilmemiş.",
+      "title_en": "How to Obtain the Truffade Thrax in GTA 6?",
+      "summary_en": "GamesRadar+ reports three possible ways to acquire the Truffade Thrax in Grand Theft Auto 6, though it does not confirm whether these methods are verified in the official game.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 74,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax"
+      ],
+      "source_titles": [
+        "How to get a Truffade Thrax in GTA 6 for Randy and yourself"
+      ],
+      "content_hashes": [
+        "2faa410e0203d88ddfd50f8e"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
+      "created_at": "2026-12-19T02:41:59Z"
+    },
+    {
+      "content_id": "4321cc731c9bad7f9fbfe191",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Gallivanter Baller ST-D aracının bulunduğu yer",
+      "summary_tr": "Video Games Chronicle, Grand Theft Auto 6'da Gallivanter Baller ST-D aracını nerede bulabileceğinizi gösteren bir rehber yayınladı. Yazıda, aracın en iyi konumunun belirtildiği iddia ediliyor, ancak bu bilgi resmi olarak doğrulanmadı.",
+      "title_en": "Location of the Gallivanter Baller ST-D in GTA 6",
+      "summary_en": "Video Games Chronicle published a guide claiming to show the best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6. The article suggests a specific location, but this has not been officially confirmed.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 73,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location"
+      ],
+      "source_titles": [
+        "GTA 6: Gallivanter Baller ST-D vehicle location"
+      ],
+      "content_hashes": [
+        "5bd4dc2e5c9f354cd768daab"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-19T02:41:59Z"
+    },
+    {
+      "content_id": "fa3f14b9ad053a5dc01148a1",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "CURIOSITY",
+      "title_tr": "GTA 6'da 1010 Duvar Görevi ve Konumları",
+      "summary_tr": "Video Games Chronicle, GTA 6'da 1010 duvar görevini nasıl başlatılacağı ve tüm duvarların nerede bulunduğu hakkında bir rehber yayınladı. Rehbere göre görev gizli bir içerik ve duvarların konumları oyunda keşfedilebiliyor. Bu bilgiler resmi olarak doğrulanmadığı için belirsizliğini koruyor.",
+      "title_en": "GTA 6 1010 Mural Mission and Locations",
+      "summary_en": "Video Games Chronicle published a guide on how to start the 1010 mural secret mission in GTA 6 and where all murals are located. According to the guide the mission is hidden and the mural spots can be found in-game. These details have not been officially confirmed, so their certainty remains unclear.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 73,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough"
+      ],
+      "source_titles": [
+        "GTA 6: All 1010 Mural locations, secret mission walkthrough"
+      ],
+      "content_hashes": [
+        "ab535e3f2c65449cb5a86001"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-19T02:41:59Z"
     }
   ]
 }

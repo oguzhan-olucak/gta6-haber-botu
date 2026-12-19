@@ -1,116 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-18T23:37:30Z",
-  "last_successful_fetch_at": "2026-12-18T23:37:30Z",
+  "last_run_at": "2026-12-19T02:41:59Z",
+  "last_successful_fetch_at": "2026-12-19T02:41:59Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "fd0a9e3b5eb4cd42d1860265": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "8618bca2660e8128c9608e45": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "1d5ba8bebdf8d18057a04f02": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "f98d8f3c57de7de154e8de51": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "8d7297642701d0bf47ff56cf": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "c7e46049809aa49e0c52e7f9": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "0be9abea85f094d225e92bbb": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "33b91d0c4e8eb233f5166426": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "insider_gaming"
-    },
-    "f44b116209eea908286f71e6": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "2ebb96681e6af42794dadd4f": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "062c3e63a41fdab5d5786e02": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "USED",
-      "source": "vgc"
-    },
-    "1abb393e11f8ee995b52430a": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "98ac475814e251a886e67610": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "df916a980a8bf2c968b76220": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "4b7e33580a345adb2372ea71": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "fe3bbc1ec5a94fb51fa37a9c": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "b501ee335c9770bb802c006b": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "17c599c206214a0f69b53ae1": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "NEW",
-      "source": "gamesradar"
-    },
-    "3c003c343a299d31f1c8a7b8": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "fd5e9f145b51aa459ef4e687": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "REVIEW_HELD",
-      "source": "vgc"
-    },
-    "73f3ca5d9786e6cf2225e4f4": {
-      "first_seen": "2026-12-09T00:20:57Z",
-      "status": "HELD",
-      "source": "ign"
-    },
     "68802d699df54c95ee84a72d": {
       "first_seen": "2026-12-09T11:45:25Z",
       "status": "USED",
@@ -798,22 +693,22 @@
     },
     "9d2e4fedff5cdbf3d9a56675": {
       "first_seen": "2026-12-17T15:44:45Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "6ec24436b8695cee052f44da": {
       "first_seen": "2026-12-17T15:44:45Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "93934729ee88ac5446a84961": {
       "first_seen": "2026-12-17T15:44:45Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "7677b487d2ff3eb426b29a2b": {
       "first_seen": "2026-12-17T15:44:45Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "0044e64e69efd0e34cbd4fea": {
@@ -888,7 +783,7 @@
     },
     "4321cc731c9bad7f9fbfe191": {
       "first_seen": "2026-12-18T15:42:07Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "vgc"
     },
     "1b11bdb0e4677ec22505c120": {
@@ -898,7 +793,7 @@
     },
     "fa3f14b9ad053a5dc01148a1": {
       "first_seen": "2026-12-18T15:42:07Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "vgc"
     },
     "0ae157a29c9dc1c9203d8af0": {
@@ -943,7 +838,7 @@
     },
     "23039470ef42e8ac98015350": {
       "first_seen": "2026-12-18T20:06:14Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "gamesradar"
     },
     "4ee35f12cad9329b67f8a6e0": {
@@ -978,7 +873,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z",
+      "checked_at": "2026-12-19T02:41:59Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -986,92 +881,73 @@
       "entries": 29,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 3,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 13,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 6,
-      "new": 1,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "new": 0,
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-18T23:37:30Z"
+      "checked_at": "2026-12-19T02:41:59Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-27T14:04:20Z",
-      "sources_ok": 10,
-      "new_items": 15,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-27T22:39:34Z",
       "sources_ok": 9,
@@ -2075,6 +1951,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-19T02:41:59Z",
+      "sources_ok": 10,
+      "new_items": 0,
+      "published": 0,
+      "gemini_calls": 4,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok",
+        "groq:ok",
+        "groq:RATE_LIMIT_QUOTA",
+        "github:GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -2202,7 +2102,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/vPE7YkjMtcX63uPzcAgCPB-1920-80.jpg"
       },
       "first_seen": "2026-12-17T15:44:45Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "6ec24436b8695cee052f44da": {
       "item": {
@@ -2223,7 +2123,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/17/peggy-gta-6-1797506124616.png"
       },
       "first_seen": "2026-12-17T15:44:45Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "93934729ee88ac5446a84961": {
       "item": {
@@ -2244,7 +2144,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-17T15:44:45Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "7677b487d2ff3eb426b29a2b": {
       "item": {
@@ -2265,7 +2165,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-17T15:44:45Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "27e4398f98a153fc7989dff2": {
       "item": {
@@ -2349,48 +2249,6 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg"
       },
       "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": true
-    },
-    "4321cc731c9bad7f9fbfe191": {
-      "item": {
-        "id": "4321cc731c9bad7f9fbfe191",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
-        "url": "https://videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location",
-        "summary": "The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6",
-        "published_at": "2026-12-18T14:55:53Z",
-        "content_hash": "5bd4dc2e5c9f354cd768daab",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "4321cc731c9bad7f9fbfe191",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Gallivanter-Baller-ST-D-vehicle-location-1.jpg"
-      },
-      "first_seen": "2026-12-18T15:42:07Z",
-      "needs_eval": true
-    },
-    "fa3f14b9ad053a5dc01148a1": {
-      "item": {
-        "id": "fa3f14b9ad053a5dc01148a1",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-        "url": "https://videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough",
-        "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6",
-        "published_at": "2026-12-18T14:29:45Z",
-        "content_hash": "ab535e3f2c65449cb5a86001",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fa3f14b9ad053a5dc01148a1",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-1010-Mural-locations-secret-mission-walkthrough-4-1.jpg"
-      },
-      "first_seen": "2026-12-18T15:42:07Z",
       "needs_eval": true
     },
     "0ae157a29c9dc1c9203d8af0": {
@@ -2497,30 +2355,9 @@
       },
       "first_seen": "2026-12-18T15:42:07Z",
       "needs_eval": true
-    },
-    "23039470ef42e8ac98015350": {
-      "item": {
-        "id": "23039470ef42e8ac98015350",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax",
-        "summary": "Here are three ways to get a Truffade Thrax in Grand Theft Auto 6",
-        "published_at": "2026-12-18T16:14:05Z",
-        "content_hash": "2faa410e0203d88ddfd50f8e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "23039470ef42e8ac98015350",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/f9VyShUzecPRB5vdLiRWPZ-1920-80.jpg"
-      },
-      "first_seen": "2026-12-18T20:06:14Z",
-      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-18T23:37:30Z",
+  "persisted_at": "2026-12-19T02:41:59Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

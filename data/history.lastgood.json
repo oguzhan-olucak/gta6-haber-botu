@@ -5925,7 +5925,7 @@
         "23d37adc54638083fbf7b352",
         "421059aa2d7fea538b3758a7"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -6320,6 +6320,126 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-19T14:41:52Z",
       "message_id": 85
+    },
+    {
+      "content_id": "a4f07dcd6572b4854ddafcf2",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "QUESTION",
+      "title_tr": "PlayStation Portal, GTA 6 için önerilir mi?",
+      "summary_tr": "GamesRadar+, PS5'in temininin zorlaştığını belirterek, PlayStation Portal'ın GTA 6 için uygun bir alternatif olup olmayacağını sorguluyor. Makale, cihazın oyun deneyimini nasıl etkileyebileceği konusunda spekülasyon yapıyor.",
+      "title_en": "Is the PlayStation Portal Worth Buying for GTA 6?",
+      "summary_en": "GamesRadar+ notes that the PS5 is currently hard to obtain and questions whether the PlayStation Portal could serve as a suitable alternative for GTA 6, offering speculation on the device’s potential impact on the gaming experience.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 60,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6"
+      ],
+      "source_titles": [
+        "Should you buy a PlayStation Portal for GTA 6?"
+      ],
+      "content_hashes": [
+        "d0bfdcfef0f4a7d24e6221c4"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde soru başlığı (clickbait)",
+      "created_at": "2026-12-19T18:52:09Z"
+    },
+    {
+      "content_id": "a58c2b66137793767ac91ee7",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "FACTUAL",
+      "title_tr": "Insider Gaming: GTA 6'ya Benzer Mobil Oyunlar Listelendi",
+      "summary_tr": "Insider Gaming, Grand Theft Auto 6'ya benzer açık dünya suç temalı mobil oyunları derledi. Makalede, mobil platformda bu tarz oyunları arayan oyunculara öneriler sunuluyor. Ancak içerik, GTA 6 ile ilgili resmi bir duyuru ya da bilgi içermiyor.",
+      "title_en": "Insider Gaming Lists Mobile Games Similar to GTA 6",
+      "summary_en": "Insider Gaming compiled a list of open‑world crime mobile games similar to Grand Theft Auto 6. The article offers suggestions for players looking for such titles on mobile platforms, but it does not contain any official announcement or information about GTA 6 itself.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/best-mobile-games-like-gta-6-explained": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 60,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/best-mobile-games-like-gta-6-explained"
+      ],
+      "source_titles": [
+        "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained"
+      ],
+      "content_hashes": [
+        "7431707f737a80b8f15010ee"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde iddia kaynağa atfedilmemiş",
+      "created_at": "2026-12-19T18:52:09Z"
+    },
+    {
+      "content_id": "3310506ce577713ab3cff46a",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da yeni en hızlı araç Fathom FR36'nın konumu bildirildi",
+      "summary_tr": "Video Games Chronicle'e göre Grand Theft Auto 6'da yeni bir en hızlı araç olduğu iddia ediliyor. Fathom FR36 adlı aracın nerede bulunabileceğiyle ilgili bilgi veriliyor, ancak konum resmi olarak doğrulanmadı.",
+      "title_en": "Reported Location of GTA 6’s New Fastest Car, the Fathom FR36",
+      "summary_en": "According to Video Games Chronicle, a new fastest vehicle called the Fathom FR36 has been spotted in Grand Theft Auto 6. The article suggests a location where the car can be found, but the information has not been officially confirmed.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 59,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location"
+      ],
+      "source_titles": [
+        "GTA 6 New Fastest Car: Fathom FR36 vehicle location"
+      ],
+      "content_hashes": [
+        "5abf0ed6f8cd62d51257b41e"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-19T18:52:09Z"
     }
   ]
 }

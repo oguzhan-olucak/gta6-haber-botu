@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-19T14:41:52Z",
-  "last_successful_fetch_at": "2026-12-19T14:41:52Z",
+  "last_run_at": "2026-12-19T18:52:09Z",
+  "last_successful_fetch_at": "2026-12-19T18:52:09Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -778,17 +778,17 @@
     },
     "a4f07dcd6572b4854ddafcf2": {
       "first_seen": "2026-12-18T15:42:07Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "gamesradar"
     },
     "a58c2b66137793767ac91ee7": {
       "first_seen": "2026-12-18T15:42:07Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "insider_gaming"
     },
     "3310506ce577713ab3cff46a": {
       "first_seen": "2026-12-18T15:42:07Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "vgc"
     },
     "af67a14d858d136b698ff65c": {
@@ -831,7 +831,8 @@
     "2026-12-04T18",
     "2026-12-05T06",
     "2026-12-05T18",
-    "2026-12-13T06"
+    "2026-12-13T06",
+    "2026-12-19T18"
   ],
   "alerts_last_sent": {
     "GEMINI_MODEL": "2026-12-19T14:41:52Z",
@@ -843,101 +844,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z",
+      "checked_at": "2026-12-19T18:52:09Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 30,
+      "entries": 31,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 13,
+      "relevant": 11,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 6,
+      "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
-      "relevant": 3,
+      "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-19T14:41:52Z"
+      "checked_at": "2026-12-19T18:52:09Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-11-28T13:21:36Z",
-      "sources_ok": 9,
-      "new_items": 4,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR",
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-11-28T21:07:28Z",
       "sources_ok": 9,
@@ -1941,158 +1922,31 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-19T18:52:09Z",
+      "sources_ok": 10,
+      "new_items": 0,
+      "published": 0,
+      "gemini_calls": 3,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
-  "candidate_pool": {
-    "27e4398f98a153fc7989dff2": {
-      "item": {
-        "id": "27e4398f98a153fc7989dff2",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
-        "url": "https://ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
-        "summary": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
-        "published_at": "2026-12-17T17:00:00Z",
-        "content_hash": "e954ef05286b86cf15e31937",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "27e4398f98a153fc7989dff2",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-trading-card-where-to-buy-1797413840266.png"
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": false
-    },
-    "6f94b73a6bf96e3010dda407": {
-      "item": {
-        "id": "6f94b73a6bf96e3010dda407",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-        "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes",
-        "summary": "Here's everything you need to know about cheats in Grand Theft Auto 6, including all of their inputs and what they do. The post All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes appeared first on Insider Gaming .",
-        "published_at": "2026-12-17T16:25:14Z",
-        "content_hash": "546448339907ebe7b0295c79",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "6f94b73a6bf96e3010dda407",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": false
-    },
-    "fb2efcf5a4bae7bf9191f06d": {
-      "item": {
-        "id": "fb2efcf5a4bae7bf9191f06d",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6: Secret fishing lure, Candy Fish location",
-        "url": "https://videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location",
-        "summary": "Where to find the Candy Cane Lure and the Candy Fish in Grand Theft Auto 6",
-        "published_at": "2026-12-17T16:14:19Z",
-        "content_hash": "dce60926400b4863a580387b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fb2efcf5a4bae7bf9191f06d",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Secret-fishing-lure-Candy-Fish-location-2.jpg"
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": false
-    },
-    "e65bc0afcc3f6b8195e76ba4": {
-      "item": {
-        "id": "e65bc0afcc3f6b8195e76ba4",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-        "url": "https://ign.com/articles/china-bans-gta-6-livestreaming",
-        "summary": "China bans plenty of games, but players often find workarounds to get hold of them. Meanwhile, livestreaming banned games on services like Bilibili and Douyin generally aren’t policed. For GTA 6, this changed on December 12 when an outright ban on showing the game on streaming services kicked in.",
-        "published_at": "2026-12-17T14:46:57Z",
-        "content_hash": "8a023af403eee8941cc63202",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "e65bc0afcc3f6b8195e76ba4",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg"
-      },
-      "first_seen": "2026-12-17T20:00:34Z",
-      "needs_eval": false
-    },
-    "a4f07dcd6572b4854ddafcf2": {
-      "item": {
-        "id": "a4f07dcd6572b4854ddafcf2",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Should you buy a PlayStation Portal for GTA 6?",
-        "url": "https://gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6",
-        "summary": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?",
-        "published_at": "2026-12-18T12:56:48Z",
-        "content_hash": "d0bfdcfef0f4a7d24e6221c4",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a4f07dcd6572b4854ddafcf2",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/u5auVNnTKkXcZ4nuh2MBBG-1920-80.jpg"
-      },
-      "first_seen": "2026-12-18T15:42:07Z",
-      "needs_eval": true
-    },
-    "a58c2b66137793767ac91ee7": {
-      "item": {
-        "id": "a58c2b66137793767ac91ee7",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
-        "url": "https://insider-gaming.com/best-mobile-games-like-gta-6-explained",
-        "summary": "What are the best mobile games like Grand Theft Auto 6? Are there any open-world crime games on mobile? Find out everything you need here. The post Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-18T12:04:56Z",
-        "content_hash": "7431707f737a80b8f15010ee",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a58c2b66137793767ac91ee7",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-18T15:42:07Z",
-      "needs_eval": true
-    },
-    "3310506ce577713ab3cff46a": {
-      "item": {
-        "id": "3310506ce577713ab3cff46a",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
-        "url": "https://videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location",
-        "summary": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36",
-        "published_at": "2026-12-18T11:39:15Z",
-        "content_hash": "5abf0ed6f8cd62d51257b41e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "3310506ce577713ab3cff46a",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/GTA-6-New-Fastest-Car-Fathom-FR36-vehicle-location-3.jpg"
-      },
-      "first_seen": "2026-12-18T15:42:07Z",
-      "needs_eval": true
-    }
-  },
-  "persisted_at": "2026-12-19T14:41:52Z",
+  "candidate_pool": {},
+  "persisted_at": "2026-12-19T18:52:09Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

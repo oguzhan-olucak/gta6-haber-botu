@@ -5974,7 +5974,7 @@
         "5ca65a4b71165e398fd4d557",
         "813ddc3f0d6c5934ed050790"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-19T08:38:32Z",
-    "last_run_at": "2026-12-19T08:38:32Z",
-    "last_successful_fetch_at": "2026-12-19T08:38:32Z",
+    "generated_at": "2026-12-19T14:41:52Z",
+    "last_run_at": "2026-12-19T14:41:52Z",
+    "last_successful_fetch_at": "2026-12-19T14:41:52Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 83,
+    "verified_total": 84,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 30,
         "relevant": 3,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 2,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 13,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 6,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 5,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-19T08:38:32Z"
+        "checked_at": "2026-12-19T14:41:52Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "ab28d9749b65edb7c154c17b"
   ],
   "items": [
+    {
+      "id": "b0284e9bfd5858f60696cdbc",
+      "title": "Epic Games yöneticisi, AI destekli GTA 6 benzeri bir oyun geliştireceklerini iddia etti",
+      "summary": "PC Gamer, Epic Games yöneticisinin yapay zeka kullanarak GTA 6 seviyesinde bir oyun geliştirmeyi planladığını ve bu oyunun birkaç ay içinde 2027 başına kadar hazır olabileceğini söylediğini bildirdi. Ancak bu iddia resmi bir duyuru olarak doğrulanmadı ve detaylar belirsizliğini koruyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-19T14:41:52Z",
+      "why_this_label": "Tek yayın: PC Gamer",
+      "source_strength": 55,
+      "editorial_priority": 64,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/85",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-2000-80.jpg",
+      "image_credit": "PC Gamer",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "0ae157a29c9dc1c9203d8af0",
       "title": "IO Interactive CEO'su GTA 6 Ödül Zaferini Değerlendirdi",
@@ -2004,44 +2034,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "GTA 6 marks the biggest PlayStation launch in history",
       "summary_en": "Video Games Chronicle, IGN and PC Gamer report that GTA 6 achieved the largest PlayStation launch ever, reaching 39 million players. They also claim the game set the highest concurrent player count on the platform."
-    },
-    {
-      "id": "c15feda560e4400eaf885b2f",
-      "title": "GTA 6'da Key Cloner Nasıl Edinilir?",
-      "summary": "GamesRadar+, IGN ve Insider Gaming, GTA 6'da pahalı araçları çalmak için gerekli olduğu söylenen Key Cloner aracının nasıl temin edilebileceğini açıklıyor. Ancak bu bilgiler resmi bir açıklama olmadan sızdırılmış gibi görünüyor ve doğruluğu kesin değil.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-23T22:15:00Z",
-      "why_this_label": "3 bağımsız yayın: GamesRadar+, IGN, Insider Gaming",
-      "source_strength": 80,
-      "editorial_priority": 91,
-      "independent_origins": 3,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-key-cloner-how-to-get"
-        },
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/key-cloner-gta-6"
-        },
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/how-to-get-key-cloner-gta-6-advanced-trackers"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/25",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://cdn.mos.cms.futurecdn.net/DAQCUviKWBZyfkaQ7rtC2Z-2560-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": null,
-      "summary_en": null
     }
   ]
 }

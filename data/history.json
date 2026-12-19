@@ -6276,6 +6276,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-19T08:38:32Z",
       "message_id": 84
+    },
+    {
+      "content_id": "b0284e9bfd5858f60696cdbc",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "Epic Games yöneticisi, AI destekli GTA 6 benzeri bir oyun geliştireceklerini iddia etti",
+      "summary_tr": "PC Gamer, Epic Games yöneticisinin yapay zeka kullanarak GTA 6 seviyesinde bir oyun geliştirmeyi planladığını ve bu oyunun birkaç ay içinde 2027 başına kadar hazır olabileceğini söylediğini bildirdi. Ancak bu iddia resmi bir duyuru olarak doğrulanmadı ve detaylar belirsizliğini koruyor.",
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: PC Gamer",
+      "source_names": {
+        "https://pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people": "PC Gamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 64,
+      "publish_reason": "Tek yayın: PC Gamer",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people"
+      ],
+      "source_titles": [
+        "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'"
+      ],
+      "content_hashes": [
+        "1764218df96c0948535f06eb"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-2000-80.jpg",
+      "image_credit": "PC Gamer",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-19T14:41:52Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-19T14:41:52Z",
+      "message_id": 85
     }
   ]
 }

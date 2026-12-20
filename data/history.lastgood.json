@@ -6098,7 +6098,7 @@
       "content_hashes": [
         "8007187e1182f033d7bfd87c"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",

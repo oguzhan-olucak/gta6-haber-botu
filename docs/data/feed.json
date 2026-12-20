@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-20T12:00:38Z",
-    "last_run_at": "2026-12-20T12:00:38Z",
-    "last_successful_fetch_at": "2026-12-20T12:00:38Z",
+    "generated_at": "2026-12-20T17:12:03Z",
+    "last_run_at": "2026-12-20T17:12:03Z",
+    "last_successful_fetch_at": "2026-12-20T17:12:03Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 84,
+    "verified_total": 85,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 32,
+        "entries": 31,
         "relevant": 3,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 0,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "relevant": 1,
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 11,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 5,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 2,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 5,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-20T12:00:38Z"
+        "checked_at": "2026-12-20T17:12:03Z"
       }
     ]
   },
-  "hero_id": "af67a14d858d136b698ff65c",
+  "hero_id": "9c3b22a97899e97b65aa6d22",
   "featured_ids": [
-    "9c3b22a97899e97b65aa6d22",
+    "2cd7a44a3ab645af3dba1104",
     "50b1152d1cab8ad1b6731319"
   ],
   "items": [
+    {
+      "id": "2cd7a44a3ab645af3dba1104",
+      "title": "Ken Levine, GTA 6'nın tüm sektöre ilham verdiğini söyledi",
+      "summary": "IGN'in bir röportajında BioShock ve Judas oyunlarının yaratıcısı Ken Levine, GTA 6'nın tüm oyun endüstresine ilham verdiğini iddia ediyor. Levine, oyunun hem eleştirel hem de ticari açıdan rekorlar kırdığını belirtti.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-20T17:12:03Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/86",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-1208d51a8d016ab28a652b23c3d08c21c87f9acc-1920x1080-1797549903160.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "b0284e9bfd5858f60696cdbc",
       "title": "Epic Games yöneticisi, AI destekli GTA 6 benzeri bir oyun geliştireceklerini iddia etti",
@@ -1996,44 +2026,6 @@
       "image_credit": "Eurogamer",
       "title_en": "Rockstar shuts down Project Leonida GTA 6 PC port, leaders quit",
       "summary_en": "Eurogamer and PC Gamer report that Rockstar has taken down the community-driven Project Leonida, an effort to bring GTA 6 to PC. The project’s leaders are said to have left, while some contributors continue working on it."
-    },
-    {
-      "id": "8e3049974fd12660139c4e7e",
-      "title": "GTA 6, PlayStation tarihindeki en büyük lansmanı oldu",
-      "summary": "Video Games Chronicle, IGN ve PC Gamer, GTA 6'nın PlayStation tarihindeki en büyük lansman olduğunu ve 39 milyon oyuncuya ulaştığını bildiriyor. Ayrıca oyunun aynı platformda en yüksek eşzamanlı oyuncu sayısını kırdığı iddia ediliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-24T06:11:09Z",
-      "why_this_label": "3 bağımsız yayın: PC Gamer, IGN, Video Games Chronicle",
-      "source_strength": 80,
-      "editorial_priority": 88,
-      "independent_origins": 3,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/news/gta-6-was-the-biggest-launch-in-playstation-history-with-over-39-million-players"
-        },
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/gta-6-was-biggest-launch-in-playstation-history"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/26",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://www.videogameschronicle.com/files/2026/11/HXl7aGxXcAAHEti.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "GTA 6 marks the biggest PlayStation launch in history",
-      "summary_en": "Video Games Chronicle, IGN and PC Gamer report that GTA 6 achieved the largest PlayStation launch ever, reaching 39 million players. They also claim the game set the highest concurrent player count on the platform."
     }
   ]
 }

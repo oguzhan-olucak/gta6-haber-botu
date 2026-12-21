@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-21T13:21:16Z",
-  "last_successful_fetch_at": "2026-12-21T13:21:16Z",
+  "last_run_at": "2026-12-21T21:45:29Z",
+  "last_successful_fetch_at": "2026-12-21T21:45:29Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -605,6 +605,66 @@
       "first_seen": "2026-12-21T13:21:16Z",
       "status": "USED",
       "source": "vgc"
+    },
+    "9fcc04a87a4dd89ca28de69a": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "96c257179e061c98d07ef5ed": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "REJECTED",
+      "source": "insider_gaming"
+    },
+    "15fcb224f525a6f6bbfad79a": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "USED",
+      "source": "ign"
+    },
+    "2fbb9f27d498a3379e5d4f3a": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "a0f916bf12a4428838c71687": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "91554d1400663799489074e0": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "d84acf7b7b06269c61d0245b": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "6c0afc33a3093dc24a3f8b29": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "7bcd5595d1bb9f99cdedfec3": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "4f5dc4a8367dc44e8909b7ad": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "pcgamer"
+    },
+    "407a9f732ec8a03263a2c1c0": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "e1464516d534c6f2e0a16bee": {
+      "first_seen": "2026-12-21T21:45:29Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -628,7 +688,7 @@
     "2026-12-21T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-21T13:21:16Z",
+    "GEMINI_MODEL": "2026-12-21T21:45:29Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -637,100 +697,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z",
+      "checked_at": "2026-12-21T21:45:29Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 25,
+      "entries": 22,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 3,
+      "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 0,
-      "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "relevant": 5,
+      "new": 5,
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
-      "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "new": 3,
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 1,
-      "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "new": 1,
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "new": 0,
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 0,
-      "new": 0,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "relevant": 3,
+      "new": 3,
+      "checked_at": "2026-12-21T21:45:29Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-21T13:21:16Z"
+      "checked_at": "2026-12-21T21:45:29Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-03T12:55:30Z",
-      "sources_ok": 10,
-      "new_items": 47,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-04T08:16:45Z",
       "sources_ok": 9,
@@ -1694,10 +1735,222 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-21T21:45:29Z",
+      "sources_ok": 10,
+      "new_items": 12,
+      "published": 1,
+      "gemini_calls": 3,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:ok",
+        "gemini:ok",
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
-  "candidate_pool": {},
-  "persisted_at": "2026-12-21T13:21:16Z",
+  "candidate_pool": {
+    "2fbb9f27d498a3379e5d4f3a": {
+      "item": {
+        "id": "2fbb9f27d498a3379e5d4f3a",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
+        "url": "https://ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason",
+        "summary": "Here's where to buy Jason Duvall's gray sweatpants in GTA 6: head to Endzone in Ocean Beach and purchase them from the mannequin at the front of the store.",
+        "published_at": "2026-12-21T17:52:16Z",
+        "content_hash": "aff52d866bd72225ab2e658e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "2fbb9f27d498a3379e5d4f3a",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/21/grand-theft-auto-vi-20261220183909-1797872285179.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "a0f916bf12a4428838c71687": {
+      "item": {
+        "id": "a0f916bf12a4428838c71687",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 is the first \"truly next-gen\" game for PS5 and Xbox Series X, says BioShock creator",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling",
+        "summary": "\"if you don't take risks, then the consumer doesn't care\"",
+        "published_at": "2026-12-21T17:28:08Z",
+        "content_hash": "1519cf326395d0e1ce5ff897",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a0f916bf12a4428838c71687",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/AJMTsqkfUACEPoAjMBhSpn-1920-80.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "91554d1400663799489074e0": {
+      "item": {
+        "id": "91554d1400663799489074e0",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "GTA 6 players plead with Rockstar: please make the cops do their job",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-players-plead-with-rockstar-please-make-the-cops-do-their-job",
+        "summary": "Vice City's finest are clearly more concerned with Jason and Lucia",
+        "published_at": "2026-12-21T16:40:34Z",
+        "content_hash": "17c23adc0bc4c63072ca3414",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "91554d1400663799489074e0",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/SP7nn8rYzBL4MseZshjQfX-1920-80.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "d84acf7b7b06269c61d0245b": {
+      "item": {
+        "id": "d84acf7b7b06269c61d0245b",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC",
+        "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor",
+        "summary": "In a new interview, the actor behind GTA 6's 'Ernesto' has addressed a question about a potential DLC exploring his character. The post GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC appeared first on Insider Gaming .",
+        "published_at": "2026-12-21T16:08:48Z",
+        "content_hash": "93c444ca7ac7bace2fdf6387",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "d84acf7b7b06269c61d0245b",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "6c0afc33a3093dc24a3f8b29": {
+      "item": {
+        "id": "6c0afc33a3093dc24a3f8b29",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "BioShock Creator Ken Levine 'Wasn't Stunned' Microsoft Discarded Arkane Studios",
+        "url": "https://ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
+        "summary": "Following the new release-window trailer for Judas at this year's Game Awards, I had a chance to talk to legendary game director Ken Levine, whose career has been built on immersive sims like BioShock, BioShock Infinite, System Shock 2, and Thief – a resume he hopes to build on with his \"narrative Lego\" concept for Judas. As it had been a while since I last had the privilege of speaking to him, I asked him about a wide range of topics, from his thoughts on AI use in game development to what he thinks of GTA 6 to his involvement (or lack thereof...mostly) with the just-announced BioShock 1 remake. But as he has such a history with immersive sims, I was curious what he thought about…",
+        "published_at": "2026-12-21T15:05:00Z",
+        "content_hash": "1da3dd105eb6e016999dbdc7",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "6c0afc33a3093dc24a3f8b29",
+        "image_url": "https://assets-prd.ignimgs.com/2019/10/16/97-dishonored-1571246031033.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "7bcd5595d1bb9f99cdedfec3": {
+      "item": {
+        "id": "7bcd5595d1bb9f99cdedfec3",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "I’ll Be Playing GTA 6 for Years – It’s the Latest Single-Player ‘Forever’ Game",
+        "url": "https://ign.com/articles/ill-be-playing-gta-6-for-years-its-the-latest-single-player-forever-game",
+        "summary": "GTA 6 is the latest single-player game that can last \"forever\", joining the likes of Elden Ring, Baldur's Gate 3, and Zelda: Tears of the Kingdom.",
+        "published_at": "2026-12-21T15:00:00Z",
+        "content_hash": "8bad525b00c790270478d73e",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "7bcd5595d1bb9f99cdedfec3",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "4f5dc4a8367dc44e8909b7ad": {
+      "item": {
+        "id": "4f5dc4a8367dc44e8909b7ad",
+        "source_id": "pcgamer",
+        "source_name": "PC Gamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+        "url": "https://pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen",
+        "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
+        "published_at": "2026-12-21T14:17:21Z",
+        "content_hash": "942de532493e31fb07b0fbab",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "4f5dc4a8367dc44e8909b7ad",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/WRNjUyY6npkxtZDXyNy9hg-1920-80.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "407a9f732ec8a03263a2c1c0": {
+      "item": {
+        "id": "407a9f732ec8a03263a2c1c0",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "How to get a perfect run in the VCIA Takedown in GTA 6",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-vcia-takedown",
+        "summary": "The GTA 6 airport heist is far easier to get a perfect run on than the Cartel Heist",
+        "published_at": "2026-12-21T14:05:51Z",
+        "content_hash": "a48743c03524fc4fa07a557a",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "407a9f732ec8a03263a2c1c0",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/FLaPFevmcJErrd5x7opCcS-1920-80.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    },
+    "e1464516d534c6f2e0a16bee": {
+      "item": {
+        "id": "e1464516d534c6f2e0a16bee",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "Inside the Rapidly Evolving World of GTA 6 Speedrunning",
+        "url": "https://ign.com/articles/inside-the-rapidly-evolving-world-of-gta-6-speedrunning",
+        "summary": "The tricks and glitches speedrunners are using to blast through GTA 6 as fast as possible.",
+        "published_at": "2026-12-21T13:21:40Z",
+        "content_hash": "ab5e72e776af3109a6614f0d",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "e1464516d534c6f2e0a16bee",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-goodtime-gear-01-1797859227304.jpg"
+      },
+      "first_seen": "2026-12-21T21:45:29Z",
+      "needs_eval": true
+    }
+  },
+  "persisted_at": "2026-12-21T21:45:29Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

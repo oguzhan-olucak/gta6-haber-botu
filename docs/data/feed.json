@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-21T13:21:16Z",
-    "last_run_at": "2026-12-21T13:21:16Z",
-    "last_successful_fetch_at": "2026-12-21T13:21:16Z",
+    "generated_at": "2026-12-21T21:45:29Z",
+    "last_run_at": "2026-12-21T21:45:29Z",
+    "last_successful_fetch_at": "2026-12-21T21:45:29Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 86,
+    "verified_total": 87,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 25,
+        "entries": 22,
         "relevant": 3,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 3,
+        "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 0,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "relevant": 5,
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 9,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 1,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 3,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 0,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "relevant": 3,
+        "checked_at": "2026-12-21T21:45:29Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-21T13:21:16Z"
+        "checked_at": "2026-12-21T21:45:29Z"
       }
     ]
   },
   "hero_id": "113ea8ed164753f4fc5d4460",
   "featured_ids": [
     "2cd7a44a3ab645af3dba1104",
-    "b0284e9bfd5858f60696cdbc"
+    "15fcb224f525a6f6bbfad79a"
   ],
   "items": [
+    {
+      "id": "15fcb224f525a6f6bbfad79a",
+      "title": "GTA 6’da Hikaye Modunu Tamamlayan Oyuncu Oranı Yüzde 11'e Düşük",
+      "summary": "IGN'e göre, GTA 6'nın ana hikayesini tamamlayan oyuncu oranının yalnızca %11 olduğu bildiriliyor. Bu da oyunun büyük bir kısmının hâlâ hikayeyi bitirmediği anlamına geliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-21T21:45:29Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-main-story-completion-rate-low"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/88",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-vice-city-style-01-1797875587854.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Only 11% of GTA 6 Players Have Completed the Main Story, IGN Reports",
+      "summary_en": "According to IGN, only about 11% of GTA 6 players have finished the main story, meaning roughly 90% are still working through it."
+    },
     {
       "id": "113ea8ed164753f4fc5d4460",
       "title": "Video Games Chronicle, GTA 6'nın VGC Yılın Oyunu 2026 olduğunu iddia ediyor",
@@ -1984,44 +2014,6 @@
       "image_credit": "Insider Gaming",
       "title_en": "GTA 6 Performs Better on Xbox Series X Than Base PS5",
       "summary_en": "Tests by Digital Foundry indicate that GTA 6 runs better on Xbox Series X than on the base PS5, according to reports. Two independent media outlets have published this finding."
-    },
-    {
-      "id": "a115d0cef3fed94181d7ad47",
-      "title": "CD Projekt Red, Witcher 4'ün GTA 5‑6 sıçramasına benzer bir atılım olacağını belirtti",
-      "summary": "CD Projekt Red, The Witcher 4'ün kalite ve teknoloji açısından The Witcher 3'ten GTA 5 ile GTA 6 arasındaki sıçramaya benzer bir atılım sunacağını söylediği bildiriliyor. Bu yorum, şirketin son çeyrek kazanç raporunda yer almış ve Eurogamer, IGN ve PC Gamer gibi birkaç medya organı tarafından aktarılmış.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-25T02:17:09Z",
-      "why_this_label": "3 bağımsız yayın: Eurogamer, PC Gamer, IGN",
-      "source_strength": 80,
-      "editorial_priority": 90,
-      "independent_origins": 3,
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/cd-projekt-red-cdpr-witcher-3-4-gta-5-6"
-        },
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/the-witcher-4-will-have-a-comparable-leap-from-gta-5-to-gta-6-says-cd-projekt-red"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/the-witcher/the-difference-between-the-witcher-3-and-witcher-4-will-be-comparable-to-that-of-gta-5-and-gta-6-cd-projekt-boss-says-i-mean-its-been-11-years"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/28",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assetsio.gnwcdn.com/ciri-the-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "image_credit": "Eurogamer",
-      "title_en": "CD Projekt Red says Witcher 4 will have a leap comparable to GTA 5‑6",
-      "summary_en": "CD Projekt Red is reported to have said that The Witcher 4 will deliver a quality and technology jump similar to the leap observed between GTA 5 and GTA 6. The comment appeared in the company's Q3 earnings report and was relayed by Eurogamer, IGN and PC Gamer."
     }
   ]
 }

@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-21T05:18:20Z",
-    "last_run_at": "2026-12-21T05:18:20Z",
-    "last_successful_fetch_at": "2026-12-21T05:18:20Z",
+    "generated_at": "2026-12-21T13:21:16Z",
+    "last_run_at": "2026-12-21T13:21:16Z",
+    "last_successful_fetch_at": "2026-12-21T13:21:16Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 85,
+    "verified_total": 86,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 29,
+        "entries": 25,
         "relevant": 3,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 3,
         "relevant": 0,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 1,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "relevant": 0,
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 11,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "relevant": 9,
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "relevant": 3,
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 2,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "relevant": 1,
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 5,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "relevant": 3,
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "checked_at": "2026-12-21T13:21:16Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-21T05:18:20Z"
+        "checked_at": "2026-12-21T13:21:16Z"
       }
     ]
   },
-  "hero_id": "2cd7a44a3ab645af3dba1104",
+  "hero_id": "113ea8ed164753f4fc5d4460",
   "featured_ids": [
-    "0ae157a29c9dc1c9203d8af0",
+    "2cd7a44a3ab645af3dba1104",
     "b0284e9bfd5858f60696cdbc"
   ],
   "items": [
+    {
+      "id": "113ea8ed164753f4fc5d4460",
+      "title": "Video Games Chronicle, GTA 6'nın VGC Yılın Oyunu 2026 olduğunu iddia ediyor",
+      "summary": "Video Games Chronicle, Rockstar'ın Grand Theft Auto 6 oyununu 2026 VGC Yılın Oyunu seçtiğini bildiriyor. Makalede oyunun modern bir başyapıt olduğu ve standartları ulaşılamaz seviyelere taşıdığı belirtiliyor. Ancak bu iddia resmi bir açıklamaya dayanmadığı için doğrulanmamış olarak kalıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-21T13:21:16Z",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/87",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://www.videogameschronicle.com/files/2026/12/game-of-the-year-2026.jpg",
+      "image_credit": "Video Games Chronicle",
+      "title_en": "Video Games Chronicle claims GTA 6 is VGC Game of the Year 2026",
+      "summary_en": "Video Games Chronicle reports that Rockstar's Grand Theft Auto 6 has been selected as VGC's Game of the Year 2026. The article describes the game as a modern masterpiece that raises standards to unattainable heights. However, this claim is not based on an official announcement and remains unverified."
+    },
     {
       "id": "2cd7a44a3ab645af3dba1104",
       "title": "Ken Levine, GTA 6'nın tüm sektöre ilham verdiğini söyledi",
@@ -1992,40 +2022,6 @@
       "image_credit": "Eurogamer",
       "title_en": "CD Projekt Red says Witcher 4 will have a leap comparable to GTA 5‑6",
       "summary_en": "CD Projekt Red is reported to have said that The Witcher 4 will deliver a quality and technology jump similar to the leap observed between GTA 5 and GTA 6. The comment appeared in the company's Q3 earnings report and was relayed by Eurogamer, IGN and PC Gamer."
-    },
-    {
-      "id": "a54a27009f9a0771700981d0",
-      "title": "Rockstar, GTA 6 PC port projesi Project Leonida’yı kapattı; liderler projeden ayrıldı",
-      "summary": "Eurogamer ve PC Gamer, Rockstar’ın Project Leonida adlı topluluk tabanlı GTA 6 PC port projesini kapattığını bildirdi. Projenin liderlerinin projeden ayrıldığı ve bazı katılımcıların devam etmeye çalıştığı iddia ediliyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-24T17:59:38Z",
-      "why_this_label": "2 bağımsız yayın: Eurogamer, PC Gamer",
-      "source_strength": 75,
-      "editorial_priority": 90,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/grand-theft-auto-6-project-leonida-discord-github-vanish"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/27",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assetsio.gnwcdn.com/gta-6-hackers.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "image_credit": "Eurogamer",
-      "title_en": "Rockstar shuts down Project Leonida GTA 6 PC port, leaders quit",
-      "summary_en": "Eurogamer and PC Gamer report that Rockstar has taken down the community-driven Project Leonida, an effort to bring GTA 6 to PC. The project’s leaders are said to have left, while some contributors continue working on it."
     }
   ]
 }

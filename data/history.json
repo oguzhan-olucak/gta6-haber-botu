@@ -6484,6 +6484,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-20T17:12:03Z",
       "message_id": 86
+    },
+    {
+      "content_id": "113ea8ed164753f4fc5d4460",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "Video Games Chronicle, GTA 6'nın VGC Yılın Oyunu 2026 olduğunu iddia ediyor",
+      "summary_tr": "Video Games Chronicle, Rockstar'ın Grand Theft Auto 6 oyununu 2026 VGC Yılın Oyunu seçtiğini bildiriyor. Makalede oyunun modern bir başyapıt olduğu ve standartları ulaşılamaz seviyelere taşıdığı belirtiliyor. Ancak bu iddia resmi bir açıklamaya dayanmadığı için doğrulanmamış olarak kalıyor.",
+      "title_en": "Video Games Chronicle claims GTA 6 is VGC Game of the Year 2026",
+      "summary_en": "Video Games Chronicle reports that Rockstar's Grand Theft Auto 6 has been selected as VGC's Game of the Year 2026. The article describes the game as a modern masterpiece that raises standards to unattainable heights. However, this claim is not based on an official announcement and remains unverified.",
+      "why_this_label": "Tek yayın: Video Games Chronicle",
+      "source_names": {
+        "https://videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026": "Video Games Chronicle"
+      },
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "publish_reason": "Tek yayın: Video Games Chronicle",
+      "independent_origins": [
+        "vgc"
+      ],
+      "source_urls": [
+        "https://videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026"
+      ],
+      "source_titles": [
+        "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026"
+      ],
+      "content_hashes": [
+        "493855e38e276c0b6e814cbf"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://www.videogameschronicle.com/files/2026/12/game-of-the-year-2026.jpg",
+      "image_credit": "Video Games Chronicle",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-21T13:21:16Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-21T13:21:16Z",
+      "message_id": 87
     }
   ]
 }

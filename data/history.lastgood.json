@@ -6652,6 +6652,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-21T21:45:29Z",
       "message_id": 88
+    },
+    {
+      "content_id": "2fbb9f27d498a3379e5d4f3a",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Jason Duvall'ın Gri Eşofmanının Satın Alınabileceği Yer",
+      "summary_tr": "IGN'e göre, GTA 6'da Jason Duvall'ın gri eşofmanını Ocean Beach'teki Endzone mağazasının önündeki manken üzerinden satın almak mümkün. Mağaza Ocean Beach bölgesinde yer alıyor.",
+      "title_en": "Where to Buy Jason Duvall’s Gray Sweatpants in GTA 6",
+      "summary_en": "According to IGN, Jason Duvall’s gray sweatpants can be purchased from the mannequin in front of the Endzone store in Ocean Beach in GTA 6. The store is located in the Ocean Beach area.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 75,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason"
+      ],
+      "source_titles": [
+        "GTA 6: Where to Find Those Gray Sweatpants for Jason"
+      ],
+      "content_hashes": [
+        "aff52d866bd72225ab2e658e"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/21/grand-theft-auto-vi-20261220183909-1797872285179.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-22T02:53:56Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-22T02:53:56Z",
+      "message_id": 89
     }
   ]
 }

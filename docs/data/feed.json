@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-21T21:45:29Z",
-    "last_run_at": "2026-12-21T21:45:29Z",
-    "last_successful_fetch_at": "2026-12-21T21:45:29Z",
+    "generated_at": "2026-12-22T02:53:56Z",
+    "last_run_at": "2026-12-22T02:53:56Z",
+    "last_successful_fetch_at": "2026-12-22T02:53:56Z",
     "active_sources": 11,
-    "sources_ok_last_run": 10,
-    "verified_total": 87,
+    "sources_ok_last_run": 8,
+    "verified_total": 88,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 22,
-        "relevant": 3,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "state": "error",
+        "entries": 0,
+        "relevant": 0,
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "ok",
-        "entries": 2,
+        "state": "error",
+        "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 5,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 9,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 3,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 1,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 3,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 3,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "relevant": 2,
+        "checked_at": "2026-12-22T02:53:56Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-21T21:45:29Z"
+        "checked_at": "2026-12-22T02:53:56Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "15fcb224f525a6f6bbfad79a"
   ],
   "items": [
+    {
+      "id": "2fbb9f27d498a3379e5d4f3a",
+      "title": "GTA 6'da Jason Duvall'ın Gri Eşofmanının Satın Alınabileceği Yer",
+      "summary": "IGN'e göre, GTA 6'da Jason Duvall'ın gri eşofmanını Ocean Beach'teki Endzone mağazasının önündeki manken üzerinden satın almak mümkün. Mağaza Ocean Beach bölgesinde yer alıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-22T02:53:56Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 75,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/89",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://assets-prd.ignimgs.com/2026/12/21/grand-theft-auto-vi-20261220183909-1797872285179.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Where to Buy Jason Duvall’s Gray Sweatpants in GTA 6",
+      "summary_en": "According to IGN, Jason Duvall’s gray sweatpants can be purchased from the mannequin in front of the Endzone store in Ocean Beach in GTA 6. The store is located in the Ocean Beach area."
+    },
     {
       "id": "15fcb224f525a6f6bbfad79a",
       "title": "GTA 6’da Hikaye Modunu Tamamlayan Oyuncu Oranı Yüzde 11'e Düşük",
@@ -1980,40 +2010,6 @@
       "image_credit": "Insider Gaming",
       "title_en": "Details on GTA 6 Chapter 2 mission list and final mission",
       "summary_en": "Insider Gaming reports a complete list of missions for GTA 6 Chapter 2. GamesRadar+ explains how the chapter's final mission works. These details come from media reports rather than an official announcement."
-    },
-    {
-      "id": "4c2ad4ec7692184abf5fe3e1",
-      "title": "GTA 6, Xbox Series X'te PS5'ten Daha İyi Çalışıyor",
-      "summary": "Digital Foundry tarafından yapılan testlerde, GTA 6'nın Xbox Series X sürümünün temel PS5 sürümüne göre daha iyi performans gösterdiği bildiriliyor. İki bağımsız medya kuruluşu bu bulguyu rapor etti.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-25T11:29:53Z",
-      "why_this_label": "2 bağımsız yayın: IGN, Insider Gaming",
-      "source_strength": 75,
-      "editorial_priority": 89,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/gta-6-runs-better-xbox-series-x"
-        },
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/gta-6-analysis-shows-ps5-version-suffers-substantially-more-frequent-frame-rate-drops-than-xbox-series-x-version-sparking-debate-about-sonys-plays-best-on-ps5-marketing"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/29",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/IMG_9386.jpeg",
-      "image_credit": "Insider Gaming",
-      "title_en": "GTA 6 Performs Better on Xbox Series X Than Base PS5",
-      "summary_en": "Tests by Digital Foundry indicate that GTA 6 runs better on Xbox Series X than on the base PS5, according to reports. Two independent media outlets have published this finding."
     }
   ]
 }

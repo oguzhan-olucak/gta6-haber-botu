@@ -1,56 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-21T21:45:29Z",
-  "last_successful_fetch_at": "2026-12-21T21:45:29Z",
+  "last_run_at": "2026-12-22T02:53:56Z",
+  "last_successful_fetch_at": "2026-12-22T02:53:56Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "21aaeeabbe40499b238ad63f": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "REVIEW_HELD",
-      "source": "insider_gaming"
-    },
-    "c93c23bd2cc560639549e068": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "644406d03b3d5780b46f008e": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "a815ea8b8d36e5917e246b1f": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "379439be27536e46cd7e3e48": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "fd48f7435b8bc2d6750fa328": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "5a22c211cb15680a5f0a7da4": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "a2d6f2622d52d2a4e796cdfe": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "d87a38a8980821303f2ca21f": {
-      "first_seen": "2026-12-12T01:24:42Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
     "5aa22bd03ca9b63684b3b05f": {
       "first_seen": "2026-12-12T15:49:39Z",
       "status": "USED",
@@ -623,7 +578,7 @@
     },
     "2fbb9f27d498a3379e5d4f3a": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "ign"
     },
     "a0f916bf12a4428838c71687": {
@@ -697,103 +652,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-21T21:45:29Z",
+      "checked_at": "2026-12-22T02:53:56Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
-      "ok": true,
-      "entries": 22,
-      "relevant": 3,
-      "new": 0,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "ok": false,
+      "error_class": "NETWORK_TRANSIENT",
+      "detail": "HTTP 503",
+      "http_status": 503,
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "take_two_google_news": {
-      "ok": true,
-      "entries": 2,
-      "relevant": 0,
-      "new": 0,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "ok": false,
+      "error_class": "NETWORK_TRANSIENT",
+      "detail": "HTTP 503",
+      "http_status": 503,
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 5,
-      "new": 5,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "new": 0,
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
-      "new": 3,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "new": 0,
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 1,
-      "new": 1,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "new": 0,
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 3,
-      "new": 3,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "relevant": 2,
+      "new": 0,
+      "checked_at": "2026-12-22T02:53:56Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-21T21:45:29Z"
+      "checked_at": "2026-12-22T02:53:56Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-04T08:16:45Z",
-      "sources_ok": 9,
-      "new_items": 15,
-      "published": 1,
-      "gemini_calls": 3,
-      "error_classes": [
-        "NETWORK_TRANSIENT",
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-04T17:12:07Z",
       "sources_ok": 10,
@@ -1757,30 +1690,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-22T02:53:56Z",
+      "sources_ok": 8,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "NETWORK_TRANSIENT",
+        "NETWORK_TRANSIENT",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "2fbb9f27d498a3379e5d4f3a": {
-      "item": {
-        "id": "2fbb9f27d498a3379e5d4f3a",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6: Where to Find Those Gray Sweatpants for Jason",
-        "url": "https://ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason",
-        "summary": "Here's where to buy Jason Duvall's gray sweatpants in GTA 6: head to Endzone in Ocean Beach and purchase them from the mannequin at the front of the store.",
-        "published_at": "2026-12-21T17:52:16Z",
-        "content_hash": "aff52d866bd72225ab2e658e",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "2fbb9f27d498a3379e5d4f3a",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/21/grand-theft-auto-vi-20261220183909-1797872285179.jpg"
-      },
-      "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
-    },
     "a0f916bf12a4428838c71687": {
       "item": {
         "id": "a0f916bf12a4428838c71687",
@@ -1950,7 +1883,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-21T21:45:29Z",
+  "persisted_at": "2026-12-22T02:53:56Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

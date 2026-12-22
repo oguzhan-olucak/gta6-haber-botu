@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-22T17:29:54Z",
-    "last_run_at": "2026-12-22T17:29:54Z",
-    "last_successful_fetch_at": "2026-12-22T17:29:54Z",
+    "generated_at": "2026-12-22T22:28:48Z",
+    "last_run_at": "2026-12-22T22:28:48Z",
+    "last_successful_fetch_at": "2026-12-22T22:28:48Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 90,
+    "verified_total": 91,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 23,
+        "entries": 21,
         "relevant": 3,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 4,
+        "entries": 5,
         "relevant": 0,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 6,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 4,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "relevant": 8,
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 1,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-22T17:29:54Z"
+        "checked_at": "2026-12-22T22:28:48Z"
       }
     ]
   },
-  "hero_id": "834d24d52b899f5c1aab8973",
+  "hero_id": "509e3a05e49fe71ee7c898d2",
   "featured_ids": [
-    "113ea8ed164753f4fc5d4460",
-    "15fcb224f525a6f6bbfad79a"
+    "834d24d52b899f5c1aab8973",
+    "113ea8ed164753f4fc5d4460"
   ],
   "items": [
+    {
+      "id": "509e3a05e49fe71ee7c898d2",
+      "title": "GTA 6 Oyuncularının Bir Karaktere Tepki Olarak Oyuncusuna Tehdit Mesajları Gönderdiği İddia Edildi",
+      "summary": "Basında yer alan haberlere göre, GTA 6'daki Boobie Ike karakterini canlandıran aktör, karakterinin Lucia'ya yönelik saygısız tavırları nedeniyle bazı oyunculardan nefret iletileri ve ölüm tehditleri aldı. İddialar tek bir medya kaynağının aktardığı detaylara dayanıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-22T22:28:48Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/92",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "GTA 6 Actor Reportedly Receives Threats Over Character's Behavior Toward Lucia",
+      "summary_en": "According to media reports, the actor portraying Boobie Ike in GTA 6 reportedly received hate messages and death threats because his character was disrespectful to Lucia. These claims are based on a report from a single media outlet."
+    },
     {
       "id": "a6321a515c4573736ef2516d",
       "title": "GTA 6 Harita Projesi Tamamlandı, Geliştiricilerin Yeni Planları",
@@ -1968,44 +1998,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "Manni L. Perez claims she worked on GTA 6 for almost a decade",
       "summary_en": "Actress Manni L. Perez says she spent nearly ten years working on GTA 6 and portrays the character Lucia. The claim was reported by Video Games Chronicle and IGN."
-    },
-    {
-      "id": "aea6c1981891bdfa108be973",
-      "title": "GTA 6, PS5'te Xbox Series X'e göre daha fazla kare düşüşü gösteriyor",
-      "summary": "Video Games Chronicle ve Eurogamer'ın yaptığı analizlere göre, GTA 6 Xbox Series X'te 30 fps hedefini daha istikrarlı tutarken, PlayStation 5'te daha sık kare düşüşleri yaşanıyor. Bu durum, PS5 Pro sahibi olmayan oyuncular için Xbox Series X'in daha iyi bir deneyim sunabileceğini gösteriyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-26T12:55:49Z",
-      "why_this_label": "2 bağımsız yayın: Eurogamer, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 88,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/news/gta-6-has-more-framerate-drops-on-ps5-than-xbox-series-x-according-to-analysis"
-        },
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/grand-theft-auto-6-frame-rate-xbox-series-x-ps5"
-        },
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/playstation-5-xbox-series-s-x-console-hardware-sales-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/32",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "GTA 6 shows more frame‑rate drops on PS5 than on Xbox Series X",
-      "summary_en": "According to analyses by Video Games Chronicle and Eurogamer, GTA 6 maintains its 30 fps target more consistently on Xbox Series X, while the PlayStation 5 experiences more frequent frame‑rate drops. This suggests that, for players without a PS5 Pro, Xbox Series X may provide a smoother experience."
     }
   ]
 }

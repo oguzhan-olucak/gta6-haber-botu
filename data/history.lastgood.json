@@ -6696,6 +6696,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-22T02:53:56Z",
       "message_id": 89
+    },
+    {
+      "content_id": "834d24d52b899f5c1aab8973",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "CURIOSITY",
+      "title_tr": "GTA 6’yı bitiren oyuncular çok az",
+      "summary_tr": "Eurogamer, GTA 6’nın çıkışından bir ay sonra oyunu tamamlayan oyuncu sayısının çok düşük olduğunu bildiriyor. Verilere göre, oyuncuların yalnızca küçük bir kısmı ana hikayeyi bitirmiş ve çoğu hâlâ Bölüm 3’te bulunuyor.",
+      "title_en": "Very few players have finished GTA 6",
+      "summary_en": "Eurogamer reports that, a little over a month after GTA 6’s release, only a small fraction of players have managed to finish the main story. Most players are still in Chapter 3, according to the data.",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_names": {
+        "https://eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies": "Eurogamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "publish_reason": "Tek yayın: Eurogamer",
+      "independent_origins": [
+        "eurogamer"
+      ],
+      "source_urls": [
+        "https://eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies"
+      ],
+      "source_titles": [
+        "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3"
+      ],
+      "content_hashes": [
+        "2e4cdf87691d41bf245a64a9"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-22T10:00:34Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-22T10:00:34Z",
+      "message_id": 90
     }
   ]
 }

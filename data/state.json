@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-22T02:53:56Z",
-  "last_successful_fetch_at": "2026-12-22T02:53:56Z",
+  "last_run_at": "2026-12-22T10:00:34Z",
+  "last_successful_fetch_at": "2026-12-22T10:00:34Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -620,6 +620,11 @@
       "first_seen": "2026-12-21T21:45:29Z",
       "status": "NEW",
       "source": "ign"
+    },
+    "834d24d52b899f5c1aab8973": {
+      "first_seen": "2026-12-22T10:00:34Z",
+      "status": "USED",
+      "source": "eurogamer"
     }
   },
   "digests_sent": [
@@ -643,7 +648,7 @@
     "2026-12-21T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-21T21:45:29Z",
+    "GEMINI_MODEL": "2026-12-22T10:00:34Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -652,100 +657,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z",
+      "checked_at": "2026-12-22T10:00:34Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
-      "ok": false,
-      "error_class": "NETWORK_TRANSIENT",
-      "detail": "HTTP 503",
-      "http_status": 503,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "ok": true,
+      "entries": 23,
+      "relevant": 3,
+      "new": 0,
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "take_two_google_news": {
-      "ok": false,
-      "error_class": "NETWORK_TRANSIENT",
-      "detail": "HTTP 503",
-      "http_status": 503,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "ok": true,
+      "entries": 3,
+      "relevant": 0,
+      "new": 0,
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 9,
-      "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "relevant": 10,
+      "new": 1,
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "checked_at": "2026-12-22T10:00:34Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-22T02:53:56Z"
+      "checked_at": "2026-12-22T10:00:34Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-04T17:12:07Z",
-      "sources_ok": 10,
-      "new_items": 22,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-04T23:59:08Z",
       "sources_ok": 10,
@@ -1711,6 +1697,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-22T10:00:34Z",
+      "sources_ok": 10,
+      "new_items": 1,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1883,7 +1888,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-22T02:53:56Z",
+  "persisted_at": "2026-12-22T10:00:34Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

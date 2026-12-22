@@ -6514,7 +6514,7 @@
       "content_hashes": [
         "493855e38e276c0b6e814cbf"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -6740,6 +6740,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-22T10:00:34Z",
       "message_id": 90
+    },
+    {
+      "content_id": "a6321a515c4573736ef2516d",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6 Harita Projesi Tamamlandı, Geliştiricilerin Yeni Planları",
+      "summary_tr": "IGN'e göre GTA 6 yayınlandıktan sonra yıllarca haritasını bir araya getiren topluluk projesi sona ermiş. Projenin arkasındaki ekip, artık yeni çalışmalar üzerinde yoğunlaşmayı planladıklarını bildiriyor.",
+      "title_en": "GTA 6 Mapping Project Completed, Developers Eye Next Steps",
+      "summary_en": "According to IGN, the community project that pieced together GTA 6’s map has concluded following the game’s release. The team behind the project is said to be focusing on new endeavors.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 77,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun"
+      ],
+      "source_titles": [
+        "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun"
+      ],
+      "content_hashes": [
+        "292c7d913937c954c7e2b703"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/22/gtavi-55-1797936668395.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-22T17:29:54Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-22T17:29:54Z",
+      "message_id": 91
     }
   ]
 }

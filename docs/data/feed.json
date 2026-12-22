@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-22T10:00:34Z",
-    "last_run_at": "2026-12-22T10:00:34Z",
-    "last_successful_fetch_at": "2026-12-22T10:00:34Z",
+    "generated_at": "2026-12-22T17:29:54Z",
+    "last_run_at": "2026-12-22T17:29:54Z",
+    "last_successful_fetch_at": "2026-12-22T17:29:54Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 89,
+    "verified_total": 90,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 23,
         "relevant": 3,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 3,
+        "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 5,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "relevant": 6,
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 3,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "relevant": 4,
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 1,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 3,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "relevant": 2,
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "relevant": 0,
+        "checked_at": "2026-12-22T17:29:54Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-22T10:00:34Z"
+        "checked_at": "2026-12-22T17:29:54Z"
       }
     ]
   },
   "hero_id": "834d24d52b899f5c1aab8973",
   "featured_ids": [
     "113ea8ed164753f4fc5d4460",
-    "2cd7a44a3ab645af3dba1104"
+    "15fcb224f525a6f6bbfad79a"
   ],
   "items": [
+    {
+      "id": "a6321a515c4573736ef2516d",
+      "title": "GTA 6 Harita Projesi Tamamlandı, Geliştiricilerin Yeni Planları",
+      "summary": "IGN'e göre GTA 6 yayınlandıktan sonra yıllarca haritasını bir araya getiren topluluk projesi sona ermiş. Projenin arkasındaki ekip, artık yeni çalışmalar üzerinde yoğunlaşmayı planladıklarını bildiriyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-22T17:29:54Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 77,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/91",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://assets-prd.ignimgs.com/2026/12/22/gtavi-55-1797936668395.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "GTA 6 Mapping Project Completed, Developers Eye Next Steps",
+      "summary_en": "According to IGN, the community project that pieced together GTA 6’s map has concluded following the game’s release. The team behind the project is said to be focusing on new endeavors."
+    },
     {
       "id": "834d24d52b899f5c1aab8973",
       "title": "GTA 6’yı bitiren oyuncular çok az",
@@ -1976,36 +2006,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "GTA 6 shows more frame‑rate drops on PS5 than on Xbox Series X",
       "summary_en": "According to analyses by Video Games Chronicle and Eurogamer, GTA 6 maintains its 30 fps target more consistently on Xbox Series X, while the PlayStation 5 experiences more frequent frame‑rate drops. This suggests that, for players without a PS5 Pro, Xbox Series X may provide a smoother experience."
-    },
-    {
-      "id": "29ce4481c5e8cd7300b0363a",
-      "title": "Spotify, GTA 6'da yer alan müziklerin dinlenme sayısında büyük artış olduğunu açıkladı",
-      "summary": "Spotify, GTA 6'da kullanılan müziklerin dinlenme sayısında büyük bir artış olduğunu gösteren verileri yayımladı. Raporda, on yıldan daha eski bir Carly Rae Jepsen şarkısının da yer aldığı belirtiliyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-26T03:09:57Z",
-      "why_this_label": "Tek yayın: IGN",
-      "source_strength": 55,
-      "editorial_priority": 79,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/spotify-reveals-massive-spike-in-streams-for-music-featured-in-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/31",
-      "reactions_total": null,
-      "location_id": "vice_city",
-      "region": "Vice City",
-      "image": "https://assets-prd.ignimgs.com/2026/11/25/eb1fd55d-3234-4275-bf63-9d4b3c91e9d7-1795648223400.png?width=1280&format=jpg&auto=webp&quality=80",
-      "image_credit": "IGN",
-      "title_en": "Spotify reports massive spike in streams for music featured in GTA 6",
-      "summary_en": "Spotify has released data showing a huge increase in streams for music featured in GTA 6. The report notes that a Carly Rae Jepsen song from over a decade ago is among the tracks."
     }
   ]
 }

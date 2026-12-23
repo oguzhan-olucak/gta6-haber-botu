@@ -6770,7 +6770,7 @@
       "content_hashes": [
         "292c7d913937c954c7e2b703"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -6960,6 +6960,90 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-23T17:11:21Z",
       "message_id": 95
+    },
+    {
+      "content_id": "0a8be35c1240929a3394d93b",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video"
+      ],
+      "source_titles": [
+        "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video"
+      ],
+      "content_hashes": [
+        "033ef7393740a09d59cba5f6"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-23T22:00:24Z"
+    },
+    {
+      "content_id": "b5a6be84afd32d8e5f4dedd8",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GamesRadar+, GTA 6 NPC'lerinin gerçek insan gibi olduğu iddia edildi",
+      "summary_tr": "GamesRadar+, GTA 6'da rastgele karşılaşılan NPC'lerin bazı yan karakterlerden daha iyi tasarlandığını bildiriyor. Makaleye göre geliştiriciler bu karakterlerin gerçek şehir sokaklarındaki insanları andırdığını düşünüyor. Ancak bu iddialar resmi bir açıklama içermiyor.",
+      "title_en": "GamesRadar+ claims GTA 6 NPCs feel like real city pedestrians",
+      "summary_en": "GamesRadar+ reports that random NPCs in GTA 6 are considered better designed than some side characters. The article suggests developers view these characters as resembling actual people you might meet on city streets. No official confirmation is provided.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable"
+      ],
+      "source_titles": [
+        "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\""
+      ],
+      "content_hashes": [
+        "e7e6dffe40f876e252610cb3"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/6QMGra5w44sXABQSE4nZoA-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-23T22:00:24Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-23T22:00:24Z",
+      "message_id": 96
     }
   ]
 }

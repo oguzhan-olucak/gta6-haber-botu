@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-23T02:56:47Z",
-  "last_successful_fetch_at": "2026-12-23T02:56:47Z",
+  "last_run_at": "2026-12-23T09:48:36Z",
+  "last_successful_fetch_at": "2026-12-23T09:48:36Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -558,17 +558,17 @@
     },
     "a0f916bf12a4428838c71687": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "91554d1400663799489074e0": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "d84acf7b7b06269c61d0245b": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "6c0afc33a3093dc24a3f8b29": {
@@ -578,22 +578,22 @@
     },
     "7bcd5595d1bb9f99cdedfec3": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "4f5dc4a8367dc44e8909b7ad": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "pcgamer"
     },
     "407a9f732ec8a03263a2c1c0": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "e1464516d534c6f2e0a16bee": {
       "first_seen": "2026-12-21T21:45:29Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "834d24d52b899f5c1aab8973": {
@@ -663,7 +663,7 @@
     },
     "31b399c4f3cea64801b8a2c8": {
       "first_seen": "2026-12-23T02:56:47Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "gamesradar"
     },
     "a2974e8dc53eb3ddc159ba05": {
@@ -694,7 +694,7 @@
     "2026-12-22T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-23T02:56:47Z",
+    "GEMINI_MODEL": "2026-12-23T09:48:36Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -703,99 +703,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z",
+      "checked_at": "2026-12-23T09:48:36Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 21,
+      "entries": 19,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 3,
+      "entries": 4,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 6,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 10,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 8,
-      "new": 1,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "new": 0,
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 2,
-      "new": 1,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "new": 0,
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-23T02:56:47Z"
+      "checked_at": "2026-12-23T09:48:36Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-05T22:51:42Z",
-      "sources_ok": 10,
-      "new_items": 3,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-06T03:51:47Z",
       "sources_ok": 10,
@@ -1752,6 +1734,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-23T09:48:36Z",
+      "sources_ok": 10,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1774,7 +1775,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/AJMTsqkfUACEPoAjMBhSpn-1920-80.jpg"
       },
       "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "91554d1400663799489074e0": {
       "item": {
@@ -1795,7 +1796,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/SP7nn8rYzBL4MseZshjQfX-1920-80.jpg"
       },
       "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "d84acf7b7b06269c61d0245b": {
       "item": {
@@ -1816,7 +1817,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "6c0afc33a3093dc24a3f8b29": {
       "item": {
@@ -1858,7 +1859,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg"
       },
       "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "4f5dc4a8367dc44e8909b7ad": {
       "item": {
@@ -1879,7 +1880,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/WRNjUyY6npkxtZDXyNy9hg-1920-80.jpg"
       },
       "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "407a9f732ec8a03263a2c1c0": {
       "item": {
@@ -1900,7 +1901,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/FLaPFevmcJErrd5x7opCcS-1920-80.jpg"
       },
       "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "e1464516d534c6f2e0a16bee": {
       "item": {
@@ -1921,7 +1922,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-goodtime-gear-01-1797859227304.jpg"
       },
       "first_seen": "2026-12-21T21:45:29Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "bdd3df61c6c8e78d78c17b14": {
       "item": {
@@ -2132,30 +2133,9 @@
       },
       "first_seen": "2026-12-22T22:28:48Z",
       "needs_eval": true
-    },
-    "31b399c4f3cea64801b8a2c8": {
-      "item": {
-        "id": "31b399c4f3cea64801b8a2c8",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away",
-        "summary": "\"To make so many systems sing together and a world so fully realised is a massive achievement\"",
-        "published_at": "2026-12-23T00:49:47Z",
-        "content_hash": "a72303963fbc83c577082eee",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "31b399c4f3cea64801b8a2c8",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/N6rB5F3mBGz4tn4FbYbZkF-1920-80.jpg"
-      },
-      "first_seen": "2026-12-23T02:56:47Z",
-      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-23T02:56:47Z",
+  "persisted_at": "2026-12-23T09:48:36Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

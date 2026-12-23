@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-23T02:56:47Z",
-    "last_run_at": "2026-12-23T02:56:47Z",
-    "last_successful_fetch_at": "2026-12-23T02:56:47Z",
+    "generated_at": "2026-12-23T09:48:36Z",
+    "last_run_at": "2026-12-23T09:48:36Z",
+    "last_successful_fetch_at": "2026-12-23T09:48:36Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 92,
+    "verified_total": 93,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 21,
+        "entries": 19,
         "relevant": 3,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 3,
+        "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 6,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 8,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 2,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-23T02:56:47Z"
+        "checked_at": "2026-12-23T09:48:36Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "113ea8ed164753f4fc5d4460"
   ],
   "items": [
+    {
+      "id": "31b399c4f3cea64801b8a2c8",
+      "title": "Peter Molyneux, GTA 6’nın nesiller boyu bir oyun olduğunu söylüyor",
+      "summary": "GamesRadar+ kaynağına göre, Fable yaratıcısı Peter Molyneux, GTA 6’nın “nesiller boyu bir başlık” olduğunu belirtti. Molyneux, oyunun çok sayıda sistemi bir arada çalıştırması ve tamamen gerçekleşmiş bir dünyaya sahip olmasını büyük bir başarı olarak nitelendiriyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "OTHER",
+      "category_tr": "Gündem",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-23T09:48:36Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 75,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/94",
+      "reactions_total": null,
+      "location_id": "vice_city",
+      "region": "Vice City",
+      "image": "https://cdn.mos.cms.futurecdn.net/N6rB5F3mBGz4tn4FbYbZkF-2560-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Peter Molyneux says GTA 6 is a ‘once in a generation’ title",
+      "summary_en": "According to GamesRadar+, Fable creator Peter Molyneux described GTA 6 as a “once in a generation” title. He praised the game’s ability to make many systems work together and its fully realized world as a massive achievement."
+    },
     {
       "id": "a2974e8dc53eb3ddc159ba05",
       "title": "PC Gamer, GTA 6 Online’da İstenen 6 Özelliği Paylaştı",
@@ -1960,40 +1990,6 @@
       "image_credit": "GamesRadar+",
       "title_en": "Rockstar North executive says GTA 6 players may reject criminal profile system",
       "summary_en": "Rockstar North co‑studio head Rob Nelson reportedly stated that some GTA 6 players might reject the new criminal profile system. He added that, despite this, players would still be able to do whatever they wanted in the game."
-    },
-    {
-      "id": "9015a4261bf9735d174d930a",
-      "title": "PS5'te GTA 6 Yağmur ve Fırtına İçin Çözüm Bulunduğu İddia Ediliyor",
-      "summary": "Rockstar, GTA 6 için ilk yama yayınladı ve hava çeşitliliği sorununu giderdiği bildirildi. Ancak bazı PS5 oyuncuları hâlâ aynı problemi yaşıyor ve bir yöntemle yağmur ve fırtınaların etkinleştirilebileceğini söylüyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-27T04:21:53Z",
-      "why_this_label": "2 bağımsız yayın: GamesRadar+, IGN",
-      "source_strength": 75,
-      "editorial_priority": 82,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/ps5-workaround-weather-gta-6"
-        },
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-players-fix-the-weather-system-themselves-after-rockstars-latest-patch-left-them-hanging-its-super-easy-and-takes-like-two-minutes"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/34",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-55-1795692345300.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "image_credit": "IGN",
-      "title_en": "PS5 Players Claim to Have Found a Fix for GTA 6 Weather",
-      "summary_en": "Rockstar released its first post‑launch patch for GTA 6, which was said to address the lack of weather variety. Yet some PS5 players report still experiencing the issue and claim a method exists to trigger rain and thunderstorms."
     }
   ]
 }

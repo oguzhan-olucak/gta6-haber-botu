@@ -6726,7 +6726,7 @@
       "content_hashes": [
         "2e4cdf87691d41bf245a64a9"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -6916,6 +6916,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-23T09:48:36Z",
       "message_id": 94
+    },
+    {
+      "content_id": "7c9053291500083a169a96c8",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "Diğer oyun geliştiricilerine göre GTA 6’nın en etkileyici yönü",
+      "summary_tr": "GamesRadar+, diğer oyun stüdyolarının Grand Theft Auto 6 hakkındaki görüşlerini aktarıyor. Kaynağa göre, geliştiriciler oyunun belirli bir yönünün özellikle etkileyici olduğunu belirtiyor, ancak bu iddialar resmi bir açıklama içermiyor.",
+      "title_en": "Other game developers say GTA 6’s most impressive aspect",
+      "summary_en": "GamesRadar+ reports comments from other game studios about Grand Theft Auto 6. According to the source, developers consider a particular aspect of the game especially impressive, but the claim lacks any official confirmation.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind"
+      ],
+      "source_titles": [
+        "The most impressive part of GTA 6, according to other game developers"
+      ],
+      "content_hashes": [
+        "e57b27c58b8f7f1f7296be89"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-23T17:11:21Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-23T17:11:21Z",
+      "message_id": 95
     }
   ]
 }

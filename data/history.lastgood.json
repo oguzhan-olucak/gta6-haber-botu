@@ -6814,7 +6814,7 @@
       "content_hashes": [
         "05b4dcc67b34a130199651b5"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -7044,6 +7044,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-23T22:00:24Z",
       "message_id": 96
+    },
+    {
+      "content_id": "036ea528f672c59ac502f2b5",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "CURIOSITY",
+      "title_tr": "IGN, GTA 6'nın Sürüş Sisteminin Forza'yı Geride Bıraktığını İddia Ediyor",
+      "summary_tr": "IGN, GTA 6'nın sürüş mekaniklerinin beş farklı açıdan Forza serisini geride bıraktığını bildiriyor. Ancak bir yönünün Forza'ya eşdeğer olmadığı da vurgulanıyor.",
+      "title_en": "IGN Claims GTA 6's Driving System Outpaces Forza",
+      "summary_en": "IGN reports that GTA 6's driving mechanics surpass Forza in five distinct ways, while noting one aspect where it does not match Forza.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt"
+      ],
+      "source_titles": [
+        "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)"
+      ],
+      "content_hashes": [
+        "af748788b28830b3da549abe"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/23/gta-6-petrolheads-18-1798021870838.png?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-24T02:25:47Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-24T02:25:47Z",
+      "message_id": 97
     }
   ]
 }

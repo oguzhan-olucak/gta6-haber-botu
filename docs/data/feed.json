@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-23T22:00:24Z",
-    "last_run_at": "2026-12-23T22:00:24Z",
-    "last_successful_fetch_at": "2026-12-23T22:00:24Z",
+    "generated_at": "2026-12-24T02:25:47Z",
+    "last_run_at": "2026-12-24T02:25:47Z",
+    "last_successful_fetch_at": "2026-12-24T02:25:47Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 95,
+    "verified_total": 96,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 18,
+        "entries": 17,
         "relevant": 3,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 4,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 7,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 2,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-23T22:00:24Z"
+        "checked_at": "2026-12-24T02:25:47Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "834d24d52b899f5c1aab8973"
   ],
   "items": [
+    {
+      "id": "036ea528f672c59ac502f2b5",
+      "title": "IGN, GTA 6'nın Sürüş Sisteminin Forza'yı Geride Bıraktığını İddia Ediyor",
+      "summary": "IGN, GTA 6'nın sürüş mekaniklerinin beş farklı açıdan Forza serisini geride bıraktığını bildiriyor. Ancak bir yönünün Forza'ya eşdeğer olmadığı da vurgulanıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "CURIOSITY",
+      "published_at": "2026-12-24T02:25:47Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/97",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://assets-prd.ignimgs.com/2026/12/23/gta-6-petrolheads-18-1798021870838.png?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "IGN Claims GTA 6's Driving System Outpaces Forza",
+      "summary_en": "IGN reports that GTA 6's driving mechanics surpass Forza in five distinct ways, while noting one aspect where it does not match Forza."
+    },
     {
       "id": "b5a6be84afd32d8e5f4dedd8",
       "title": "GamesRadar+, GTA 6 NPC'lerinin gerçek insan gibi olduğu iddia edildi",
@@ -1952,36 +1982,6 @@
       "image_credit": "IGN",
       "title_en": null,
       "summary_en": null
-    },
-    {
-      "id": "42dfdbc90f5ef373db130101",
-      "title": "Insider Gaming, GTA 6’da Hile Kodları Girişi İçin Rehber Yayınladı",
-      "summary": "Insider Gaming, GTA 6’da hile kodlarını nasıl gireceğinize dair bir rehber yayınladı. Makalede, oyunda kullanılabilecek hile kodlarının nasıl girileceği anlatılıyor; resmi bir doğrulama bulunmadığı belirtiliyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-28T04:16:08Z",
-      "why_this_label": "Tek yayın: Insider Gaming",
-      "source_strength": 55,
-      "editorial_priority": 77,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/how-to-enter-cheats-in-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/37",
-      "reactions_total": null,
-      "location_id": "grassrivers",
-      "region": "Grassrivers",
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-how-to-enter-cheats.jpg",
-      "image_credit": "Insider Gaming",
-      "title_en": "Insider Gaming Publishes Guide on Entering Cheat Codes in GTA 6",
-      "summary_en": "Insider Gaming released a guide on how to enter cheat codes in GTA 6. The article explains the steps to input cheat codes in the game, but no official confirmation of these codes is provided."
     }
   ]
 }

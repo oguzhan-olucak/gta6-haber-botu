@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-23T22:00:24Z",
-  "last_successful_fetch_at": "2026-12-23T22:00:24Z",
+  "last_run_at": "2026-12-24T02:25:47Z",
+  "last_successful_fetch_at": "2026-12-24T02:25:47Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -583,12 +583,12 @@
     },
     "b95f39ec325527dcd2e3dff2": {
       "first_seen": "2026-12-22T17:29:54Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "vgc"
     },
     "2c9e453ce31fee74c2d828c1": {
       "first_seen": "2026-12-22T17:29:54Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "509e3a05e49fe71ee7c898d2": {
@@ -660,6 +660,11 @@
       "first_seen": "2026-12-23T22:00:24Z",
       "status": "USED",
       "source": "gamesradar"
+    },
+    "036ea528f672c59ac502f2b5": {
+      "first_seen": "2026-12-24T02:25:47Z",
+      "status": "USED",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -685,7 +690,7 @@
     "2026-12-23T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-23T17:11:21Z",
+    "GEMINI_MODEL": "2026-12-24T02:25:47Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -694,100 +699,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z",
+      "checked_at": "2026-12-24T02:25:47Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 18,
+      "entries": 17,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 4,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 4,
       "new": 1,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 10,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 7,
-      "new": 1,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "new": 0,
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-23T22:00:24Z"
+      "checked_at": "2026-12-24T02:25:47Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-06T21:24:33Z",
-      "sources_ok": 10,
-      "new_items": 9,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-07T02:44:59Z",
       "sources_ok": 10,
@@ -1746,6 +1732,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-24T02:25:47Z",
+      "sources_ok": 10,
+      "new_items": 1,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1789,7 +1794,7 @@
         "image_url": "https://www.videogameschronicle.com/files/2026/12/rob-nelson-interview.jpg"
       },
       "first_seen": "2026-12-22T17:29:54Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "2c9e453ce31fee74c2d828c1": {
       "item": {
@@ -1810,7 +1815,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/y6x3K8dRdJxdpDXUL5bWJf-1920-80.jpg"
       },
       "first_seen": "2026-12-22T17:29:54Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "aeb8e5efcd5ba8afcb3e4072": {
       "item": {
@@ -1981,7 +1986,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-23T22:00:24Z",
+  "persisted_at": "2026-12-24T02:25:47Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

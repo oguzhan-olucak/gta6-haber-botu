@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-24T09:07:46Z",
-    "last_run_at": "2026-12-24T09:07:46Z",
-    "last_successful_fetch_at": "2026-12-24T09:07:46Z",
+    "generated_at": "2026-12-24T16:39:43Z",
+    "last_run_at": "2026-12-24T16:39:43Z",
+    "last_successful_fetch_at": "2026-12-24T16:39:43Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 97,
+    "verified_total": 98,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 17,
         "relevant": 4,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 10,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "relevant": 9,
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 7,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "relevant": 5,
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 2,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "relevant": 1,
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 0,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "relevant": 2,
+        "checked_at": "2026-12-24T16:39:43Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-24T09:07:46Z"
+        "checked_at": "2026-12-24T16:39:43Z"
       }
     ]
   },
   "hero_id": "7c9053291500083a169a96c8",
   "featured_ids": [
     "509e3a05e49fe71ee7c898d2",
-    "834d24d52b899f5c1aab8973"
+    "b5a6be84afd32d8e5f4dedd8"
   ],
   "items": [
+    {
+      "id": "52a9f38b60cdc804216190cf",
+      "title": "GTA 6’da Noel Gizli Nesneleri",
+      "summary": "GamesRadar+, GTA 6’da Leonida haritasında bulunabilecek birkaç Noel temalı gizli nesnenin yerlerini derlediği bildiriyor. Makaleye göre bu sırlar tatil döneminde keşfedilebilir.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-24T16:39:43Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-christmas"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/99",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://cdn.mos.cms.futurecdn.net/jiS68EdkwM64muE9ybWJd4-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "GTA 6 Christmas Easter Eggs Reported",
+      "summary_en": "GamesRadar+ reports that several Christmas-themed hidden items can be found in GTA 6’s Leonida map. According to the article, these secrets are discoverable during the holiday period."
+    },
     {
       "id": "f773330fd80a0d66fd69c256",
       "title": "GTA 6 oyuncusu, karakterinin davranışı nedeniyle ölüm tehditleri aldığını iddia ediyor",
@@ -1944,40 +1974,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "Walkthrough for GTA 6 Ocean Beach released",
       "summary_en": "Video Games Chronicle reports that a walkthrough for GTA 6's Ocean Beach area has been published. The article provides step‑by‑step instructions and tips for completing the section. No official confirmation of the content's accuracy is provided."
-    },
-    {
-      "id": "1708d1f73f43b46f92737bff",
-      "title": "GTA 6'da Pegassi Gold Rush Tempesta ve Gold Pegassi Lustrous Toros Araçlarının Nerede Bulunabileceği",
-      "summary": "Insider Gaming, GTA 6'da Blinged Up görevinde kullanılabilecek Pegassi Gold Rush Tempesta ve Gold Pegassi Lustrous Toros araçlarının konumlarına dair bir rehber yayınladı. Rehbere göre, bu araçların belirli bölgelerde bulunabileceği iddia ediliyor, ancak konumların kesinliği doğrulanmadı.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-28T21:07:28Z",
-      "why_this_label": "Tek yayın: Insider Gaming",
-      "source_strength": 55,
-      "editorial_priority": 81,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6"
-        },
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/39",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6-1024x576.png",
-      "image_credit": "Insider Gaming",
-      "title_en": null,
-      "summary_en": null
     }
   ]
 }

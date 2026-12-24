@@ -1,36 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-24T09:07:46Z",
-  "last_successful_fetch_at": "2026-12-24T09:07:46Z",
+  "last_run_at": "2026-12-24T16:39:43Z",
+  "last_successful_fetch_at": "2026-12-24T16:39:43Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "368f830ac5d3ab01aa79481f": {
-      "first_seen": "2026-12-14T09:57:04Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "cac6199adb0e7babe2d6118a": {
-      "first_seen": "2026-12-14T09:57:04Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "af8d778ee82aa7d1d678f89c": {
-      "first_seen": "2026-12-14T09:57:04Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "3ba7aae33a0a1fa3504d2c78": {
-      "first_seen": "2026-12-14T09:57:04Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "8978f1729f70ed0d39b62646": {
-      "first_seen": "2026-12-14T09:57:04Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
     "42240e9565f4ed0526f5fbe3": {
       "first_seen": "2026-12-15T07:33:10Z",
       "status": "REVIEW_HELD",
@@ -598,17 +573,17 @@
     },
     "aeb8e5efcd5ba8afcb3e4072": {
       "first_seen": "2026-12-22T22:28:48Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "9c313a1fa8be48e67beec430": {
       "first_seen": "2026-12-22T22:28:48Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "d97c17090de6c05a277931a3": {
       "first_seen": "2026-12-22T22:28:48Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "ec2a182492b2d18d4b6c5d0a": {
@@ -665,10 +640,24 @@
       "first_seen": "2026-12-24T02:25:47Z",
       "status": "USED",
       "source": "ign"
+    },
+    "e130d655bfec79452a3b2089": {
+      "first_seen": "2026-12-24T16:39:43Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "2cc75d463f3abdb66085afab": {
+      "first_seen": "2026-12-24T16:39:43Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "52a9f38b60cdc804216190cf": {
+      "first_seen": "2026-12-24T16:39:43Z",
+      "status": "USED",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
-    "2026-11-16T06",
     "2026-11-16T18",
     "2026-11-17T06",
     "2026-11-17T18",
@@ -687,10 +676,11 @@
     "2026-12-20T18",
     "2026-12-21T06",
     "2026-12-22T18",
-    "2026-12-23T18"
+    "2026-12-23T18",
+    "2026-12-24T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-24T09:07:46Z",
+    "GEMINI_MODEL": "2026-12-24T16:39:43Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -699,7 +689,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z",
+      "checked_at": "2026-12-24T16:39:43Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -707,92 +697,73 @@
       "entries": 17,
       "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 4,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 10,
+      "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 7,
-      "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "relevant": 5,
+      "new": 1,
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
+      "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 0,
-      "new": 0,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "relevant": 2,
+      "new": 2,
+      "checked_at": "2026-12-24T16:39:43Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-24T09:07:46Z"
+      "checked_at": "2026-12-24T16:39:43Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-07T12:11:45Z",
-      "sources_ok": 10,
-      "new_items": 4,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-08T02:23:37Z",
       "sources_ok": 10,
@@ -1751,72 +1722,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-24T16:39:43Z",
+      "sources_ok": 10,
+      "new_items": 3,
+      "published": 1,
+      "gemini_calls": 3,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:ok",
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "bdd3df61c6c8e78d78c17b14": {
-      "item": {
-        "id": "bdd3df61c6c8e78d78c17b14",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Ken Levine: The Big Interview to Close Out 2026 and Look Ahead to Judas in 2027",
-        "url": "https://ign.com/articles/ken-levine-the-big-interview-to-close-out-2026-and-look-ahead-to-judas-in-2027",
-        "summary": "Last week, following a long-awaited update on Judas in the form of a new trailer that gave us a release year – 2027 – I spoke to its creator, game director, and legendary game designer Ken Levine for an hour about a wide range of topics. Judas was of course the main focus, but our conversation also covered Levine's thoughts on AI use in game development, his involvement (or lack thereof...mostly) in the just-announced BioShock remake, what he thinks of GTA 6 from his game-designer perspective, and much more.",
-        "published_at": "2026-12-22T14:30:00Z",
-        "content_hash": "a7f8042085f187c4cf9144e0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "bdd3df61c6c8e78d78c17b14",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/21/kenlevine-neverescapingbioshock-blogroll-1797888355511.jpg"
-      },
-      "first_seen": "2026-12-22T17:29:54Z",
-      "needs_eval": false
-    },
-    "b95f39ec325527dcd2e3dff2": {
-      "item": {
-        "id": "b95f39ec325527dcd2e3dff2",
-        "source_id": "vgc",
-        "source_name": "Video Games Chronicle",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "vgc",
-        "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
-        "url": "https://videogameschronicle.com/features/rockstar-explains-gta-6-ending",
-        "summary": "Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6",
-        "published_at": "2026-12-22T10:48:29Z",
-        "content_hash": "c503d18c308d0e81b9b0fed7",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "b95f39ec325527dcd2e3dff2",
-        "image_url": "https://www.videogameschronicle.com/files/2026/12/rob-nelson-interview.jpg"
-      },
-      "first_seen": "2026-12-22T17:29:54Z",
-      "needs_eval": false
-    },
-    "2c9e453ce31fee74c2d828c1": {
-      "item": {
-        "id": "2c9e453ce31fee74c2d828c1",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "What is the GTA 6 Apple Farm garage code to get the Declasse Applesauce Bobcat?",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-apple-farm-garage-code-orchard",
-        "summary": "To find the code at Farmer Scrumpy's Red Apple Orchard in GTA 6, you need to check out a magazine hidden in a barn loft",
-        "published_at": "2026-12-22T09:57:04Z",
-        "content_hash": "07e95753a81414d07c5b4823",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "2c9e453ce31fee74c2d828c1",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/y6x3K8dRdJxdpDXUL5bWJf-1920-80.jpg"
-      },
-      "first_seen": "2026-12-22T17:29:54Z",
-      "needs_eval": false
-    },
     "aeb8e5efcd5ba8afcb3e4072": {
       "item": {
         "id": "aeb8e5efcd5ba8afcb3e4072",
@@ -1836,7 +1765,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-gun-1797959430619.jpg"
       },
       "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "9c313a1fa8be48e67beec430": {
       "item": {
@@ -1857,7 +1786,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-bruised-1797971760039.jpg"
       },
       "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "d97c17090de6c05a277931a3": {
       "item": {
@@ -1878,7 +1807,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/22/cara-delevingne-loves-gta-6-1797969600944.jpg"
       },
       "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "ec2a182492b2d18d4b6c5d0a": {
       "item": {
@@ -1965,7 +1894,7 @@
       "needs_eval": false
     }
   },
-  "persisted_at": "2026-12-24T09:07:46Z",
+  "persisted_at": "2026-12-24T16:39:43Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

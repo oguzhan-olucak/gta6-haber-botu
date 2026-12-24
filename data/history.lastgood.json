@@ -6902,7 +6902,7 @@
       "content_hashes": [
         "a72303963fbc83c577082eee"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -7132,6 +7132,130 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-24T09:07:46Z",
       "message_id": 98
+    },
+    {
+      "content_id": "e130d655bfec79452a3b2089",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Çalınan Araçların Takip Cihazlarını Kaldırma Mekaniği İddiası",
+      "summary_tr": "Insider Gaming tarafından yayımlanan bir haberde, GTA 6'da yer alacak üst düzey araçların takip cihazlarının kaldırılarak kaydedilebileceği öne sürüldü. Bu oynanış detayına dair resmî bir onaylama bulunmuyor.",
+      "title_en": "Claim Highlights Mechanic for Removing Trackers from Stolen Cars in GTA 6",
+      "summary_en": "A report by Insider Gaming claims that players may be able to remove trackers from high-end stolen cars to register them in GTA 6. There is currently no official confirmation regarding this gameplay feature.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/register-advanced-tracker-cars-gta-6": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/register-advanced-tracker-cars-gta-6"
+      ],
+      "source_titles": [
+        "How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers"
+      ],
+      "content_hashes": [
+        "b62bf85f496fbc4b693b7aaf"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Model needs_review=true döndürdü",
+      "created_at": "2026-12-24T16:39:43Z"
+    },
+    {
+      "content_id": "2cc75d463f3abdb66085afab",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Jason ve Lucia'nın Sağlık, Odak ve Dayanıklılık İstatistiklerini Kalıcı Olarak Artırma Yöntemleri",
+      "summary_tr": "Insider Gaming, GTA 6'da Jason ve Lucia'nın sağlık, odak ve dayanıklılık gibi istatistiklerini kalıcı olarak artırabileceği iddia edilen gizli görev ve yöntemlerden bahsediyor. Ancak bu yöntemlerin doğruluğu resmi olarak teyit edilmemiş.",
+      "title_en": "How to Permanently Boost Jason and Lucia's Health, Focus and Stamina in GTA 6",
+      "summary_en": "Insider Gaming reports that there are secret missions and methods that can permanently raise Jason and Lucia's health, focus and stamina in GTA 6. The validity of these methods has not been officially confirmed.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/gta-6-permanent-stat-boost": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/gta-6-permanent-stat-boost"
+      ],
+      "source_titles": [
+        "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location"
+      ],
+      "content_hashes": [
+        "36de4548de5cde4dc11e207c"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-24T16:39:43Z"
+    },
+    {
+      "content_id": "52a9f38b60cdc804216190cf",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6’da Noel Gizli Nesneleri",
+      "summary_tr": "GamesRadar+, GTA 6’da Leonida haritasında bulunabilecek birkaç Noel temalı gizli nesnenin yerlerini derlediği bildiriyor. Makaleye göre bu sırlar tatil döneminde keşfedilebilir.",
+      "title_en": "GTA 6 Christmas Easter Eggs Reported",
+      "summary_en": "GamesRadar+ reports that several Christmas-themed hidden items can be found in GTA 6’s Leonida map. According to the article, these secrets are discoverable during the holiday period.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-christmas": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-christmas"
+      ],
+      "source_titles": [
+        "All the GTA 6 Christmas easter eggs to enjoy this holiday"
+      ],
+      "content_hashes": [
+        "5dfff2f98b5e36c5e24d16bc"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jiS68EdkwM64muE9ybWJd4-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-24T16:39:43Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-24T16:39:43Z",
+      "message_id": 99
     }
   ]
 }

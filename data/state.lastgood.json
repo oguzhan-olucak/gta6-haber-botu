@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-24T16:39:43Z",
-  "last_successful_fetch_at": "2026-12-24T16:39:43Z",
+  "last_run_at": "2026-12-24T21:35:25Z",
+  "last_successful_fetch_at": "2026-12-24T21:35:25Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -655,6 +655,11 @@
       "first_seen": "2026-12-24T16:39:43Z",
       "status": "USED",
       "source": "gamesradar"
+    },
+    "cef5c9638f1384af5dbe26e6": {
+      "first_seen": "2026-12-24T21:35:25Z",
+      "status": "USED",
+      "source": "gamesradar"
     }
   },
   "digests_sent": [
@@ -689,7 +694,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z",
+      "checked_at": "2026-12-24T21:35:25Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -697,92 +702,73 @@
       "entries": 17,
       "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 4,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 5,
+      "relevant": 4,
       "new": 1,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
-      "relevant": 2,
+      "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
-      "new": 2,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "new": 0,
+      "checked_at": "2026-12-24T21:35:25Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-24T16:39:43Z"
+      "checked_at": "2026-12-24T21:35:25Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-08T02:23:37Z",
-      "sources_ok": 10,
-      "new_items": 26,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-08T13:30:32Z",
       "sources_ok": 10,
@@ -1743,158 +1729,29 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-24T21:35:25Z",
+      "sources_ok": 10,
+      "new_items": 1,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
-  "candidate_pool": {
-    "aeb8e5efcd5ba8afcb3e4072": {
-      "item": {
-        "id": "aeb8e5efcd5ba8afcb3e4072",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-        "url": "https://ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
-        "summary": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6.",
-        "published_at": "2026-12-22T21:04:15Z",
-        "content_hash": "40ed5c3c2d20b5303c980577",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "aeb8e5efcd5ba8afcb3e4072",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-gun-1797959430619.jpg"
-      },
-      "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": false
-    },
-    "9c313a1fa8be48e67beec430": {
-      "item": {
-        "id": "9c313a1fa8be48e67beec430",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
-        "url": "https://ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
-        "summary": "Rockstar Games attempted to have GTA 6's endgame take place after the events of the main story, but felt it wasn't working.",
-        "published_at": "2026-12-22T21:01:23Z",
-        "content_hash": "75209a9c9cdbc42d3bed67d9",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "9c313a1fa8be48e67beec430",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-bruised-1797971760039.jpg"
-      },
-      "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": false
-    },
-    "d97c17090de6c05a277931a3": {
-      "item": {
-        "id": "d97c17090de6c05a277931a3",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "Cara Delevingne Loves GTA 6 So Much That She's Played 55 Hours, Even Taking Her PS5 on Flights for Work",
-        "url": "https://ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours-even-taking-her-ps5-on-flights-for-work",
-        "summary": "Model, actress, and singer-songwriter Cara Delevingne is a big GTA 6 fan, saying she’s sunk 55 hours into the game despite her hectic schedule as an A-List star.",
-        "published_at": "2026-12-22T20:04:12Z",
-        "content_hash": "fe32f74af3535fe0b90fe2f7",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "d97c17090de6c05a277931a3",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/22/cara-delevingne-loves-gta-6-1797969600944.jpg"
-      },
-      "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": false
-    },
-    "ec2a182492b2d18d4b6c5d0a": {
-      "item": {
-        "id": "ec2a182492b2d18d4b6c5d0a",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "On the Heels of GTA 6, Fable Picked the Perfect Moment To Return",
-        "url": "https://ign.com/articles/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-return",
-        "summary": "GTA 6 has made us rethink what open world games can be. 2027's Fable, with its ambitious approach to simulating an entire world of NPCs with likes and dislikes, will arrive at exactly the right time.",
-        "published_at": "2026-12-22T18:00:00Z",
-        "content_hash": "7fc6e73de98a2f98b5d8d536",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "ec2a182492b2d18d4b6c5d0a",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-fable-blogroll-1797349002603.jpg"
-      },
-      "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": false
-    },
-    "1fc94288c0554bd0b514c068": {
-      "item": {
-        "id": "1fc94288c0554bd0b514c068",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "How to trigger the GTA 6 Satan encounter and go to Hell",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight",
-        "summary": "Here's how to find the Hell House in GTA 6 and begin the secret Devil encounter",
-        "published_at": "2026-12-22T17:41:22Z",
-        "content_hash": "4f49ddf975c697152e1d361d",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "1fc94288c0554bd0b514c068",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/2tji6DLmJfwPwKvbiE8C7a-1920-80.jpg"
-      },
-      "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": false
-    },
-    "2187ac89b76f82245eca0f2c": {
-      "item": {
-        "id": "2187ac89b76f82245eca0f2c",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Where to find the Peewees Billboards in GTA 6 to get a unique outfit and free food",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards",
-        "summary": "A Snapmatic competition for Mr Enigma asks you to locate GTA 6 Peewees Billboards, with a special cap and t-shirt as your prize",
-        "published_at": "2026-12-22T17:39:17Z",
-        "content_hash": "fd252fdbafffdd23c7910506",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "2187ac89b76f82245eca0f2c",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/WnmCH9aKCo2sCAC7a8xZKm-1920-80.jpg"
-      },
-      "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": false
-    },
-    "f50254eb1dbac2e059de952e": {
-      "item": {
-        "id": "f50254eb1dbac2e059de952e",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "GTA 6's final safehouse is \"poetic beauty,\" Rockstar lead says, because \"it's got everything\" except \"your freedom\"",
-        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom",
-        "summary": "\"it’s got everything that a selfish GTA player would want\"",
-        "published_at": "2026-12-22T17:35:47Z",
-        "content_hash": "a95884e54f2bf717103a68e6",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f50254eb1dbac2e059de952e",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/xTuS7DgX2V4XLag6TCRu2Y-1920-80.jpg"
-      },
-      "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": false
-    }
-  },
-  "persisted_at": "2026-12-24T16:39:43Z",
+  "candidate_pool": {},
+  "persisted_at": "2026-12-24T21:35:25Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

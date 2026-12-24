@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-24T16:39:43Z",
-    "last_run_at": "2026-12-24T16:39:43Z",
-    "last_successful_fetch_at": "2026-12-24T16:39:43Z",
+    "generated_at": "2026-12-24T21:35:25Z",
+    "last_run_at": "2026-12-24T21:35:25Z",
+    "last_successful_fetch_at": "2026-12-24T21:35:25Z",
     "active_sources": 11,
     "sources_ok_last_run": 10,
-    "verified_total": 98,
+    "verified_total": 99,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 17,
         "relevant": 4,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 9,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "relevant": 4,
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "pcgamer",
@@ -81,8 +81,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 2,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "relevant": 1,
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-24T16:39:43Z"
+        "checked_at": "2026-12-24T21:35:25Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "b5a6be84afd32d8e5f4dedd8"
   ],
   "items": [
+    {
+      "id": "cef5c9638f1384af5dbe26e6",
+      "title": "Rockstar yöneticisinin favori GTA 6 detayı: NPC'lere köpek dışkısı atmak",
+      "summary": "GamesRadar+, bir Rockstar yöneticisinin GTA 6'da NPC'lere köpek dışkısı atma özelliğini favori bir detay olarak gösterdiğini iddia ediyor. Ancak bu bilginin resmi bir açıklama olmadığını ve doğrulanmadığını belirtiyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "CURIOSITY",
+      "published_at": "2026-12-24T21:35:25Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/100",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://cdn.mos.cms.futurecdn.net/2DieKQqcS5yobuLfWXm93e-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "52a9f38b60cdc804216190cf",
       "title": "GTA 6’da Noel Gizli Nesneleri",
@@ -1944,36 +1974,6 @@
       "image_credit": "Insider Gaming",
       "title_en": "Claims of Naked Lucia Glitches and Sexual Content in GTA 6",
       "summary_en": "Insider Gaming claims that GTA 6 includes naked Lucia glitches and guides for sexual content, but no official confirmation has been provided."
-    },
-    {
-      "id": "cb9b0752fb3f6a4ddcdaed87",
-      "title": "GTA 6 Ocean Beach bölümü için yol haritası yayınlandı",
-      "summary": "Video Games Chronicle sitesinde, GTA 6’nın Ocean Beach bölümü için bir walkthrough yayınlandığı bildiriliyor. Yazıda, bölümü tamamlamak için izlenebilecek adımlar ve ipuçları yer alıyor. Ancak içeriğin doğruluğu ve resmi onayı belirtilmemiş.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-29T02:22:13Z",
-      "why_this_label": "Tek yayın: Video Games Chronicle",
-      "source_strength": 55,
-      "editorial_priority": 80,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/40",
-      "reactions_total": null,
-      "location_id": "vice_city",
-      "region": "Vice City",
-      "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-ocean-beach-mission-walkthrough-7.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "Walkthrough for GTA 6 Ocean Beach released",
-      "summary_en": "Video Games Chronicle reports that a walkthrough for GTA 6's Ocean Beach area has been published. The article provides step‑by‑step instructions and tips for completing the section. No official confirmation of the content's accuracy is provided."
     }
   ]
 }

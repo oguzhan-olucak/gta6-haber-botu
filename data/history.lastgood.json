@@ -6946,7 +6946,7 @@
       "content_hashes": [
         "e57b27c58b8f7f1f7296be89"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -7256,6 +7256,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-24T16:39:43Z",
       "message_id": 99
+    },
+    {
+      "content_id": "cef5c9638f1384af5dbe26e6",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "CURIOSITY",
+      "title_tr": "Rockstar yöneticisinin favori GTA 6 detayı: NPC'lere köpek dışkısı atmak",
+      "summary_tr": "GamesRadar+, bir Rockstar yöneticisinin GTA 6'da NPC'lere köpek dışkısı atma özelliğini favori bir detay olarak gösterdiğini iddia ediyor. Ancak bu bilginin resmi bir açıklama olmadığını ve doğrulanmadığını belirtiyor.",
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites"
+      ],
+      "source_titles": [
+        "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites"
+      ],
+      "content_hashes": [
+        "3fa692cc6bc578fdc7dc0150"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/2DieKQqcS5yobuLfWXm93e-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-24T21:35:25Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-24T21:35:25Z",
+      "message_id": 100
     }
   ]
 }

@@ -6858,7 +6858,7 @@
       "content_hashes": [
         "49a9ab06bb74a598039552b6"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -7088,6 +7088,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-24T02:25:47Z",
       "message_id": 97
+    },
+    {
+      "content_id": "f773330fd80a0d66fd69c256",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6 oyuncusu, karakterinin davranışı nedeniyle ölüm tehditleri aldığını iddia ediyor",
+      "summary_tr": "IGN, GTA 6'da Mike Forbs karakterini canlandıran Boobie Ike'in, karakterinin Lucia'ya yönelik tutumundan dolayı ölüm tehditleri aldığını söylediğini bildiriyor. Oyuncunun bu iddiası medya tarafından rapor edilmiş, ancak resmi bir doğrulama bulunmuyor.",
+      "title_en": "GTA 6 actor claims he received death threats over his character's behavior",
+      "summary_en": "IGN reports that Boobie Ike, who portrays Mike Forbs in GTA 6, says he has received death threats because of how his character treats Lucia. The claim is reported by the media but lacks official confirmation.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 66,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs"
+      ],
+      "source_titles": [
+        "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia"
+      ],
+      "content_hashes": [
+        "e6969b3796afe8453c8a0cf0"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/23/boobie-ike-03-1798022315049.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-24T09:07:46Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-24T09:07:46Z",
+      "message_id": 98
     }
   ]
 }

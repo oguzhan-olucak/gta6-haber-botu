@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-24T02:25:47Z",
-  "last_successful_fetch_at": "2026-12-24T02:25:47Z",
+  "last_run_at": "2026-12-24T09:07:46Z",
+  "last_successful_fetch_at": "2026-12-24T09:07:46Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -613,22 +613,22 @@
     },
     "ec2a182492b2d18d4b6c5d0a": {
       "first_seen": "2026-12-22T22:28:48Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "1fc94288c0554bd0b514c068": {
       "first_seen": "2026-12-22T22:28:48Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "2187ac89b76f82245eca0f2c": {
       "first_seen": "2026-12-22T22:28:48Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "f50254eb1dbac2e059de952e": {
       "first_seen": "2026-12-22T22:28:48Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "31b399c4f3cea64801b8a2c8": {
@@ -648,7 +648,7 @@
     },
     "f773330fd80a0d66fd69c256": {
       "first_seen": "2026-12-23T17:11:21Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "ign"
     },
     "0a8be35c1240929a3394d93b": {
@@ -690,7 +690,7 @@
     "2026-12-23T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-24T02:25:47Z",
+    "GEMINI_MODEL": "2026-12-24T09:07:46Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -699,100 +699,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z",
+      "checked_at": "2026-12-24T09:07:46Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
       "entries": 17,
-      "relevant": 3,
+      "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 4,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 4,
-      "new": 1,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "relevant": 3,
+      "new": 0,
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 10,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "pcgamer": {
       "ok": true,
       "entries": 50,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-24T02:25:47Z"
+      "checked_at": "2026-12-24T09:07:46Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-07T02:44:59Z",
-      "sources_ok": 10,
-      "new_items": 5,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-07T12:11:45Z",
       "sources_ok": 10,
@@ -1751,6 +1732,25 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-24T09:07:46Z",
+      "sources_ok": 10,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1899,7 +1899,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-fable-blogroll-1797349002603.jpg"
       },
       "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "1fc94288c0554bd0b514c068": {
       "item": {
@@ -1920,7 +1920,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/2tji6DLmJfwPwKvbiE8C7a-1920-80.jpg"
       },
       "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "2187ac89b76f82245eca0f2c": {
       "item": {
@@ -1941,7 +1941,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/WnmCH9aKCo2sCAC7a8xZKm-1920-80.jpg"
       },
       "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "f50254eb1dbac2e059de952e": {
       "item": {
@@ -1962,31 +1962,10 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/xTuS7DgX2V4XLag6TCRu2Y-1920-80.jpg"
       },
       "first_seen": "2026-12-22T22:28:48Z",
-      "needs_eval": true
-    },
-    "f773330fd80a0d66fd69c256": {
-      "item": {
-        "id": "f773330fd80a0d66fd69c256",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
-        "url": "https://ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
-        "summary": "GTA 6's Mike Forbs is the latest actor to receive hate messages over the actions of the fictional character he portrays.",
-        "published_at": "2026-12-23T11:30:45Z",
-        "content_hash": "e6969b3796afe8453c8a0cf0",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f773330fd80a0d66fd69c256",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/23/boobie-ike-03-1798022315049.jpg"
-      },
-      "first_seen": "2026-12-23T17:11:21Z",
-      "needs_eval": true
+      "needs_eval": false
     }
   },
-  "persisted_at": "2026-12-24T02:25:47Z",
+  "persisted_at": "2026-12-24T09:07:46Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

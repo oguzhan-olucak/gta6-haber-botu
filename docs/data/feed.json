@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-25T16:28:20Z",
-    "last_run_at": "2026-12-25T16:28:20Z",
-    "last_successful_fetch_at": "2026-12-25T16:28:20Z",
+    "generated_at": "2026-12-25T21:37:59Z",
+    "last_run_at": "2026-12-25T21:37:59Z",
+    "last_successful_fetch_at": "2026-12-25T21:37:59Z",
     "active_sources": 11,
-    "sources_ok_last_run": 10,
-    "verified_total": 100,
+    "sources_ok_last_run": 9,
+    "verified_total": 101,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 16,
+        "entries": 18,
         "relevant": 3,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "gamesradar",
@@ -73,16 +73,16 @@
         "state": "ok",
         "entries": 50,
         "relevant": 5,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "pcgamer",
         "name": "PC Gamer",
         "trust_class": "ESTABLISHED_MEDIA",
-        "state": "ok",
-        "entries": 50,
-        "relevant": 1,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "state": "error",
+        "entries": 0,
+        "relevant": 0,
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 3,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-25T16:28:20Z"
+        "checked_at": "2026-12-25T21:37:59Z"
       }
     ]
   },
-  "hero_id": "7c9053291500083a169a96c8",
+  "hero_id": "beb3593c3c8547d246b6b1ff",
   "featured_ids": [
     "b5a6be84afd32d8e5f4dedd8",
     "967c78ea7f72fc1ad86604c3"
   ],
   "items": [
+    {
+      "id": "beb3593c3c8547d246b6b1ff",
+      "title": "Insider Gaming, GTA 6 Bölümlerini En Kötüden En İyiye Sıraladı",
+      "summary": "Insider Gaming, GTA 6’nın beş tam bölümünü kendi değerlendirmesine göre sıralamış. Sıralamaya göre yalnızca bir bölüm en iyi olarak gösteriliyor. Makale, bölümlerin içerik yoğunluğunu ve kalitesini tartışıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "OTHER",
+      "category_tr": "Gündem",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-25T21:37:59Z",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-chapters-ranked"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/102",
+      "reactions_total": null,
+      "location_id": "vice_city",
+      "region": "Vice City",
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/GTA-6-Police.jpg",
+      "image_credit": "Insider Gaming",
+      "title_en": "Insider Gaming Ranks GTA 6 Chapters from Worst to Best",
+      "summary_en": "Insider Gaming has ranked the five full chapters of GTA 6 according to its own assessment. According to the ranking, only one chapter is considered the best. The article discusses the content depth and quality of each chapter."
+    },
     {
       "id": "967c78ea7f72fc1ad86604c3",
       "title": "GamesRadar+ GTA 6 bölümlerini oynama rehberi önerdi",
@@ -1944,36 +1974,6 @@
       "image_credit": "IGN",
       "title_en": "Red Dead Redemption 2 hits new Steam player peak as fans await GTA 6 PC port",
       "summary_en": "Red Dead Redemption 2 has reached a new player peak on Steam. This development has sparked excitement among the community awaiting an announcement of a GTA 6 PC port from Rockstar Games. No official statement about a GTA 6 PC port has been reported."
-    },
-    {
-      "id": "f2618e99d5765e1aed375a2f",
-      "title": "GTA 6’da Yüksek Çözünürlük Tasarımının Etkisi",
-      "summary": "Eurogamer, GTA 6’nın yüksek çözünürlük (fidelity) odaklı tasarımının oyunun estetik ve anlam yönünü nasıl etkilediğini tartışıyor. Yazar, güzelliğin sadece görsel öğelerle sınırlı olmadığını, bağlamın da önemli olduğunu belirtiyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-29T18:54:20Z",
-      "why_this_label": "Tek yayın: Eurogamer",
-      "source_strength": 55,
-      "editorial_priority": 78,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/gta-6-fidelity-design-beauty"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/42",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "image_credit": "Eurogamer",
-      "title_en": "GTA 6 Shows How Fidelity Becomes Game Design",
-      "summary_en": "Eurogamer discusses how GTA 6’s focus on high fidelity may influence the game’s aesthetic and meaning. The author argues that beauty in games is not only about visual polish but also about context, suggesting that GTA 6 could exemplify this idea."
     }
   ]
 }

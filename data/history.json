@@ -7030,7 +7030,7 @@
       "content_hashes": [
         "e7e6dffe40f876e252610cb3"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",

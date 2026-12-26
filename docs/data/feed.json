@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-26T15:18:06Z",
-    "last_run_at": "2026-12-26T15:18:06Z",
-    "last_successful_fetch_at": "2026-12-26T15:18:06Z",
+    "generated_at": "2026-12-26T19:30:31Z",
+    "last_run_at": "2026-12-26T19:30:31Z",
+    "last_successful_fetch_at": "2026-12-26T19:30:31Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 102,
+    "verified_total": 103,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 17,
         "relevant": 2,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 3,
+        "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 7,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T15:18:06Z"
+        "checked_at": "2026-12-26T19:30:31Z"
       }
     ]
   },
   "hero_id": "3d2056bfd410e3afdf2b0899",
   "featured_ids": [
     "beb3593c3c8547d246b6b1ff",
-    "967c78ea7f72fc1ad86604c3"
+    "9877b737f3364538398c2430"
   ],
   "items": [
+    {
+      "id": "9877b737f3364538398c2430",
+      "title": "GTA 6’nın sadece insanlar tarafından yapılabileceği ve yapay zekiye karşı argüman olduğu iddia ediliyor",
+      "summary": "GamesRadar+ bir makalesinde, geliştiricilerin Grand Theft Auto 6’nın uzun vadeli etkilerini incelerken, oyunun sadece insanlar tarafından yapılabileceğini ve yapay zekaya karşı bir argüman niteliğinde olduğunu belirttiklerini bildiriyor. Bu görüşlerin ne kadar yaygın olduğu ve somut örnekler ise makalede yer almıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "CURIOSITY",
+      "published_at": "2026-12-26T19:30:31Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/104",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://cdn.mos.cms.futurecdn.net/STwJ4Uwt5q6Ra52GeeQJ7T-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "GTA 6 Said to Be Only Human-Made and an Argument Against AI",
+      "summary_en": "GamesRadar+ reports that developers, while examining Grand Theft Auto 6's long‑term impact, claim the game can only be made by humans and serves as an argument against artificial intelligence. The article does not provide details on how widespread this view is or concrete examples."
+    },
     {
       "id": "3d2056bfd410e3afdf2b0899",
       "title": "Rockstar, GTA 6 Online RP Sunucuları İçin “SixM” Ticari Markasını Tescilledi",
@@ -1944,36 +1974,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": null,
       "summary_en": null
-    },
-    {
-      "id": "5f6233131852f42ae66171bf",
-      "title": "Red Dead Redemption 2, Steam'de eşsiz eşzamanlı oyuncu rekoru kırdı",
-      "summary": "Eurogamer, PC oyuncularının GTA 6'ya odaklandığını belirterek, Red Dead Redemption 2'nin Steam üzerindeki eşzamanlı oyuncu sayısının tüm zamanların en yüksek seviyesine ulaştığını bildiriyor. Bu artışın GTA 6 beklentileriyle ilişkili olduğu iddia ediliyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-30T10:02:06Z",
-      "why_this_label": "Tek yayın: Eurogamer",
-      "source_strength": 55,
-      "editorial_priority": 82,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/44",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "image_credit": "Eurogamer",
-      "title_en": "Red Dead Redemption 2 Sets Record for Highest Concurrent Players on Steam",
-      "summary_en": "Eurogamer reports that while PC players focus on GTA 6, Red Dead Redemption 2 has reached its all‑time peak concurrent player count on Steam. The surge is said to be linked to anticipation for GTA 6."
     }
   ]
 }

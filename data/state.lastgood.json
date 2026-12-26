@@ -1,71 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-26T08:30:38Z",
-  "last_successful_fetch_at": "2026-12-26T08:30:38Z",
+  "last_run_at": "2026-12-26T15:18:06Z",
+  "last_successful_fetch_at": "2026-12-26T15:18:06Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "120ea238f1ae8238c9effce6": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "30aa661de8922014c59adf2d": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "eurogamer"
-    },
-    "ab28d9749b65edb7c154c17b": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "USED",
-      "source": "eurogamer"
-    },
-    "42d599d48b29838c5cce1b11": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "fce88eeba5330580a59f6f62": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "6794772f9667237a4d1db4bf": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "5f74c00334746efa83759e05": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "b6c43a92728bd557450b5cab": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "4bdf6572944e65d27aa29617": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "4b910da69580094611a240de": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "DUPLICATE",
-      "source": "vgc"
-    },
-    "aa9a023070ee779d672989ae": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "50e2902806d7905b5873415d": {
-      "first_seen": "2026-12-16T14:39:49Z",
-      "status": "HELD",
-      "source": "ign"
-    },
     "89a43e53231c6d245c300dc0": {
       "first_seen": "2026-12-16T22:23:07Z",
       "status": "USED",
@@ -515,6 +455,21 @@
       "first_seen": "2026-12-25T21:37:59Z",
       "status": "USED",
       "source": "insider_gaming"
+    },
+    "5e8fe0d0d70a75853e953482": {
+      "first_seen": "2026-12-26T15:18:06Z",
+      "status": "REVIEW_HELD",
+      "source": "gamesradar"
+    },
+    "3d2056bfd410e3afdf2b0899": {
+      "first_seen": "2026-12-26T15:18:06Z",
+      "status": "USED",
+      "source": "gamesradar"
+    },
+    "3042e13b77301bf617787413": {
+      "first_seen": "2026-12-26T15:18:06Z",
+      "status": "NEW",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -540,7 +495,7 @@
     "2026-12-24T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-26T01:48:07Z",
+    "GEMINI_MODEL": "2026-12-26T15:18:06Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -549,101 +504,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z",
+      "checked_at": "2026-12-26T15:18:06Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 18,
+      "entries": 17,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 5,
+      "entries": 3,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 5,
-      "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "relevant": 7,
+      "new": 2,
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
-      "relevant": 1,
+      "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 3,
-      "new": 0,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "relevant": 2,
+      "new": 1,
+      "checked_at": "2026-12-26T15:18:06Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-26T08:30:38Z"
+      "checked_at": "2026-12-26T15:18:06Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-12T01:24:42Z",
-      "sources_ok": 10,
-      "new_items": 9,
-      "published": 1,
-      "gemini_calls": 2,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-12T15:49:39Z",
       "sources_ok": 10,
@@ -1590,10 +1525,53 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-26T15:18:06Z",
+      "sources_ok": 9,
+      "new_items": 3,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
-  "candidate_pool": {},
-  "persisted_at": "2026-12-26T08:30:38Z",
+  "candidate_pool": {
+    "3042e13b77301bf617787413": {
+      "item": {
+        "id": "3042e13b77301bf617787413",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Can You Make Vicki Naked in GTA 6? Strip Club Scene, Romance & Relationship Details",
+        "url": "https://insider-gaming.com/vicki-gta-6",
+        "summary": "Vicki is one of the stars in GTA 6 Chapter 2, so find out if she can be romanced, naked, or anything else. The post Can You Make Vicki Naked in GTA 6? Strip Club Scene, Romance & Relationship Details appeared first on Insider Gaming .",
+        "published_at": "2026-12-26T12:00:00Z",
+        "content_hash": "732e412304ab592fc65ae7b7",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "3042e13b77301bf617787413",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-26T15:18:06Z",
+      "needs_eval": true
+    }
+  },
+  "persisted_at": "2026-12-26T15:18:06Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

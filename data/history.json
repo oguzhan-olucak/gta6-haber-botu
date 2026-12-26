@@ -7468,6 +7468,90 @@
       "publish_status": "REJECTED",
       "publish_error": "Model geçerli JSON döndürmedi",
       "created_at": "2026-12-26T01:48:07Z"
+    },
+    {
+      "content_id": "5e8fe0d0d70a75853e953482",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "CURIOSITY",
+      "title_tr": "GTA 6'da Leonida'daki gizli görev ve sırlar ortaya çıktı",
+      "summary_tr": "GamesRadar+, GTA 6'da Leonida adlı bölgede bulunabilecek gizli görev ve sırların bir derlemesini sunduğu bildiriliyor. Ancak bu bilgiler resmi olarak doğrulanmadığı için kesinlik taşımıyor.",
+      "title_en": "Hidden missions and secrets reportedly found in GTA 6’s Leonida",
+      "summary_en": "GamesRadar+ reports a collection of hidden missions and secrets that may exist in the Leonida area of GTA 6. The details have not been officially confirmed.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-secrets": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/gta-6-secrets"
+      ],
+      "source_titles": [
+        "The best secrets in GTA 6 that Rockstar don't tell you about"
+      ],
+      "content_hashes": [
+        "46af6c3f1a5cb28af4c2102e"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-26T15:18:06Z"
+    },
+    {
+      "content_id": "3d2056bfd410e3afdf2b0899",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "Rockstar, GTA 6 Online RP Sunucuları İçin “SixM” Ticari Markasını Tescilledi",
+      "summary_tr": "GamesRadar+ haberine göre Rockstar Games, \"SixM\" adını ticari marka olarak tescillemiş. Bu adın GTA 6 Online için yeni bir rol‑oyna (RP) sunucusu projesine işaret edebileceği belirtiliyor, ancak resmi bir açıklama bulunmuyor.",
+      "title_en": "Rockstar trademarks “SixM” amid speculation about GTA 6 Online role‑play servers",
+      "summary_en": "According to GamesRadar+, Rockstar Games has trademarked the name “SixM”. The filing is said to hint at a possible GTA 6 Online role‑play server project, though no official confirmation has been made.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm"
+      ],
+      "source_titles": [
+        "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\""
+      ],
+      "content_hashes": [
+        "c684f87e84ebbf108d79db8e"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-26T15:18:06Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-26T15:18:06Z",
+      "message_id": 103
     }
   ]
 }

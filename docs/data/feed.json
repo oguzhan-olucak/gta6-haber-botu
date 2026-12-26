@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-26T08:30:38Z",
-    "last_run_at": "2026-12-26T08:30:38Z",
-    "last_successful_fetch_at": "2026-12-26T08:30:38Z",
+    "generated_at": "2026-12-26T15:18:06Z",
+    "last_run_at": "2026-12-26T15:18:06Z",
+    "last_successful_fetch_at": "2026-12-26T15:18:06Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 101,
+    "verified_total": 102,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 18,
+        "entries": 17,
         "relevant": 2,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 5,
+        "entries": 3,
         "relevant": 0,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "relevant": 7,
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "vgc",
@@ -90,8 +90,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 1,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "relevant": 0,
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 3,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "relevant": 2,
+        "checked_at": "2026-12-26T15:18:06Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T08:30:38Z"
+        "checked_at": "2026-12-26T15:18:06Z"
       }
     ]
   },
-  "hero_id": "beb3593c3c8547d246b6b1ff",
+  "hero_id": "3d2056bfd410e3afdf2b0899",
   "featured_ids": [
-    "967c78ea7f72fc1ad86604c3",
-    "cef5c9638f1384af5dbe26e6"
+    "beb3593c3c8547d246b6b1ff",
+    "967c78ea7f72fc1ad86604c3"
   ],
   "items": [
+    {
+      "id": "3d2056bfd410e3afdf2b0899",
+      "title": "Rockstar, GTA 6 Online RP Sunucuları İçin “SixM” Ticari Markasını Tescilledi",
+      "summary": "GamesRadar+ haberine göre Rockstar Games, \"SixM\" adını ticari marka olarak tescillemiş. Bu adın GTA 6 Online için yeni bir rol‑oyna (RP) sunucusu projesine işaret edebileceği belirtiliyor, ancak resmi bir açıklama bulunmuyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-26T15:18:06Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/103",
+      "reactions_total": null,
+      "location_id": "grassrivers",
+      "region": "Grassrivers",
+      "image": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Rockstar trademarks “SixM” amid speculation about GTA 6 Online role‑play servers",
+      "summary_en": "According to GamesRadar+, Rockstar Games has trademarked the name “SixM”. The filing is said to hint at a possible GTA 6 Online role‑play server project, though no official confirmation has been made."
+    },
     {
       "id": "beb3593c3c8547d246b6b1ff",
       "title": "Insider Gaming, GTA 6 Bölümlerini En Kötüden En İyiye Sıraladı",
@@ -1944,36 +1974,6 @@
       "image_credit": "Eurogamer",
       "title_en": "Red Dead Redemption 2 Sets Record for Highest Concurrent Players on Steam",
       "summary_en": "Eurogamer reports that while PC players focus on GTA 6, Red Dead Redemption 2 has reached its all‑time peak concurrent player count on Steam. The surge is said to be linked to anticipation for GTA 6."
-    },
-    {
-      "id": "98183ceb21eeaf7baf1397be",
-      "title": "Red Dead Redemption 2, Steam’de yeni oyuncu zirvesine ulaştı; GTA 6 PC portu bekleniyor",
-      "summary": "Red Dead Redemption 2, Steam platformunda yeni bir oyuncu sayısı zirvesine ulaşmış. Bu gelişme, Rockstar Games’in GTA 6’nın PC sürümünü duyurmasını bekleyen topluluk içinde heyecan yaratıyor. Ancak GTA 6 PC portu hakkında resmi bir açıklama bulunmadığı bildiriliyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "FACTUAL",
-      "published_at": "2026-11-30T01:15:38Z",
-      "why_this_label": "Tek yayın: IGN",
-      "source_strength": 55,
-      "editorial_priority": 78,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/43",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "image_credit": "IGN",
-      "title_en": "Red Dead Redemption 2 hits new Steam player peak as fans await GTA 6 PC port",
-      "summary_en": "Red Dead Redemption 2 has reached a new player peak on Steam. This development has sparked excitement among the community awaiting an announcement of a GTA 6 PC port from Rockstar Games. No official statement about a GTA 6 PC port has been reported."
     }
   ]
 }

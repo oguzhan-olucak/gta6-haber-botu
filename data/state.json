@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-25T21:37:59Z",
-  "last_successful_fetch_at": "2026-12-25T21:37:59Z",
+  "last_run_at": "2026-12-26T01:48:07Z",
+  "last_successful_fetch_at": "2026-12-26T01:48:07Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -608,7 +608,7 @@
     },
     "91cc7a570b8647d705233d2b": {
       "first_seen": "2026-12-25T16:28:20Z",
-      "status": "NEW",
+      "status": "REJECTED",
       "source": "insider_gaming"
     },
     "beb3593c3c8547d246b6b1ff": {
@@ -640,7 +640,7 @@
     "2026-12-24T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-25T16:28:20Z",
+    "GEMINI_MODEL": "2026-12-26T01:48:07Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
   },
   "source_status": {
@@ -649,7 +649,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z",
+      "checked_at": "2026-12-26T01:48:07Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -657,94 +657,73 @@
       "entries": 18,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 4,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "new": 0,
+      "checked_at": "2026-12-26T01:48:07Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-25T21:37:59Z"
+      "checked_at": "2026-12-26T01:48:07Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-10T16:00:21Z",
-      "sources_ok": 10,
-      "new_items": 9,
-      "published": 1,
-      "gemini_calls": 3,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-11T08:00:26Z",
       "sources_ok": 10,
@@ -1694,32 +1673,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-26T01:48:07Z",
+      "sources_ok": 9,
+      "new_items": 0,
+      "published": 0,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
-  "candidate_pool": {
-    "91cc7a570b8647d705233d2b": {
-      "item": {
-        "id": "91cc7a570b8647d705233d2b",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Can You Make Mandy Naked in GTA 6? Romance & Relationship Details",
-        "url": "https://insider-gaming.com/mandy-naked-gta-6",
-        "summary": "If your thoughts have wandered down a bad road and you've got certain naked questions about Mandy in GTA 6, we have the answers. The post Can You Make Mandy Naked in GTA 6? Romance & Relationship Details appeared first on Insider Gaming .",
-        "published_at": "2026-12-25T12:00:00Z",
-        "content_hash": "b2cc1be4e9f90e4104f8d0b5",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "91cc7a570b8647d705233d2b",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-25T16:28:20Z",
-      "needs_eval": true
-    }
-  },
-  "persisted_at": "2026-12-25T21:37:59Z",
+  "candidate_pool": {},
+  "persisted_at": "2026-12-26T01:48:07Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

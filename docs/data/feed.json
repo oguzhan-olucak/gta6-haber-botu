@@ -3,9 +3,9 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-25T21:37:59Z",
-    "last_run_at": "2026-12-25T21:37:59Z",
-    "last_successful_fetch_at": "2026-12-25T21:37:59Z",
+    "generated_at": "2026-12-26T01:48:07Z",
+    "last_run_at": "2026-12-26T01:48:07Z",
+    "last_successful_fetch_at": "2026-12-26T01:48:07Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
     "verified_total": 101,
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 18,
         "relevant": 3,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 4,
         "relevant": 0,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 5,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 3,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,14 +109,14 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-25T21:37:59Z"
+        "checked_at": "2026-12-26T01:48:07Z"
       }
     ]
   },
   "hero_id": "beb3593c3c8547d246b6b1ff",
   "featured_ids": [
-    "b5a6be84afd32d8e5f4dedd8",
-    "967c78ea7f72fc1ad86604c3"
+    "967c78ea7f72fc1ad86604c3",
+    "cef5c9638f1384af5dbe26e6"
   ],
   "items": [
     {

@@ -7414,7 +7414,7 @@
       "content_hashes": [
         "80e3891c4d759111aa737a26"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -7596,6 +7596,130 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-26T19:30:31Z",
       "message_id": 104
+    },
+    {
+      "content_id": "040c8d62b4c2975550e32c9a",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Efsane Snapmatic Hayvanlarının Konumları",
+      "summary_tr": "Insider Gaming, GTA 6’da bulunan efsanevi Snapmatic hayvanlarının konumlarını derledi. Makaleye göre her hayvanın bulunduğu yer belirtilmiş, ancak bu bilgiler resmi olarak doğrulanmadı.",
+      "title_en": "Locations of Legendary Snapmatic Animals in GTA 6",
+      "summary_en": "Insider Gaming has compiled a list of where the legendary Snapmatic animals can be found in GTA 6. The article details each location and notes that the information has not been officially confirmed.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals"
+      ],
+      "source_titles": [
+        "Every Snapmatic Animal Location In GTA 6—Hunting Legendary Animals"
+      ],
+      "content_hashes": [
+        "d397349b9f5d240f9750c93e"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-26T23:02:10Z"
+    },
+    {
+      "content_id": "d69e0a2898e185d2f53c3f08",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6’da %100 Tamamlama Rehberi ve “A Long Road” Troféüsi",
+      "summary_tr": "Insider Gaming, GTA 6’da %100 tamamlama elde etmek ve “A Long Road” trofeüsünü kazanmak için izlenmesi gereken adımları içeren bir rehber yayınladı.",
+      "title_en": "GTA 6 100% Completion Guide and “A Long Road” Trophy",
+      "summary_en": "Insider Gaming published a guide outlining the steps needed to achieve 100% completion in GTA 6 and earn the “A Long Road” trophy.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy"
+      ],
+      "source_titles": [
+        "GTA 6 100% Completion Walkthrough—A Long Road Trophy & Achievement Guide"
+      ],
+      "content_hashes": [
+        "9f6ce18b1f703fdcfbf8448c"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-26T23:02:10Z"
+    },
+    {
+      "content_id": "0dde1e551eece4ab1e581170",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "CURIOSITY",
+      "title_tr": "GTA 6'da bulunan tüm Easter Egg'ler ve konumları",
+      "summary_tr": "Insider Gaming, Grand Theft Auto 6'da şu ana kadar keşfedilen tüm Easter Egg'lerin bir listesini yayınladı. Yazıda, bu gizli öğelerin nerede bulunduğu ve nasıl bulunacağı anlatılıyor, ancak yeni keşiflerin eklenebileceği belirtiliyor.",
+      "title_en": "All Discovered GTA 6 Easter Eggs and Their Locations",
+      "summary_en": "Insider Gaming published a list of every Easter Egg discovered so far in Grand Theft Auto 6, detailing where each hidden item is located and how to find it. The article notes that additional discoveries may be added in the future.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/every-easter-egg-gta-6-locations": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/every-easter-egg-gta-6-locations"
+      ],
+      "source_titles": [
+        "Every Easter Egg In GTA 6—Locations & How To Find Them"
+      ],
+      "content_hashes": [
+        "7c5c2178139212ad15a71de5"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://insider-gaming.com/wp-content/uploads/2026/09/Jason_and_Lucia_09-scaled.jpg",
+      "image_credit": "Insider Gaming",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-26T23:02:10Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-26T23:02:10Z",
+      "message_id": 105
     }
   ]
 }

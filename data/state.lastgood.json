@@ -1,56 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-26T19:30:31Z",
-  "last_successful_fetch_at": "2026-12-26T19:30:31Z",
+  "last_run_at": "2026-12-26T23:02:10Z",
+  "last_successful_fetch_at": "2026-12-26T23:02:10Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "89a43e53231c6d245c300dc0": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "ac317895e2c208a5795e5b9e": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "7f9d52e76be083527b955d89": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "7130e42d102dfdc03993e61f": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "REVIEW_HELD",
-      "source": "gamesradar"
-    },
-    "206f5aca7057435b1987dfc2": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "44edced855835f306c518159": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "a165b0a371a0365f61e843b0": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "abeabe1c481719bcc792ee84": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "HELD",
-      "source": "pcgamer"
-    },
-    "562538fbe4049d7b3042fd3a": {
-      "first_seen": "2026-12-16T22:23:07Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
     "995c9011a79efcd09ab8313d": {
       "first_seen": "2026-12-17T02:37:07Z",
       "status": "REVIEW_HELD",
@@ -480,6 +435,51 @@
       "first_seen": "2026-12-26T19:30:31Z",
       "status": "USED",
       "source": "gamesradar"
+    },
+    "f3bc36b8778b04d40c3c49f7": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "DUPLICATE",
+      "source": "insider_gaming"
+    },
+    "040c8d62b4c2975550e32c9a": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "d69e0a2898e185d2f53c3f08": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "0dde1e551eece4ab1e581170": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "USED",
+      "source": "insider_gaming"
+    },
+    "a9aefa8053f1cb3fd639b063": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "5f148955dff4d0dc4cd89800": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "9b7186a4638aa068a9b62ca3": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "ca144c8e6137e0ce5c0560f1": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "60de28d7db47b3c09b25d85d": {
+      "first_seen": "2026-12-26T23:02:10Z",
+      "status": "NEW",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
@@ -505,8 +505,9 @@
     "2026-12-24T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-26T15:18:06Z",
-    "TELEGRAM_AUTH": "2026-11-17T12:02:46Z"
+    "GEMINI_MODEL": "2026-12-26T23:02:10Z",
+    "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
+    "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
   "source_status": {
     "rockstar_newswire_html": {
@@ -514,7 +515,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T19:30:31Z",
+      "checked_at": "2026-12-26T23:02:10Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -522,92 +523,73 @@
       "entries": 17,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 4,
+      "entries": 3,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 7,
-      "new": 1,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "new": 0,
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "vgc": {
-      "ok": true,
-      "entries": 10,
-      "relevant": 0,
-      "new": 0,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "ok": false,
+      "error_class": "AUTH_PERMISSION",
+      "detail": "HTTP 403",
+      "http_status": 403,
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
-      "new": 1,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "relevant": 10,
+      "new": 9,
+      "checked_at": "2026-12-26T23:02:10Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-26T19:30:31Z"
+      "checked_at": "2026-12-26T23:02:10Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-13T06:22:07Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-13T21:59:52Z",
       "sources_ok": 10,
@@ -1557,6 +1539,29 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-26T23:02:10Z",
+      "sources_ok": 8,
+      "new_items": 9,
+      "published": 1,
+      "gemini_calls": 3,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "AUTH_PERMISSION",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1580,9 +1585,114 @@
       },
       "first_seen": "2026-12-26T15:18:06Z",
       "needs_eval": true
+    },
+    "a9aefa8053f1cb3fd639b063": {
+      "item": {
+        "id": "a9aefa8053f1cb3fd639b063",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+        "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6",
+        "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one. The post All Illegal Operations Locations & Key Valuables In GTA 6 appeared first on Insider Gaming .",
+        "published_at": "2026-12-26T20:25:54Z",
+        "content_hash": "14c8fe1cd0b43b494c2981ca",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a9aefa8053f1cb3fd639b063",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-26T23:02:10Z",
+      "needs_eval": true
+    },
+    "5f148955dff4d0dc4cd89800": {
+      "item": {
+        "id": "5f148955dff4d0dc4cd89800",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Every Chapter & Story Mission In GTA 6—Game Length, Explained",
+        "url": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained",
+        "summary": "Here's the full rundown of Grand Theft Auto 6's campaign, including every chapter and main story mission in the game. The post Every Chapter & Story Mission In GTA 6—Game Length, Explained appeared first on Insider Gaming .",
+        "published_at": "2026-12-26T20:24:00Z",
+        "content_hash": "44d64721c3feb364c7b6978b",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "5f148955dff4d0dc4cd89800",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-26T23:02:10Z",
+      "needs_eval": true
+    },
+    "9b7186a4638aa068a9b62ca3": {
+      "item": {
+        "id": "9b7186a4638aa068a9b62ca3",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Top 10 Fastest Motorcycles In GTA 6—All Locations & How To Get Them",
+        "url": "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations",
+        "summary": "Here's the top 10 fastest motorcycles in Grand Theft Auto 6, as well as where you can find each one scattered across Leonida. The post Top 10 Fastest Motorcycles In GTA 6—All Locations & How To Get Them appeared first on Insider Gaming .",
+        "published_at": "2026-12-26T20:21:22Z",
+        "content_hash": "9e7100ca98598a1a2b460103",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "9b7186a4638aa068a9b62ca3",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-26T23:02:10Z",
+      "needs_eval": true
+    },
+    "ca144c8e6137e0ce5c0560f1": {
+      "item": {
+        "id": "ca144c8e6137e0ce5c0560f1",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Top 20 Fastest Cars In GTA 6—All Locations & How To Get Them",
+        "url": "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them",
+        "summary": "Here's the top 20 fastest cars in Grand Theft Auto 6, as well as where you can find each one scattered across Leonida. The post Top 20 Fastest Cars In GTA 6—All Locations & How To Get Them appeared first on Insider Gaming .",
+        "published_at": "2026-12-26T20:17:58Z",
+        "content_hash": "f29714ad83bcb2d44f3a8b64",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "ca144c8e6137e0ce5c0560f1",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-26T23:02:10Z",
+      "needs_eval": true
+    },
+    "60de28d7db47b3c09b25d85d": {
+      "item": {
+        "id": "60de28d7db47b3c09b25d85d",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "GTA 6 Sex & Romance—How To Have Sex In GTA 6",
+        "url": "https://insider-gaming.com/gta-6-sex-romance",
+        "summary": "Here's everything you need to know if you're looking to get intimate with your partner in Grand Theft Auto 6. The post GTA 6 Sex & Romance—How To Have Sex In GTA 6 appeared first on Insider Gaming .",
+        "published_at": "2026-12-26T20:15:28Z",
+        "content_hash": "1dda50f02f58e190118afe1c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "60de28d7db47b3c09b25d85d",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-26T23:02:10Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-26T19:30:31Z",
+  "persisted_at": "2026-12-26T23:02:10Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

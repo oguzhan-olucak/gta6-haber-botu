@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-26T23:02:10Z",
-    "last_run_at": "2026-12-26T23:02:10Z",
-    "last_successful_fetch_at": "2026-12-26T23:02:10Z",
+    "generated_at": "2026-12-27T02:26:45Z",
+    "last_run_at": "2026-12-27T02:26:45Z",
+    "last_successful_fetch_at": "2026-12-27T02:26:45Z",
     "active_sources": 11,
-    "sources_ok_last_run": 8,
-    "verified_total": 104,
+    "sources_ok_last_run": 9,
+    "verified_total": 105,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 17,
+        "entries": 18,
         "relevant": 2,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 3,
         "relevant": 0,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 7,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "pcgamer",
@@ -82,16 +82,16 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "vgc",
         "name": "Video Games Chronicle",
         "trust_class": "ESTABLISHED_MEDIA",
-        "state": "error",
-        "entries": 0,
+        "state": "ok",
+        "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 10,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-26T23:02:10Z"
+        "checked_at": "2026-12-27T02:26:45Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "0dde1e551eece4ab1e581170"
   ],
   "items": [
+    {
+      "id": "5f148955dff4d0dc4cd89800",
+      "title": "GTA 6 kampanyasındaki bölümler ve görevler listelendi",
+      "summary": "Insider Gaming, GTA 6’nın kampanya modunda yer alan tüm bölümler ve ana hikâye görevleri hakkında bir derleme yayınladı. Yayın, oyunun toplam süresi ve görev sayısı hakkında bilgi verdiği iddia ediliyor, ancak resmi bir doğrulama bulunmuyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-27T02:26:45Z",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/106",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-6.jpg",
+      "image_credit": "Insider Gaming",
+      "title_en": "All GTA 6 Campaign Chapters and Story Missions Listed",
+      "summary_en": "Insider Gaming published a compilation of every campaign chapter and main story mission in GTA 6. The article claims to detail the game's overall length and mission count, but no official confirmation is available."
+    },
     {
       "id": "0dde1e551eece4ab1e581170",
       "title": "GTA 6'da bulunan tüm Easter Egg'ler ve konumları",
@@ -1936,36 +1966,6 @@
       "image_credit": "GamesRadar+",
       "title_en": "Two secret radio stations reportedly exist in GTA 6",
       "summary_en": "GamesRadar+ reports that GTA 6 contains two hidden radio stations, The Sniper of La Perle and The Vault Radio, and explains how to unlock them. No official confirmation is provided."
-    },
-    {
-      "id": "54d28784f01ef326f4b72b45",
-      "title": "GTA 6'da Altın “Nugget Boomazoom” Granny Mobilini Nasıl Bulabilirsiniz",
-      "summary": "Insider Gaming, GTA 6'da Blinged Up görevinde kullanılabilecek Altın Nugget Boomazoom adlı Granny mobilini bulma yollarını paylaşıyor. Yazıda, aracın haritada olası konumları ve bulunması için ipuçları verildiği bildiriliyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-01T11:57:58Z",
-      "why_this_label": "Tek yayın: Insider Gaming",
-      "source_strength": 55,
-      "editorial_priority": 82,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/how-find-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/46",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/how-to-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6-1024x576.png",
-      "image_credit": "Insider Gaming",
-      "title_en": "How to Find the Gold “Nugget Boomazoom” Granny Mobile in GTA 6",
-      "summary_en": "Insider Gaming shares ways to locate the Gold Nugget Boomazoom Granny mobile that can be used in GTA 6’s Blinged Up challenge. The article reports possible map locations and tips for finding the vehicle."
     }
   ]
 }

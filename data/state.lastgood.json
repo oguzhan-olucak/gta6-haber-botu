@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-26T23:02:10Z",
-  "last_successful_fetch_at": "2026-12-26T23:02:10Z",
+  "last_run_at": "2026-12-27T02:26:45Z",
+  "last_successful_fetch_at": "2026-12-27T02:26:45Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -458,12 +458,12 @@
     },
     "a9aefa8053f1cb3fd639b063": {
       "first_seen": "2026-12-26T23:02:10Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "insider_gaming"
     },
     "5f148955dff4d0dc4cd89800": {
       "first_seen": "2026-12-26T23:02:10Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "insider_gaming"
     },
     "9b7186a4638aa068a9b62ca3": {
@@ -515,102 +515,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T23:02:10Z",
+      "checked_at": "2026-12-27T02:26:45Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 17,
+      "entries": 18,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 3,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
       "new": 0,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "vgc": {
-      "ok": false,
-      "error_class": "AUTH_PERMISSION",
-      "detail": "HTTP 403",
-      "http_status": 403,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "ok": true,
+      "entries": 10,
+      "relevant": 0,
+      "new": 0,
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 10,
-      "new": 9,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "new": 0,
+      "checked_at": "2026-12-27T02:26:45Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-26T23:02:10Z"
+      "checked_at": "2026-12-27T02:26:45Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-13T21:59:52Z",
-      "sources_ok": 10,
-      "new_items": 6,
-      "published": 1,
-      "gemini_calls": 3,
-      "error_classes": [
-        "RSS_PARSE_ERROR",
-        "GEMINI_SCHEMA_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:ok",
-        "gemini:ok",
-        "gemini:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-14T09:57:04Z",
       "sources_ok": 10,
@@ -1562,6 +1541,27 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-27T02:26:45Z",
+      "sources_ok": 9,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1584,48 +1584,6 @@
         "image_url": ""
       },
       "first_seen": "2026-12-26T15:18:06Z",
-      "needs_eval": true
-    },
-    "a9aefa8053f1cb3fd639b063": {
-      "item": {
-        "id": "a9aefa8053f1cb3fd639b063",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
-        "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6",
-        "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one. The post All Illegal Operations Locations & Key Valuables In GTA 6 appeared first on Insider Gaming .",
-        "published_at": "2026-12-26T20:25:54Z",
-        "content_hash": "14c8fe1cd0b43b494c2981ca",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a9aefa8053f1cb3fd639b063",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-26T23:02:10Z",
-      "needs_eval": true
-    },
-    "5f148955dff4d0dc4cd89800": {
-      "item": {
-        "id": "5f148955dff4d0dc4cd89800",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Every Chapter & Story Mission In GTA 6—Game Length, Explained",
-        "url": "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained",
-        "summary": "Here's the full rundown of Grand Theft Auto 6's campaign, including every chapter and main story mission in the game. The post Every Chapter & Story Mission In GTA 6—Game Length, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-26T20:24:00Z",
-        "content_hash": "44d64721c3feb364c7b6978b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "5f148955dff4d0dc4cd89800",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-26T23:02:10Z",
       "needs_eval": true
     },
     "9b7186a4638aa068a9b62ca3": {
@@ -1692,7 +1650,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-26T23:02:10Z",
+  "persisted_at": "2026-12-27T02:26:45Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

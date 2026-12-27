@@ -7720,6 +7720,90 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-26T23:02:10Z",
       "message_id": 105
+    },
+    {
+      "content_id": "a9aefa8053f1cb3fd639b063",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6’da Tüm Yasadışı Operasyonların Konumları ve Ana Değerli Eşyalar",
+      "summary_tr": "Insider Gaming, GTA 6’da bulunan tüm yasadışı operasyonların konumlarını ve her birini %100 tamamlamak için gereken ana değerli eşyaları derlediği bir rehber yayınladı. İçerikte, bu operasyonların nerede bulunabileceği ve gerekli öğelerin neler olduğu belirtiliyor, ancak bilgiler resmi olarak doğrulanmadı.",
+      "title_en": "All Illegal Operation Locations and Key Valuables in GTA 6",
+      "summary_en": "Insider Gaming published a guide listing every illegal operation location in GTA 6 and the key valuables needed to fully complete each one. The article details where these operations can be found and what items are required, but the information has not been officially confirmed.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6"
+      ],
+      "source_titles": [
+        "All Illegal Operations Locations & Key Valuables In GTA 6"
+      ],
+      "content_hashes": [
+        "14c8fe1cd0b43b494c2981ca"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-27T02:26:45Z"
+    },
+    {
+      "content_id": "5f148955dff4d0dc4cd89800",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6 kampanyasındaki bölümler ve görevler listelendi",
+      "summary_tr": "Insider Gaming, GTA 6’nın kampanya modunda yer alan tüm bölümler ve ana hikâye görevleri hakkında bir derleme yayınladı. Yayın, oyunun toplam süresi ve görev sayısı hakkında bilgi verdiği iddia ediliyor, ancak resmi bir doğrulama bulunmuyor.",
+      "title_en": "All GTA 6 Campaign Chapters and Story Missions Listed",
+      "summary_en": "Insider Gaming published a compilation of every campaign chapter and main story mission in GTA 6. The article claims to detail the game's overall length and mission count, but no official confirmation is available.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 78,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/every-chapter-story-mission-in-gta-6-game-length-explained"
+      ],
+      "source_titles": [
+        "Every Chapter & Story Mission In GTA 6—Game Length, Explained"
+      ],
+      "content_hashes": [
+        "44d64721c3feb364c7b6978b"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-6.jpg",
+      "image_credit": "Insider Gaming",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-27T02:26:45Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-27T02:26:45Z",
+      "message_id": 106
     }
   ]
 }

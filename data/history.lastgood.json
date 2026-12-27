@@ -7582,7 +7582,7 @@
       "content_hashes": [
         "b1f63a8df42c781671dccae1"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -7892,6 +7892,130 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-27T16:24:29Z",
       "message_id": 108
+    },
+    {
+      "content_id": "9b7186a4638aa068a9b62ca3",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 64,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/top-10-fastest-motorcycles-gta-6-all-locations"
+      ],
+      "source_titles": [
+        "Top 10 Fastest Motorcycles In GTA 6—All Locations & How To Get Them"
+      ],
+      "content_hashes": [
+        "9e7100ca98598a1a2b460103"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2026-12-27T20:51:48Z"
+    },
+    {
+      "content_id": "ca144c8e6137e0ce5c0560f1",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da En Hızlı 20 Araç ve Bulundukları Yerler",
+      "summary_tr": "Insider Gaming, GTA 6'da Leonida haritası boyunca rastlayabileceğiniz en hızlı 20 aracı ve bulundukları konumları derlediğini bildiriyor. Ancak bu bilgiler resmi bir açıklama olmadan derlenmiş olup, doğruluğu kesin olarak teyit edilmemiştir.",
+      "title_en": "Fastest 20 Cars in GTA 6 and Their Locations",
+      "summary_en": "Insider Gaming reports a list of the 20 fastest cars in Grand Theft Auto 6 and the locations where they can be found across Leonida. The information is compiled without official confirmation, so its accuracy has not been verified.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 64,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them"
+      ],
+      "source_titles": [
+        "Top 20 Fastest Cars In GTA 6—All Locations & How To Get Them"
+      ],
+      "content_hashes": [
+        "f29714ad83bcb2d44f3a8b64"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-27T20:51:48Z"
+    },
+    {
+      "content_id": "60de28d7db47b3c09b25d85d",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Seks ve Romantizm İçerdiği İddia Ediliyor",
+      "summary_tr": "Insider Gaming, GTA 6'da seks ve romantik etkileşimlerin bulunabileceğini iddia ediyor. Makalede oyunda partnerle yakınlaşma yolları anlatıldığı belirtiliyor, ancak resmi bir doğrulama bulunmuyor.",
+      "title_en": "Sex and Romance Said to Be Included in GTA 6",
+      "summary_en": "Insider Gaming claims that GTA 6 may feature sexual and romantic interactions. The article describes ways to be intimate with a partner in the game, but no official confirmation is provided.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/gta-6-sex-romance": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 64,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/gta-6-sex-romance"
+      ],
+      "source_titles": [
+        "GTA 6 Sex & Romance—How To Have Sex In GTA 6"
+      ],
+      "content_hashes": [
+        "1dda50f02f58e190118afe1c"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://insider-gaming.com/wp-content/uploads/2026/09/Jason_and_Lucia_13-scaled.jpg",
+      "image_credit": "Insider Gaming",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-27T20:51:48Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-27T20:51:48Z",
+      "message_id": 109
     }
   ]
 }

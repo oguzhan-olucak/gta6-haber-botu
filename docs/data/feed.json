@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-27T09:14:25Z",
-    "last_run_at": "2026-12-27T09:14:25Z",
-    "last_successful_fetch_at": "2026-12-27T09:14:25Z",
+    "generated_at": "2026-12-27T16:24:29Z",
+    "last_run_at": "2026-12-27T16:24:29Z",
+    "last_successful_fetch_at": "2026-12-27T16:24:29Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 106,
+    "verified_total": 107,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 17,
+        "entries": 16,
         "relevant": 2,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 3,
         "relevant": 0,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 7,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 9,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "relevant": 1,
+        "checked_at": "2026-12-27T16:24:29Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-27T09:14:25Z"
+        "checked_at": "2026-12-27T16:24:29Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "beb3593c3c8547d246b6b1ff"
   ],
   "items": [
+    {
+      "id": "ee994b4715580f3f28524100",
+      "title": "GTA 6'ya Benzer 10 Oyun",
+      "summary": "GamesRadar+, GTA 6'ya benzer oyunları merak eden oyuncular için 10 öneri sunduğu bildiriliyor. Makalede listelenen oyunların isimleri belirtilmemiş, ancak bu önerilerin mevcut olduğu ifade ediliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "OTHER",
+      "category_tr": "Gündem",
+      "title_style": "LIST",
+      "published_at": "2026-12-27T16:24:29Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/games-like-gta-6"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/108",
+      "reactions_total": null,
+      "location_id": "vice_city",
+      "region": "Vice City",
+      "image": "https://cdn.mos.cms.futurecdn.net/irD8BopW54FgPaVvaeJaDa-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "10 Games Similar to GTA 6",
+      "summary_en": "GamesRadar+ reportedly published a list of ten games that are similar to GTA 6 for players awaiting the new Rockstar title. The article does not provide official confirmation about any of the games being related to GTA 6."
+    },
     {
       "id": "4114d48c2ead8758ea05d75e",
       "title": "GTA 6’da Erken Dönemde Kolay Para Kazandıran Konumlar",
@@ -1932,40 +1962,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "61 GTA 6 Cheat Codes and How to Unlock Them",
       "summary_en": "Video Games Chronicle reports that there are 61 cheat codes in GTA 6, covering player, combat, vehicle, environment and screen‑filter categories. It is unclear, however, whether these codes are present in an official build of the game or how they can be activated."
-    },
-    {
-      "id": "64ab309669f43c0c498d6523",
-      "title": "GTA 6 Fresh Evidence bulmacasında dildo seçimi çözümü",
-      "summary": "Video Games Chronicle ve Insider Gaming, GTA 6'da Fresh Evidence bulmacasında doğru dildo seçimini nasıl yapacağınızı açıklıyor. İddialara göre, rehberler bulmacayı çözmek için gereken adımları ve seçimin neden doğru olduğunu gösteriyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-03T12:55:30Z",
-      "why_this_label": "2 bağımsız yayın: Insider Gaming, Video Games Chronicle",
-      "source_strength": 75,
-      "editorial_priority": 90,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution"
-        },
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/fresh-evidence-dildo-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/48",
-      "reactions_total": null,
-      "location_id": "leonida_keys",
-      "region": "Leonida Keys",
-      "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-fresh-evidence-walkthrough-drequan-puzzle-x.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "GTA 6 Fresh Evidence puzzle dildo selection solution",
-      "summary_en": "Video Games Chronicle and Insider Gaming explain how to choose the correct dildo in GTA 6’s Fresh Evidence puzzle. According to the reports, the guides detail the steps needed to solve the puzzle and why that choice is correct."
     }
   ]
 }

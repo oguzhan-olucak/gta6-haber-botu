@@ -7834,7 +7834,7 @@
       "content_hashes": [
         "51e33a7a117a43599aead50c"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -7878,7 +7878,7 @@
       "content_hashes": [
         "489dd29dd8e9301076a15553"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8100,6 +8100,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-28T07:57:41Z",
       "message_id": 110
+    },
+    {
+      "content_id": "f10a6800fd2a9e7d9f44244c",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "Rockstar geliştiricileri GTA 6’nın sonrası bölümü için GTA 4’ün “purga” hissini istemedi",
+      "summary_tr": "GamesRadar+ haberine göre, Rockstar geliştiricileri GTA 6’nın post‑game bölümünün GTA 4’teki “purga” atmosferine benzememesini istediği iddia ediliyor. Bu kararın, oyunun hikâyesinin mantıklı ilerlemesi ve karakterlerin motivasyonlarıyla uyumlu olması amaçlandığı belirtiliyor.",
+      "title_en": "Rockstar developers didn’t want GTA 6’s post‑game to feel like GTA 4’s “purgatory”",
+      "summary_en": "According to GamesRadar+, Rockstar developers are said to have avoided making GTA 6’s post‑game segment resemble the “purgatory” feel of GTA 4. The aim, as reported, was to keep the story’s logic and character motivations coherent.",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_names": {
+        "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia": "GamesRadar+"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: GamesRadar+",
+      "independent_origins": [
+        "future_plc"
+      ],
+      "source_urls": [
+        "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia"
+      ],
+      "source_titles": [
+        "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\""
+      ],
+      "content_hashes": [
+        "3b1e902e4ff4c4587eaae92a"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-28T18:53:56Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-28T18:53:56Z",
+      "message_id": 111
     }
   ]
 }

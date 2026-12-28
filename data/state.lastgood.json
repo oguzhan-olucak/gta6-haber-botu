@@ -1,61 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-28T07:57:41Z",
-  "last_successful_fetch_at": "2026-12-28T07:57:41Z",
+  "last_run_at": "2026-12-28T18:53:56Z",
+  "last_successful_fetch_at": "2026-12-28T18:53:56Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "d2cddc04cd931ec893e6965b": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "USED",
-      "source": "insider_gaming"
-    },
-    "4321cc731c9bad7f9fbfe191": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "REVIEW_HELD",
-      "source": "vgc"
-    },
-    "1b11bdb0e4677ec22505c120": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "USED",
-      "source": "insider_gaming"
-    },
-    "fa3f14b9ad053a5dc01148a1": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "REVIEW_HELD",
-      "source": "vgc"
-    },
-    "0ae157a29c9dc1c9203d8af0": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "b0284e9bfd5858f60696cdbc": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "USED",
-      "source": "pcgamer"
-    },
-    "a4f07dcd6572b4854ddafcf2": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "REVIEW_HELD",
-      "source": "gamesradar"
-    },
-    "a58c2b66137793767ac91ee7": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "REVIEW_HELD",
-      "source": "insider_gaming"
-    },
-    "3310506ce577713ab3cff46a": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "REVIEW_HELD",
-      "source": "vgc"
-    },
-    "af67a14d858d136b698ff65c": {
-      "first_seen": "2026-12-18T15:42:07Z",
-      "status": "USED",
-      "source": "ign"
-    },
     "fb6cf7eecf6bc36241de801b": {
       "first_seen": "2026-12-18T20:06:14Z",
       "status": "REJECTED",
@@ -375,10 +325,19 @@
       "first_seen": "2026-12-28T07:57:41Z",
       "status": "USED",
       "source": "ign"
+    },
+    "f10a6800fd2a9e7d9f44244c": {
+      "first_seen": "2026-12-28T18:53:56Z",
+      "status": "USED",
+      "source": "gamesradar"
+    },
+    "c4192a782748e9bcde289f50": {
+      "first_seen": "2026-12-28T18:53:56Z",
+      "status": "NEW",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
-    "2026-11-16T18",
     "2026-11-17T06",
     "2026-11-17T18",
     "2026-11-19T18",
@@ -397,10 +356,11 @@
     "2026-12-21T06",
     "2026-12-22T18",
     "2026-12-23T18",
-    "2026-12-24T18"
+    "2026-12-24T18",
+    "2026-12-28T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-28T07:57:41Z",
+    "GEMINI_MODEL": "2026-12-28T18:53:56Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -410,101 +370,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z",
+      "checked_at": "2026-12-28T18:53:56Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 13,
+      "entries": 11,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 3,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 3,
-      "new": 1,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "new": 0,
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 7,
-      "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "relevant": 6,
+      "new": 1,
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
-      "new": 0,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "new": 1,
+      "checked_at": "2026-12-28T18:53:56Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-28T07:57:41Z"
+      "checked_at": "2026-12-28T18:53:56Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-17T02:37:07Z",
-      "sources_ok": 10,
-      "new_items": 1,
-      "published": 1,
-      "gemini_calls": 2,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-17T08:54:49Z",
       "sources_ok": 10,
@@ -1463,6 +1403,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-28T18:53:56Z",
+      "sources_ok": 9,
+      "new_items": 2,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1486,9 +1446,30 @@
       },
       "first_seen": "2026-12-27T16:24:29Z",
       "needs_eval": false
+    },
+    "c4192a782748e9bcde289f50": {
+      "item": {
+        "id": "c4192a782748e9bcde289f50",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
+        "url": "https://insider-gaming.com/mutated-strawberry-gta-6",
+        "summary": "It's hard to know what to do with a Mutated Strawberry, and you're posed with this very dilemma in GTA 6, thanks to Kyle McKittrick. The post Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained appeared first on Insider Gaming .",
+        "published_at": "2026-12-28T12:00:00Z",
+        "content_hash": "3cfea3c9c8e111b81a2e826c",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "c4192a782748e9bcde289f50",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-28T18:53:56Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-28T07:57:41Z",
+  "persisted_at": "2026-12-28T18:53:56Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

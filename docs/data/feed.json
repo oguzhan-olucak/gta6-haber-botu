@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-28T07:57:41Z",
-    "last_run_at": "2026-12-28T07:57:41Z",
-    "last_successful_fetch_at": "2026-12-28T07:57:41Z",
+    "generated_at": "2026-12-28T18:53:56Z",
+    "last_run_at": "2026-12-28T18:53:56Z",
+    "last_successful_fetch_at": "2026-12-28T18:53:56Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 109,
+    "verified_total": 110,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 13,
+        "entries": 11,
         "relevant": 1,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 3,
         "relevant": 0,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 3,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 7,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "relevant": 6,
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-28T07:57:41Z"
+        "checked_at": "2026-12-28T18:53:56Z"
       }
     ]
   },
-  "hero_id": "4114d48c2ead8758ea05d75e",
+  "hero_id": "f10a6800fd2a9e7d9f44244c",
   "featured_ids": [
-    "3d2056bfd410e3afdf2b0899",
+    "4114d48c2ead8758ea05d75e",
     "ee994b4715580f3f28524100"
   ],
   "items": [
+    {
+      "id": "f10a6800fd2a9e7d9f44244c",
+      "title": "Rockstar geliştiricileri GTA 6’nın sonrası bölümü için GTA 4’ün “purga” hissini istemedi",
+      "summary": "GamesRadar+ haberine göre, Rockstar geliştiricileri GTA 6’nın post‑game bölümünün GTA 4’teki “purga” atmosferine benzememesini istediği iddia ediliyor. Bu kararın, oyunun hikâyesinin mantıklı ilerlemesi ve karakterlerin motivasyonlarıyla uyumlu olması amaçlandığı belirtiliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-28T18:53:56Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/111",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Rockstar developers didn’t want GTA 6’s post‑game to feel like GTA 4’s “purgatory”",
+      "summary_en": "According to GamesRadar+, Rockstar developers are said to have avoided making GTA 6’s post‑game segment resemble the “purgatory” feel of GTA 4. The aim, as reported, was to keep the story’s logic and character motivations coherent."
+    },
     {
       "id": "5b4f0a4dc675057a2b6e750c",
       "title": "ACEP, GTA 6’da Hastane Görevlerinin Kaldırılmasını Talep Ediyor",
@@ -1928,36 +1958,6 @@
       "image_credit": "IGN",
       "title_en": null,
       "summary_en": null
-    },
-    {
-      "id": "ed3080a449893a86234a52cb",
-      "title": "Carly Rae Jepsen, GTA 6’da bir görevi oynarken video paylaştı",
-      "summary": "IGN’e göre pop yıldızı Carly Rae Jepsen, GTA 6’nın Chapter 1’indeki en iyi görevlerden birini oynadığı bir video yayınladı. Bu video, sanatçının oyuna büyük ilgi duyduğunu gösteriyor, ancak resmi bir tanıtım olup olmadığı belirtilmemiş.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "COMMUNITY_RUMOR",
-      "category_tr": "Sızıntı",
-      "title_style": "CURIOSITY",
-      "published_at": "2026-12-04T23:59:08Z",
-      "why_this_label": "Tek yayın: IGN",
-      "source_strength": 55,
-      "editorial_priority": 80,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/51",
-      "reactions_total": null,
-      "location_id": "port_gellhorn",
-      "region": "Port Gellhorn & Ambrosia",
-      "image": "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png?width=1280&format=jpg&auto=webp&quality=80",
-      "image_credit": "IGN",
-      "title_en": "Carly Rae Jepsen shares video playing a GTA 6 mission",
-      "summary_en": "According to IGN, pop singer Carly Rae Jepsen posted a video of herself playing one of the best missions from Chapter 1 of GTA 6. The clip suggests she is a big fan of the game, though it is not presented as an official promotion."
     }
   ]
 }

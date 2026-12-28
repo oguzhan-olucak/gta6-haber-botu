@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-28T00:55:09Z",
-    "last_run_at": "2026-12-28T00:55:09Z",
-    "last_successful_fetch_at": "2026-12-28T00:55:09Z",
+    "generated_at": "2026-12-28T07:57:41Z",
+    "last_run_at": "2026-12-28T07:57:41Z",
+    "last_successful_fetch_at": "2026-12-28T07:57:41Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 108,
+    "verified_total": 109,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 13,
         "relevant": 1,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 3,
         "relevant": 0,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 2,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "relevant": 3,
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 7,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-28T00:55:09Z"
+        "checked_at": "2026-12-28T07:57:41Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "ee994b4715580f3f28524100"
   ],
   "items": [
+    {
+      "id": "5b4f0a4dc675057a2b6e750c",
+      "title": "ACEP, GTA 6’da Hastane Görevlerinin Kaldırılmasını Talep Ediyor",
+      "summary": "American College of Emergency Physicians (ACEP), GTA 6’da sağlık çalışanlarını içeren şiddetli hastane görevlerinin oyundan çıkarılmasını ve Vice City’deki hastanelerin korunan alanlar olarak belirlenmesini talep ettiklerini bildiriyor. Bu talep bir mektup aracılığıyla Rockstar’a iletilmiş. İddialar, oyunun henüz çıkmadığı göz önüne alındığında spekülasyon niteliği taşıyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-28T07:57:41Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 76,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/110",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "ACEP Calls for Removal of Violent Hospital Missions in GTA 6",
+      "summary_en": "The American College of Emergency Physicians (ACEP) says it wants Rockstar to remove violent missions involving health‑care workers from GTA 6 and to designate hospitals in Vice City as protected environments. The request was sent to Rockstar in a letter. As the game has not yet been released, the claim remains speculative."
+    },
     {
       "id": "60de28d7db47b3c09b25d85d",
       "title": "GTA 6'da Seks ve Romantizm İçerdiği İddia Ediliyor",
@@ -1928,40 +1958,6 @@
       "image_credit": "IGN",
       "title_en": "Carly Rae Jepsen shares video playing a GTA 6 mission",
       "summary_en": "According to IGN, pop singer Carly Rae Jepsen posted a video of herself playing one of the best missions from Chapter 1 of GTA 6. The clip suggests she is a big fan of the game, though it is not presented as an official promotion."
-    },
-    {
-      "id": "7897dc9f6a87dee0bf47e621",
-      "title": "Rockstar, GTA 6'da paranın önemini artırmayı hedefliyor, Red Dead Redemption 2'den ilham alıyor",
-      "summary": "İddia ediliyor ki Rockstar, GTA 6'da para kazanmanın oyuncu deneyimindeki rolünü artırmak istiyor ve bu yaklaşımı Red Dead Redemption 2'den öğrendikleriyle şekillendirmiş. Oyunun geliştirme sorumlusu Rob Nelson, bu tasarım kararının önceki oyunlarda eksik kaldığını belirtiyor.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-04T17:12:07Z",
-      "why_this_label": "2 bağımsız yayın: GamesRadar+, IGN",
-      "source_strength": 75,
-      "editorial_priority": 87,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how"
-        },
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/50",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": "Rockstar aims to make money matter more in GTA 6, inspired by Red Dead Redemption 2",
-      "summary_en": "It is reported that Rockstar wants to increase the significance of earning money in GTA 6, drawing on lessons from Red Dead Redemption 2. Development head Rob Nelson said this design focus was missing in previous titles."
     }
   ]
 }

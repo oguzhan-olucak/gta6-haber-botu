@@ -7706,7 +7706,7 @@
       "content_hashes": [
         "7c5c2178139212ad15a71de5"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8016,6 +8016,46 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-27T20:51:48Z",
       "message_id": 109
+    },
+    {
+      "content_id": "3042e13b77301bf617787413",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "QUESTION",
+      "title_tr": "GTA 6'da Vicki karakterinin çıplak olabileceği iddia ediliyor",
+      "summary_tr": "Insider Gaming, GTA 6 Bölüm 2'de yer alan Vicki karakterinin romantik ilişki, çıplaklık ve strip kulübü sahnesi gibi içeriklere sahip olabileceğini iddia ediyor. Makalede Vicki'nin bu tür etkileşimlere izin verip vermeyeceği kesin olarak belirtilmemiş, sadece olasılıklar tartışılıyor.",
+      "title_en": "Rumor: Vicki May Be Nude in GTA 6",
+      "summary_en": "Insider Gaming claims that Vicki, a character in GTA 6 Chapter 2, could feature romance, nudity, or a strip club scene. The article does not confirm these details, merely suggesting they might be possible.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/vicki-gta-6": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 55,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/vicki-gta-6"
+      ],
+      "source_titles": [
+        "Can You Make Vicki Naked in GTA 6? Strip Club Scene, Romance & Relationship Details"
+      ],
+      "content_hashes": [
+        "732e412304ab592fc65ae7b7"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-28T00:55:09Z"
     }
   ]
 }

@@ -8130,7 +8130,7 @@
       "content_hashes": [
         "3b1e902e4ff4c4587eaae92a"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8312,6 +8312,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-29T17:35:24Z",
       "message_id": 113
+    },
+    {
+      "content_id": "34657c219ab12cdc1f7dfa41",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "CURIOSITY",
+      "title_tr": "Soulja Boy, GTA 6 öğeleri içeren AI oyununu kodlamaya başladı",
+      "summary_tr": "IGN'in haberine göre, hapisten yeni çıkan Soulja Boy, GTA 6'dan alınmış öğeler içeren bir AI video oyunu geliştirmeye çalışıyor. Bu projenin resmi bir iş birliği olduğu belirtilmiyor.",
+      "title_en": "Soulja Boy reportedly starts coding AI game featuring GTA 6 elements",
+      "summary_en": "According to IGN, the recently released Soulja Boy is attempting to develop an AI video game that incorporates elements taken from GTA 6. The report does not indicate any official partnership or endorsement.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/soulja-boy-vibecode-livestream-rockstar": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 77,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/soulja-boy-vibecode-livestream-rockstar"
+      ],
+      "source_titles": [
+        "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game"
+      ],
+      "content_hashes": [
+        "60ddcde220bbb38b80635adb"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555332752.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2026-12-29T22:51:48Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2026-12-29T22:51:48Z",
+      "message_id": 114
     }
   ]
 }

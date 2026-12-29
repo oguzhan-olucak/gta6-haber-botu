@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-29T17:35:24Z",
-  "last_successful_fetch_at": "2026-12-29T17:35:24Z",
+  "last_run_at": "2026-12-29T22:51:48Z",
+  "last_successful_fetch_at": "2026-12-29T22:51:48Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -338,7 +338,7 @@
     },
     "34657c219ab12cdc1f7dfa41": {
       "first_seen": "2026-12-29T17:35:24Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "ign"
     },
     "c55ed5f07886b55129061d0a": {
@@ -410,7 +410,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T17:35:24Z",
+      "checked_at": "2026-12-29T22:51:48Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -418,93 +418,73 @@
       "entries": 11,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 7,
-      "new": 4,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "new": 0,
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 10,
-      "new": 2,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "new": 0,
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 5,
-      "new": 1,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "relevant": 4,
+      "new": 0,
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
-      "new": 1,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "new": 0,
+      "checked_at": "2026-12-29T22:51:48Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-29T17:35:24Z"
+      "checked_at": "2026-12-29T22:51:48Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-17T23:31:35Z",
-      "sources_ok": 10,
-      "new_items": 2,
-      "published": 1,
-      "gemini_calls": 2,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-18T02:45:47Z",
       "sources_ok": 10,
@@ -1475,6 +1455,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-29T22:51:48Z",
+      "sources_ok": 9,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1518,27 +1518,6 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg"
       },
       "first_seen": "2026-12-29T02:19:00Z",
-      "needs_eval": true
-    },
-    "34657c219ab12cdc1f7dfa41": {
-      "item": {
-        "id": "34657c219ab12cdc1f7dfa41",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
-        "url": "https://ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
-        "summary": "Days after getting out of jail, Soulja Boy has started vibe coding his own official AI video game — typing prompts that ask for elements lifted straight from GTA 6.",
-        "published_at": "2026-12-29T15:20:13Z",
-        "content_hash": "60ddcde220bbb38b80635adb",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "34657c219ab12cdc1f7dfa41",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555332752.jpg"
-      },
-      "first_seen": "2026-12-29T17:35:24Z",
       "needs_eval": true
     },
     "d5977ca0597a4dde6233df84": {
@@ -1668,7 +1647,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-29T17:35:24Z",
+  "persisted_at": "2026-12-29T22:51:48Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

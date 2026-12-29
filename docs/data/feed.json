@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-29T02:19:00Z",
-    "last_run_at": "2026-12-29T02:19:00Z",
-    "last_successful_fetch_at": "2026-12-29T02:19:00Z",
+    "generated_at": "2026-12-29T09:47:08Z",
+    "last_run_at": "2026-12-29T09:47:08Z",
+    "last_successful_fetch_at": "2026-12-29T09:47:08Z",
     "active_sources": 11,
-    "sources_ok_last_run": 7,
-    "verified_total": 110,
+    "sources_ok_last_run": 9,
+    "verified_total": 111,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
-        "state": "error",
-        "entries": 0,
-        "relevant": 0,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "state": "ok",
+        "entries": 13,
+        "relevant": 1,
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "error",
-        "entries": 0,
+        "state": "ok",
+        "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 5,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 8,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 6,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "relevant": 7,
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T02:19:00Z"
+        "checked_at": "2026-12-29T09:47:08Z"
       }
     ]
   },
-  "hero_id": "f10a6800fd2a9e7d9f44244c",
+  "hero_id": "9299ec8ca8e34f96f9d28c7e",
   "featured_ids": [
-    "4114d48c2ead8758ea05d75e",
+    "f10a6800fd2a9e7d9f44244c",
     "ee994b4715580f3f28524100"
   ],
   "items": [
+    {
+      "id": "9299ec8ca8e34f96f9d28c7e",
+      "title": "RPG geliştiricisi, GTA 6 başrol Jason'un genç erkeklere saygı öğretmesini umuyor",
+      "summary": "GamesRadar+ haberine göre, bir RPG geliştiricisi GTA 6’nın başrol karakteri Jason’un genç erkek oyunculara kadınlara saygı göstermeyi öğretmesini umduğunu belirtiyor. Geliştirici, bu etkiyi oyunun yaşamın bir parçası olarak yansıtıldığını ifade ediyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "COMMUNITY_RUMOR",
+      "category_tr": "Sızıntı",
+      "title_style": "CURIOSITY",
+      "published_at": "2026-12-29T09:47:08Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/112",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://cdn.mos.cms.futurecdn.net/Ndx9Po2DyeMQk2zv6KgM6B-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "RPG developer hopes GTA 6 lead Jason will teach young men respect for women",
+      "summary_en": "According to GamesRadar+, an RPG developer says they hope the GTA 6 protagonist Jason will help young male players learn to respect women. The developer claims this impact is reflected as part of life within the game."
+    },
     {
       "id": "f10a6800fd2a9e7d9f44244c",
       "title": "Rockstar geliştiricileri GTA 6’nın sonrası bölümü için GTA 4’ün “purga” hissini istemedi",
@@ -1928,36 +1958,6 @@
       "image_credit": "GamesRadar+",
       "title_en": "Actor Stephen Root Says He Recorded 15,000 Lines for GTA 6 Character",
       "summary_en": "Emmy-winning actor Stephen Root stated that he recorded 15,000 lines of dialogue for his character Brian in GTA 6. According to the actor, the extensive recording sessions were done to cover numerous different scenarios within the game."
-    },
-    {
-      "id": "d9aa1a78395f452f5a9578ac",
-      "title": "IGN, GTA 6'da 99 Yeni Detayı Bildirdi",
-      "summary": "IGN, GTA 6'da oyunun detaycılığına dair 99 yeni unsurun bulunduğunu bildirdi. Makaleye göre, bu detaylar oyunun görsel ve oynanış yönlerine dair örnekler içeriyor. Ancak bilgiler resmi bir açıklamadan gelmediği için doğruluğu kesin değil.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "OTHER",
-      "category_tr": "Gündem",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-05T16:37:12Z",
-      "why_this_label": "Tek yayın: IGN",
-      "source_strength": 55,
-      "editorial_priority": 81,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/another-99-incredible-details-in-gta-6"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/52",
-      "reactions_total": null,
-      "location_id": "vice_city",
-      "region": "Vice City",
-      "image": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "image_credit": "IGN",
-      "title_en": null,
-      "summary_en": null
     }
   ]
 }

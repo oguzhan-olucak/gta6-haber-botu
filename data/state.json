@@ -1,31 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-28T18:53:56Z",
-  "last_successful_fetch_at": "2026-12-28T18:53:56Z",
+  "last_run_at": "2026-12-29T02:19:00Z",
+  "last_successful_fetch_at": "2026-12-29T02:19:00Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "fb6cf7eecf6bc36241de801b": {
-      "first_seen": "2026-12-18T20:06:14Z",
-      "status": "REJECTED",
-      "source": "gamesradar"
-    },
-    "50b1152d1cab8ad1b6731319": {
-      "first_seen": "2026-12-18T20:06:14Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "23039470ef42e8ac98015350": {
-      "first_seen": "2026-12-18T20:06:14Z",
-      "status": "REVIEW_HELD",
-      "source": "gamesradar"
-    },
-    "4ee35f12cad9329b67f8a6e0": {
-      "first_seen": "2026-12-18T23:37:30Z",
-      "status": "REJECTED",
-      "source": "gamesradar"
-    },
     "2cd7a44a3ab645af3dba1104": {
       "first_seen": "2026-12-20T17:12:03Z",
       "status": "USED",
@@ -335,6 +315,21 @@
       "first_seen": "2026-12-28T18:53:56Z",
       "status": "NEW",
       "source": "insider_gaming"
+    },
+    "eb68006635c8887c76c12824": {
+      "first_seen": "2026-12-29T02:19:00Z",
+      "status": "REJECTED",
+      "source": "ign"
+    },
+    "7242d048ac8d3b49668fd7d6": {
+      "first_seen": "2026-12-29T02:19:00Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "f2d7a6985c5af4ce079b5d67": {
+      "first_seen": "2026-12-29T02:19:00Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
@@ -360,7 +355,7 @@
     "2026-12-28T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-28T18:53:56Z",
+    "GEMINI_MODEL": "2026-12-29T02:19:00Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -370,101 +365,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-28T18:53:56Z",
+      "checked_at": "2026-12-29T02:19:00Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
-      "ok": true,
-      "entries": 11,
-      "relevant": 1,
-      "new": 0,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "ok": false,
+      "error_class": "NETWORK_TRANSIENT",
+      "detail": "HTTP 503",
+      "http_status": 503,
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "take_two_google_news": {
-      "ok": true,
-      "entries": 3,
-      "relevant": 0,
-      "new": 0,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "ok": false,
+      "error_class": "RATE_LIMIT_QUOTA",
+      "detail": "HTTP 429",
+      "http_status": 429,
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 3,
-      "new": 0,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "relevant": 5,
+      "new": 2,
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 6,
-      "new": 1,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "new": 0,
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 1,
+      "relevant": 2,
       "new": 1,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "checked_at": "2026-12-29T02:19:00Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-28T18:53:56Z"
+      "checked_at": "2026-12-29T02:19:00Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-17T08:54:49Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 1,
-      "gemini_calls": 2,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-17T15:44:45Z",
       "sources_ok": 10,
@@ -1423,6 +1398,34 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-29T02:19:00Z",
+      "sources_ok": 7,
+      "new_items": 3,
+      "published": 0,
+      "gemini_calls": 4,
+      "error_classes": [
+        "NETWORK_TRANSIENT",
+        "RATE_LIMIT_QUOTA",
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR",
+        "UNEXPECTED_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok",
+        "groq:UNEXPECTED_ERROR",
+        "groq:RATE_LIMIT_QUOTA",
+        "github:GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1467,9 +1470,30 @@
       },
       "first_seen": "2026-12-28T18:53:56Z",
       "needs_eval": true
+    },
+    "f2d7a6985c5af4ce079b5d67": {
+      "item": {
+        "id": "f2d7a6985c5af4ce079b5d67",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+        "url": "https://ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+        "summary": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\"",
+        "published_at": "2026-12-28T18:14:43Z",
+        "content_hash": "47e64bde5463b9aa523f96b4",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "f2d7a6985c5af4ce079b5d67",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg"
+      },
+      "first_seen": "2026-12-29T02:19:00Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-28T18:53:56Z",
+  "persisted_at": "2026-12-29T02:19:00Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

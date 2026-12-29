@@ -8002,7 +8002,7 @@
       "content_hashes": [
         "1dda50f02f58e190118afe1c"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8144,6 +8144,86 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-28T18:53:56Z",
       "message_id": 111
+    },
+    {
+      "content_id": "eb68006635c8887c76c12824",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "George Anthony Richardson, Rockstar Games'e dava açtı; GTA 6 karakteri Boobie'de benzerliği kullanıldığı iddia ediliyor",
+      "summary_tr": "Oyuncu George Anthony Richardson, Rockstar Games'e dava açtığını ve geliştiricinin GTA 6'da Boobie adlı karakterde kendisinin benzerliğini kullandığını iddia ettiği bildiriliyor. Dava detayları ve olası sonuçlar henüz açıklanmadı.",
+      "title_en": "Actor George Anthony Richardson Sues Rockstar Games, Claims GTA 6 Character Boobie Uses His Likeness",
+      "summary_en": "Actor George Anthony Richardson has reportedly filed a lawsuit against Rockstar Games, alleging that the developer used his likeness for the GTA 6 character Boobie. Details of the case and potential outcomes have not been disclosed.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+      ],
+      "source_titles": [
+        "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie"
+      ],
+      "content_hashes": [
+        "b05b3ff405246eeb32fb6eec"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REJECTED",
+      "publish_error": "Başlık uzunluğu sınır dışı",
+      "created_at": "2026-12-29T02:19:00Z"
+    },
+    {
+      "content_id": "7242d048ac8d3b49668fd7d6",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Güvenli Evler ve Uyuma Noktaları",
+      "summary_tr": "Insider Gaming, GTA 6'da Jason ve Lucia'nın dinlenebileceği güvenli evler ve uyuma noktalarını listeliyor. Makaleye göre oyunda çeşitli güvenli evler bulunuyor, ancak bu bilgiler resmi olarak doğrulanmadı.",
+      "title_en": "Safehouses and Sleeping Spots in GTA 6",
+      "summary_en": "Insider Gaming lists safehouses and sleeping spots where Jason and Lucia can rest in GTA 6. The article suggests several locations exist in the game, but the information has not been officially confirmed.",
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/safehouses-gta-6": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 77,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/safehouses-gta-6"
+      ],
+      "source_titles": [
+        "All Safehouses & Places To Sleep in GTA 6"
+      ],
+      "content_hashes": [
+        "8e400401925b8289e328afba"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Kanıtın izin vermediği kesinlik ifadesi",
+      "created_at": "2026-12-29T02:19:00Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-29T09:47:08Z",
-  "last_successful_fetch_at": "2026-12-29T09:47:08Z",
+  "last_run_at": "2026-12-29T17:35:24Z",
+  "last_successful_fetch_at": "2026-12-29T17:35:24Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -335,10 +335,49 @@
       "first_seen": "2026-12-29T09:47:08Z",
       "status": "USED",
       "source": "gamesradar"
+    },
+    "34657c219ab12cdc1f7dfa41": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "c55ed5f07886b55129061d0a": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "USED",
+      "source": "eurogamer"
+    },
+    "d5977ca0597a4dde6233df84": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "a737d6dc284d771754fbcce9": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "62367ac7035733baef4695ec": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "31bf584a06b11d95de4cf506": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "86e4c7d08b656a4a22d963ba": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "fd81f5c9b2b063e59e821c03": {
+      "first_seen": "2026-12-29T17:35:24Z",
+      "status": "NEW",
+      "source": "eurogamer"
     }
   },
   "digests_sent": [
-    "2026-11-17T06",
     "2026-11-17T18",
     "2026-11-19T18",
     "2026-11-20T18",
@@ -357,10 +396,11 @@
     "2026-12-22T18",
     "2026-12-23T18",
     "2026-12-24T18",
-    "2026-12-28T18"
+    "2026-12-28T18",
+    "2026-12-29T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-29T09:47:08Z",
+    "GEMINI_MODEL": "2026-12-29T17:35:24Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -370,100 +410,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z",
+      "checked_at": "2026-12-29T17:35:24Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 13,
+      "entries": 11,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 5,
-      "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "relevant": 7,
+      "new": 4,
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 8,
-      "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "relevant": 10,
+      "new": 2,
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 7,
+      "relevant": 5,
       "new": 1,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
-      "new": 0,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "new": 1,
+      "checked_at": "2026-12-29T17:35:24Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-29T09:47:08Z"
+      "checked_at": "2026-12-29T17:35:24Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-17T20:00:34Z",
-      "sources_ok": 10,
-      "new_items": 9,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-17T23:31:35Z",
       "sources_ok": 10,
@@ -1432,30 +1453,31 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-29T17:35:24Z",
+      "sources_ok": 9,
+      "new_items": 8,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR",
+        "UNEXPECTED_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:UNEXPECTED_ERROR",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "01237ad3d31edaa6c0502415": {
-      "item": {
-        "id": "01237ad3d31edaa6c0502415",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
-        "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer",
-        "summary": "Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer. The post GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims appeared first on Insider Gaming .",
-        "published_at": "2026-12-27T13:39:28Z",
-        "content_hash": "cc26f3c38128bce7dd890702",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "01237ad3d31edaa6c0502415",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-27T16:24:29Z",
-      "needs_eval": false
-    },
     "c4192a782748e9bcde289f50": {
       "item": {
         "id": "c4192a782748e9bcde289f50",
@@ -1497,9 +1519,156 @@
       },
       "first_seen": "2026-12-29T02:19:00Z",
       "needs_eval": true
+    },
+    "34657c219ab12cdc1f7dfa41": {
+      "item": {
+        "id": "34657c219ab12cdc1f7dfa41",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
+        "url": "https://ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
+        "summary": "Days after getting out of jail, Soulja Boy has started vibe coding his own official AI video game — typing prompts that ask for elements lifted straight from GTA 6.",
+        "published_at": "2026-12-29T15:20:13Z",
+        "content_hash": "60ddcde220bbb38b80635adb",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "34657c219ab12cdc1f7dfa41",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555332752.jpg"
+      },
+      "first_seen": "2026-12-29T17:35:24Z",
+      "needs_eval": true
+    },
+    "d5977ca0597a4dde6233df84": {
+      "item": {
+        "id": "d5977ca0597a4dde6233df84",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
+        "url": "https://ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
+        "summary": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph.",
+        "published_at": "2026-12-29T15:00:00Z",
+        "content_hash": "60fe69f48b7fcb0754d64e54",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "d5977ca0597a4dde6233df84",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg"
+      },
+      "first_seen": "2026-12-29T17:35:24Z",
+      "needs_eval": true
+    },
+    "a737d6dc284d771754fbcce9": {
+      "item": {
+        "id": "a737d6dc284d771754fbcce9",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
+        "url": "https://ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+        "summary": "Mallory Wu, who played Lucia’s longterm bestie, Andy, in GTA 6, has opened up about what the cast was and wasn't allowed to do, and in the process revealed that Rockstar had to send a reminder to the actors after someone broke NDA.",
+        "published_at": "2026-12-29T13:49:33Z",
+        "content_hash": "6b7e97b42d3081659400c4a8",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "a737d6dc284d771754fbcce9",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png"
+      },
+      "first_seen": "2026-12-29T17:35:24Z",
+      "needs_eval": true
+    },
+    "62367ac7035733baef4695ec": {
+      "item": {
+        "id": "62367ac7035733baef4695ec",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "This is the headset I've been enjoying GTA 6 with, but it's not the one I'd recommend to my mates this Christmas",
+        "url": "https://gamesradar.com/hardware/headsets-headphones/this-is-the-headset-ive-been-enjoying-gta-6-with-but-its-not-the-one-id-recommend-to-my-mates-this-christmas",
+        "summary": "SteelSeries' top headset might be the best for GTA 6 on paper, but it's far from the model I'd recommend to most players asking me over the holidays.",
+        "published_at": "2026-12-29T13:00:00Z",
+        "content_hash": "574d6eeee026e52ac94f60d2",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "62367ac7035733baef4695ec",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/6RVP4psnMUG8wKncG68zpe-1920-80.jpg"
+      },
+      "first_seen": "2026-12-29T17:35:24Z",
+      "needs_eval": true
+    },
+    "31bf584a06b11d95de4cf506": {
+      "item": {
+        "id": "31bf584a06b11d95de4cf506",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
+        "url": "https://insider-gaming.com/mandys-house-gta-6-location",
+        "summary": "Lucia was temporarily dropped from the headlines in GTA 6 once players discovered Mandy, so find out where her house is. The post Where is Mandy’s House in GTA 6? Location & How To Enter, Explained appeared first on Insider Gaming .",
+        "published_at": "2026-12-29T12:00:00Z",
+        "content_hash": "851ea096361b34ca51f462a3",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "31bf584a06b11d95de4cf506",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-29T17:35:24Z",
+      "needs_eval": true
+    },
+    "86e4c7d08b656a4a22d963ba": {
+      "item": {
+        "id": "86e4c7d08b656a4a22d963ba",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
+        "url": "https://ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+        "summary": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
+        "published_at": "2026-12-29T10:18:43Z",
+        "content_hash": "f03bb824fc718cb7dd41a7fe",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "86e4c7d08b656a4a22d963ba",
+        "image_url": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg"
+      },
+      "first_seen": "2026-12-29T17:35:24Z",
+      "needs_eval": true
+    },
+    "fd81f5c9b2b063e59e821c03": {
+      "item": {
+        "id": "fd81f5c9b2b063e59e821c03",
+        "source_id": "eurogamer",
+        "source_name": "Eurogamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "eurogamer",
+        "title": "My favourite moment of the year was the worst part of GTA 6",
+        "url": "https://eurogamer.net/gta-6-best-of-2026",
+        "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
+        "published_at": "2026-12-29T10:00:00Z",
+        "content_hash": "c852c0a27bfd98a09b67ea69",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "fd81f5c9b2b063e59e821c03",
+        "image_url": "https://assetsio.gnwcdn.com/gta-6-best-of-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "first_seen": "2026-12-29T17:35:24Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-29T09:47:08Z",
+  "persisted_at": "2026-12-29T17:35:24Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

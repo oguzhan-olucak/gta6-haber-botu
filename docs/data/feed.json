@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-29T09:47:08Z",
-    "last_run_at": "2026-12-29T09:47:08Z",
-    "last_successful_fetch_at": "2026-12-29T09:47:08Z",
+    "generated_at": "2026-12-29T17:35:24Z",
+    "last_run_at": "2026-12-29T17:35:24Z",
+    "last_successful_fetch_at": "2026-12-29T17:35:24Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 111,
+    "verified_total": 112,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 13,
+        "entries": 11,
         "relevant": 1,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 5,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "relevant": 7,
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "eurogamer",
@@ -63,8 +63,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 100,
-        "relevant": 8,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "relevant": 10,
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 7,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "relevant": 5,
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T09:47:08Z"
+        "checked_at": "2026-12-29T17:35:24Z"
       }
     ]
   },
   "hero_id": "9299ec8ca8e34f96f9d28c7e",
   "featured_ids": [
     "f10a6800fd2a9e7d9f44244c",
-    "ee994b4715580f3f28524100"
+    "c55ed5f07886b55129061d0a"
   ],
   "items": [
+    {
+      "id": "c55ed5f07886b55129061d0a",
+      "title": "GTA 6'da Boobie Ike karakteri için aktör, Rockstar’a dava açtı",
+      "summary": "Eurogamer, GTA 6'da Boobie Ike karakterinin görünümünün bir aktörün benzerliğinden alındığını iddia ederek Rockstar Games'e dava açtığını bildiriyor. Aktör, karakterin başka bir aktöre kredi verildiğini belirtiyor. Dava henüz mahkemede sonuçlanmadı.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-29T17:35:24Z",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_strength": 55,
+      "editorial_priority": 80,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/113",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "title_en": "Actor sues Rockstar over GTA 6’s Boobie Ike likeness",
+      "summary_en": "Eurogamer reports that an actor has filed a lawsuit against Rockstar Games, claiming the likeness used for the GTA 6 character Boobie Ike was based on him. The actor notes that the character is credited to a different performer. The case has not yet been resolved in court."
+    },
     {
       "id": "9299ec8ca8e34f96f9d28c7e",
       "title": "RPG geliştiricisi, GTA 6 başrol Jason'un genç erkeklere saygı öğretmesini umuyor",
@@ -1924,40 +1954,6 @@
       "image_credit": "Insider Gaming",
       "title_en": "Snow Weather Footage from GTA 6 Circulates Online",
       "summary_en": "A series of clips shared on social media show how GTA 6’s snowy weather mechanics appear. The footage was posted by Insider Gaming, but no official confirmation has been provided."
-    },
-    {
-      "id": "45a18190b57ad20b4c40ec50",
-      "title": "Aktör Stephen Root, GTA 6'daki Karakteri İçin 15 Bin Replik Kaydettiğini Belirtti",
-      "summary": "Emmy ödüllü oyuncu Stephen Root, GTA 6'da canlandırdığı Brian karakteri için 15 bin replik kaydettiğini ifade etti. Aktörün açıklamasına göre bu geniş kapsamlı seslendirme çalışması, oyunda yer alan çok sayıda farklı senaryoyu kapsayacak şekilde gerçekleştirildi.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-05T22:51:42Z",
-      "why_this_label": "2 bağımsız yayın: GamesRadar+, Insider Gaming",
-      "source_strength": 75,
-      "editorial_priority": 88,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird"
-        },
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/53",
-      "reactions_total": null,
-      "location_id": "port_gellhorn",
-      "region": "Port Gellhorn & Ambrosia",
-      "image": "https://cdn.mos.cms.futurecdn.net/hDEpCpbkvXZtvrswTnCNom-1920-80.jpg",
-      "image_credit": "GamesRadar+",
-      "title_en": "Actor Stephen Root Says He Recorded 15,000 Lines for GTA 6 Character",
-      "summary_en": "Emmy-winning actor Stephen Root stated that he recorded 15,000 lines of dialogue for his character Brian in GTA 6. According to the actor, the extensive recording sessions were done to cover numerous different scenarios within the game."
     }
   ]
 }

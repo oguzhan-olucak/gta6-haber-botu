@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-30T11:06:12Z",
-    "last_run_at": "2026-12-30T11:06:12Z",
-    "last_successful_fetch_at": "2026-12-30T11:06:12Z",
+    "generated_at": "2026-12-30T18:24:47Z",
+    "last_run_at": "2026-12-30T18:24:47Z",
+    "last_successful_fetch_at": "2026-12-30T18:24:47Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 115,
+    "verified_total": 116,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 12,
+        "entries": 13,
         "relevant": 1,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 2,
+        "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 8,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "relevant": 9,
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 4,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "relevant": 5,
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "relevant": 1,
+        "checked_at": "2026-12-30T18:24:47Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,16 +109,46 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T11:06:12Z"
+        "checked_at": "2026-12-30T18:24:47Z"
       }
     ]
   },
-  "hero_id": "9299ec8ca8e34f96f9d28c7e",
+  "hero_id": "d5868b641c2c879405ce97c2",
   "featured_ids": [
-    "f10a6800fd2a9e7d9f44244c",
-    "c55ed5f07886b55129061d0a"
+    "9299ec8ca8e34f96f9d28c7e",
+    "f10a6800fd2a9e7d9f44244c"
   ],
   "items": [
+    {
+      "id": "d5868b641c2c879405ce97c2",
+      "title": "GTA 6’nın oyuncularını akıllı varsaydığını bir geliştirici belirtti",
+      "summary": "GamesRadar+ haberine göre, Rockstar’ın bir geliştiricisi GTA 6’nın oyuncularının akıllı olduğunu varsayan bir “akıllı oyun” olduğunu söylüyor. Geliştirici, oyunun bir “anlatı motoru” üzerine kurulu olduğunu iddia ediyor. Bu açıklama resmi bir duyuru olarak doğrulanmadı.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-30T18:24:47Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 82,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/117",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": null,
+      "summary_en": null
+    },
     {
       "id": "d5977ca0597a4dde6233df84",
       "title": "GTA 6’da Yaya Keşif, Ayrıntıları Ortaya Çıkarıyor",
@@ -1924,36 +1954,6 @@
       "image_credit": "Eurogamer",
       "title_en": "Modders discover potential for snow in GTA 6",
       "summary_en": "Eurogamer reports that some modders have found that the Grand Theft Auto 6 engine is capable of generating snow. While the game’s Florida‑based setting does not feature snow, this finding fuels speculation about a possible holiday event. No official confirmation has been made."
-    },
-    {
-      "id": "730f1cc3f0aca967bdc5a7c3",
-      "title": "GTA 6 Close Surveillance Görevi İçin Rehber Yayınlandı",
-      "summary": "Video Games Chronicle, GTA 6’da Close Surveillance görevini nasıl tamamlayacağını gösteren bir rehber yayınladığını bildiriyor. Rehberde görevde izlenmesi gereken adımlar ve ipuçları yer alıyor. Ancak bu bilgiler resmi bir açıklama değildir.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-07T02:44:59Z",
-      "why_this_label": "Tek yayın: Video Games Chronicle",
-      "source_strength": 55,
-      "editorial_priority": 81,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/57",
-      "reactions_total": null,
-      "location_id": "port_gellhorn",
-      "region": "Port Gellhorn & Ambrosia",
-      "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-close-surveilliance-walkthrough-8.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "Guide Published for GTA 6 Close Surveillance Mission",
-      "summary_en": "Video Games Chronicle reports that it has published a guide on how to complete the Close Surveillance mission in GTA 6. The guide outlines the steps and tips needed for the mission, but the information is not an official announcement."
     }
   ]
 }

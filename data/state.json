@@ -1,16 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-30T11:06:12Z",
-  "last_successful_fetch_at": "2026-12-30T11:06:12Z",
+  "last_run_at": "2026-12-30T18:24:47Z",
+  "last_successful_fetch_at": "2026-12-30T18:24:47Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "2cd7a44a3ab645af3dba1104": {
-      "first_seen": "2026-12-20T17:12:03Z",
-      "status": "USED",
-      "source": "ign"
-    },
     "113ea8ed164753f4fc5d4460": {
       "first_seen": "2026-12-21T13:21:16Z",
       "status": "USED",
@@ -380,10 +375,39 @@
       "first_seen": "2026-12-30T03:27:07Z",
       "status": "USED",
       "source": "ign"
+    },
+    "d5868b641c2c879405ce97c2": {
+      "first_seen": "2026-12-30T18:24:47Z",
+      "status": "USED",
+      "source": "gamesradar"
+    },
+    "369ea1320b0da7538706f525": {
+      "first_seen": "2026-12-30T18:24:47Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "51ce202c15bdeb72bbf5a384": {
+      "first_seen": "2026-12-30T18:24:47Z",
+      "status": "NEW",
+      "source": "gamesradar"
+    },
+    "0297c46dc60d581263555cf5": {
+      "first_seen": "2026-12-30T18:24:47Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "9c6fd0937d8cea9477c12654": {
+      "first_seen": "2026-12-30T18:24:47Z",
+      "status": "NEW",
+      "source": "insider_gaming"
+    },
+    "2d811d852e09479e07c84abb": {
+      "first_seen": "2026-12-30T18:24:47Z",
+      "status": "NEW",
+      "source": "ign"
     }
   },
   "digests_sent": [
-    "2026-11-17T18",
     "2026-11-19T18",
     "2026-11-20T18",
     "2026-11-22T06",
@@ -402,10 +426,11 @@
     "2026-12-23T18",
     "2026-12-24T18",
     "2026-12-28T18",
-    "2026-12-29T18"
+    "2026-12-29T18",
+    "2026-12-30T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-30T11:06:12Z",
+    "GEMINI_MODEL": "2026-12-30T18:24:47Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -415,100 +440,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z",
+      "checked_at": "2026-12-30T18:24:47Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 12,
+      "entries": 13,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 2,
+      "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 8,
-      "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "relevant": 9,
+      "new": 3,
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 10,
       "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 4,
-      "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "relevant": 5,
+      "new": 2,
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
-      "new": 0,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "relevant": 1,
+      "new": 1,
+      "checked_at": "2026-12-30T18:24:47Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-30T11:06:12Z"
+      "checked_at": "2026-12-30T18:24:47Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-18T15:42:07Z",
-      "sources_ok": 10,
-      "new_items": 10,
-      "published": 1,
-      "gemini_calls": 1,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-18T20:06:14Z",
       "sources_ok": 10,
@@ -1476,51 +1482,29 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-30T18:24:47Z",
+      "sources_ok": 9,
+      "new_items": 6,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "c4192a782748e9bcde289f50": {
-      "item": {
-        "id": "c4192a782748e9bcde289f50",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
-        "url": "https://insider-gaming.com/mutated-strawberry-gta-6",
-        "summary": "It's hard to know what to do with a Mutated Strawberry, and you're posed with this very dilemma in GTA 6, thanks to Kyle McKittrick. The post Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-28T12:00:00Z",
-        "content_hash": "3cfea3c9c8e111b81a2e826c",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "c4192a782748e9bcde289f50",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-28T18:53:56Z",
-      "needs_eval": false
-    },
-    "f2d7a6985c5af4ce079b5d67": {
-      "item": {
-        "id": "f2d7a6985c5af4ce079b5d67",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
-        "url": "https://ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
-        "summary": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\"",
-        "published_at": "2026-12-28T18:14:43Z",
-        "content_hash": "47e64bde5463b9aa523f96b4",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "f2d7a6985c5af4ce079b5d67",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg"
-      },
-      "first_seen": "2026-12-29T02:19:00Z",
-      "needs_eval": false
-    },
     "a737d6dc284d771754fbcce9": {
       "item": {
         "id": "a737d6dc284d771754fbcce9",
@@ -1625,9 +1609,114 @@
       },
       "first_seen": "2026-12-29T17:35:24Z",
       "needs_eval": true
+    },
+    "369ea1320b0da7538706f525": {
+      "item": {
+        "id": "369ea1320b0da7538706f525",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+        "url": "https://ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+        "summary": "YouTuber The Scenic Gamer went to Key Largo in Florida, which is what GTA 6’s first chapter area, Key Lento, is based on. As well as visiting what looks like Jason’s stilted seafront house, the YouTuber saw the marina and the Rusty Anchor bar, which looks exactly the same as it does in-game.",
+        "published_at": "2026-12-30T16:46:39Z",
+        "content_hash": "536153d4564d7b4da19d27ea",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "369ea1320b0da7538706f525",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/30/j-house-1798649043956.png"
+      },
+      "first_seen": "2026-12-30T18:24:47Z",
+      "needs_eval": true
+    },
+    "51ce202c15bdeb72bbf5a384": {
+      "item": {
+        "id": "51ce202c15bdeb72bbf5a384",
+        "source_id": "gamesradar",
+        "source_name": "GamesRadar+",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "future_plc",
+        "title": "Devs hope GTA 6 gives other games the confidence to be weird",
+        "url": "https://gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal",
+        "summary": "\"I hope that other games can take inspiration from the way that it lets the player fail\"",
+        "published_at": "2026-12-30T15:34:28Z",
+        "content_hash": "b3a1eb0fa27f8978f263d32b",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "51ce202c15bdeb72bbf5a384",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/JZhMemqi2SKHXVMiWv92FN-1920-80.jpg"
+      },
+      "first_seen": "2026-12-30T18:24:47Z",
+      "needs_eval": true
+    },
+    "0297c46dc60d581263555cf5": {
+      "item": {
+        "id": "0297c46dc60d581263555cf5",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+        "url": "https://ign.com/articles/relationship-level-patch-gta-6",
+        "summary": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
+        "published_at": "2026-12-30T12:20:11Z",
+        "content_hash": "2e136a782008b3d8d83cb8ba",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "0297c46dc60d581263555cf5",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/30/gtavi-16-1798633158366.jpg"
+      },
+      "first_seen": "2026-12-30T18:24:47Z",
+      "needs_eval": true
+    },
+    "9c6fd0937d8cea9477c12654": {
+      "item": {
+        "id": "9c6fd0937d8cea9477c12654",
+        "source_id": "insider_gaming",
+        "source_name": "Insider Gaming",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "insider_gaming",
+        "title": "How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location",
+        "url": "https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown",
+        "summary": "If you're looking for a nudist location early on in GTA 6, you should check out the Tiki Touchdown bar in Key Lento. The post How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location appeared first on Insider Gaming .",
+        "published_at": "2026-12-30T12:00:00Z",
+        "content_hash": "ff023f3838048801e6fabe93",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "9c6fd0937d8cea9477c12654",
+        "image_url": ""
+      },
+      "first_seen": "2026-12-30T18:24:47Z",
+      "needs_eval": true
+    },
+    "2d811d852e09479e07c84abb": {
+      "item": {
+        "id": "2d811d852e09479e07c84abb",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+        "url": "https://ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+        "summary": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
+        "published_at": "2026-12-30T09:36:29Z",
+        "content_hash": "2d9fdf1e8dcc71fbcd26f9ee",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "2d811d852e09479e07c84abb",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/23/ultimate-edition-stock-305-04-1798059943088.jpg"
+      },
+      "first_seen": "2026-12-30T18:24:47Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-30T11:06:12Z",
+  "persisted_at": "2026-12-30T18:24:47Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

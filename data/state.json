@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-30T03:27:07Z",
-  "last_successful_fetch_at": "2026-12-30T03:27:07Z",
+  "last_run_at": "2026-12-30T11:06:12Z",
+  "last_successful_fetch_at": "2026-12-30T11:06:12Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -328,7 +328,7 @@
     },
     "f2d7a6985c5af4ce079b5d67": {
       "first_seen": "2026-12-29T02:19:00Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "9299ec8ca8e34f96f9d28c7e": {
@@ -348,7 +348,7 @@
     },
     "d5977ca0597a4dde6233df84": {
       "first_seen": "2026-12-29T17:35:24Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "ign"
     },
     "a737d6dc284d771754fbcce9": {
@@ -405,7 +405,7 @@
     "2026-12-29T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-30T03:27:07Z",
+    "GEMINI_MODEL": "2026-12-30T11:06:12Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -415,7 +415,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z",
+      "checked_at": "2026-12-30T11:06:12Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -423,98 +423,73 @@
       "entries": 12,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 2,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 8,
-      "new": 1,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "new": 0,
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 10,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 4,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-30T03:27:07Z"
+      "checked_at": "2026-12-30T11:06:12Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-18T08:52:23Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 0,
-      "gemini_calls": 4,
-      "error_classes": [
-        "RSS_PARSE_ERROR",
-        "GEMINI_SCHEMA_ERROR",
-        "GEMINI_SCHEMA_ERROR",
-        "GEMINI_SCHEMA_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:ok",
-        "gemini:ok",
-        "gemini:ok",
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-18T15:42:07Z",
       "sources_ok": 10,
@@ -1481,6 +1456,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-30T11:06:12Z",
+      "sources_ok": 9,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1524,28 +1519,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg"
       },
       "first_seen": "2026-12-29T02:19:00Z",
-      "needs_eval": true
-    },
-    "d5977ca0597a4dde6233df84": {
-      "item": {
-        "id": "d5977ca0597a4dde6233df84",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
-        "url": "https://ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-        "summary": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph.",
-        "published_at": "2026-12-29T15:00:00Z",
-        "content_hash": "60fe69f48b7fcb0754d64e54",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "d5977ca0597a4dde6233df84",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg"
-      },
-      "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "a737d6dc284d771754fbcce9": {
       "item": {
@@ -1653,7 +1627,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-30T03:27:07Z",
+  "persisted_at": "2026-12-30T11:06:12Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

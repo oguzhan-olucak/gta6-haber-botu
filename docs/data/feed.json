@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-30T03:27:07Z",
-    "last_run_at": "2026-12-30T03:27:07Z",
-    "last_successful_fetch_at": "2026-12-30T03:27:07Z",
+    "generated_at": "2026-12-30T11:06:12Z",
+    "last_run_at": "2026-12-30T11:06:12Z",
+    "last_successful_fetch_at": "2026-12-30T11:06:12Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 114,
+    "verified_total": 115,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,7 +19,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "rockstar_google_news",
@@ -28,7 +28,7 @@
         "state": "ok",
         "entries": 12,
         "relevant": 1,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 8,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 4,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T03:27:07Z"
+        "checked_at": "2026-12-30T11:06:12Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "c55ed5f07886b55129061d0a"
   ],
   "items": [
+    {
+      "id": "d5977ca0597a4dde6233df84",
+      "title": "GTA 6’da Yaya Keşif, Ayrıntıları Ortaya Çıkarıyor",
+      "summary": "IGN, GTA 6 dünyasını yaya olarak keşfetmenin, sürüşte gözden kaçan detayları ortaya çıkardığını bildiriyor. Leonida ve Vice City bölgelerinde yürürken oyunun sunduğu ince ayrıntıların fark edilebileceği iddia ediliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-30T11:06:12Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 67,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/116",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Exploring GTA 6 on Foot Reveals Hidden Details",
+      "summary_en": "IGN reports that exploring GTA 6 on foot uncovers details that are missed when driving at high speed. The article claims that walking through Leonida and Vice City highlights intricate aspects of the game world."
+    },
     {
       "id": "d9a24b9b4fe8c4d091c4e3ab",
       "title": "GTA 6 davası: Rockstar’ın Boobie Ike karakteriyle ilgili e-postaları ortaya çıktı",
@@ -1924,36 +1954,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "Guide Published for GTA 6 Close Surveillance Mission",
       "summary_en": "Video Games Chronicle reports that it has published a guide on how to complete the Close Surveillance mission in GTA 6. The guide outlines the steps and tips needed for the mission, but the information is not an official announcement."
-    },
-    {
-      "id": "669aa8f50b8e34be3b4bb553",
-      "title": "GTA 6 'Child’s Play' görevinde Rafa'yı kurtarma ve Gustavo'yu durdurma rehberi",
-      "summary": "Video Games Chronicle, GTA 6'da 'Child’s Play' görevinde Rafa'yı kurtarmak, kaçıranlardan kaçmak ve Gustavo'yu takip ederek Family Matters trofeyi elde etmek için izlenebilecek adımları bildiriyor. Rehber, görevdeki temel stratejileri ve olası zorlukları açıklıyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-06T21:24:33Z",
-      "why_this_label": "Tek yayın: Video Games Chronicle",
-      "source_strength": 55,
-      "editorial_priority": 81,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-childs-play-walkthrough"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/56",
-      "reactions_total": null,
-      "location_id": "port_gellhorn",
-      "region": "Port Gellhorn & Ambrosia",
-      "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-childs-play-walkthrough-7.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "GTA 6 'Child’s Play' Mission Guide: How to Rescue Rafa and Stop Gustavo",
-      "summary_en": "Video Games Chronicle reports a step‑by‑step guide for rescuing Rafa, escaping the kidnappers and chasing Gustavo in GTA 6's 'Child’s Play' mission, outlining key strategies and potential challenges."
     }
   ]
 }

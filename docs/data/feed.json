@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-29T22:51:48Z",
-    "last_run_at": "2026-12-29T22:51:48Z",
-    "last_successful_fetch_at": "2026-12-29T22:51:48Z",
+    "generated_at": "2026-12-30T03:27:07Z",
+    "last_run_at": "2026-12-30T03:27:07Z",
+    "last_successful_fetch_at": "2026-12-30T03:27:07Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 113,
+    "verified_total": 114,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 11,
+        "entries": 12,
         "relevant": 1,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 2,
         "relevant": 0,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 7,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "relevant": 8,
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 4,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-29T22:51:48Z"
+        "checked_at": "2026-12-30T03:27:07Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "c55ed5f07886b55129061d0a"
   ],
   "items": [
+    {
+      "id": "d9a24b9b4fe8c4d091c4e3ab",
+      "title": "GTA 6 davası: Rockstar’ın Boobie Ike karakteriyle ilgili e-postaları ortaya çıktı",
+      "summary": "IGN, mahkeme belgelerine dayanarak, George Anthony Richardson’ın Rockstar Games’e karşı Boobie Ike karakteriyle ilgili açtığı davada şirketin aktöre gönderdiği e-postaların ortaya çıktığını bildiriyor. Belgeler, davanın içeriği hakkında yeni bilgiler sunduğu iddia ediliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-30T03:27:07Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 79,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/115",
+      "reactions_total": null,
+      "location_id": "port_gellhorn",
+      "region": "Port Gellhorn & Ambrosia",
+      "image": "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "GTA 6 lawsuit: Rockstar emails about Boobie Ike character revealed",
+      "summary_en": "IGN reports, based on court documents, that emails from Rockstar Games to actor George Anthony Richardson have surfaced in his lawsuit over the Boobie Ike character in GTA 6. The documents are said to provide new details about the case."
+    },
     {
       "id": "34657c219ab12cdc1f7dfa41",
       "title": "Soulja Boy, GTA 6 öğeleri içeren AI oyununu kodlamaya başladı",
@@ -1924,36 +1954,6 @@
       "image_credit": "Video Games Chronicle",
       "title_en": "GTA 6 'Child’s Play' Mission Guide: How to Rescue Rafa and Stop Gustavo",
       "summary_en": "Video Games Chronicle reports a step‑by‑step guide for rescuing Rafa, escaping the kidnappers and chasing Gustavo in GTA 6's 'Child’s Play' mission, outlining key strategies and potential challenges."
-    },
-    {
-      "id": "d97a362ade29aeaca01dcd56",
-      "title": "Rockstar'ın geçmişi, GTA 6’nın Amerika mesajını aydınlatıyor",
-      "summary": "Eurogamer, Rockstar'ın son on yılda Amerika üzerine nasıl konuştuğunu inceliyor ve stüdyonun GTA 6’da verdiği mesajın geçmişteki tutumlarla bağlantılı olduğunu belirtiyor. Yazar, şirketin Amerikan kültürüyle ilişkisine dair net bir açıklama yapmadığını, ancak mesajın daha belirgin hale geldiğini iddia ediyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "OTHER",
-      "category_tr": "Gündem",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-06T13:15:25Z",
-      "why_this_label": "Tek yayın: Eurogamer",
-      "source_strength": 55,
-      "editorial_priority": 81,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/rockstars-past-gta-6-present-message-on-america"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/55",
-      "reactions_total": null,
-      "location_id": "vice_city",
-      "region": "Vice City",
-      "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "image_credit": "Eurogamer",
-      "title_en": "Rockstar's past sheds light on GTA 6's message about America",
-      "summary_en": "Eurogamer examines how Rockstar has spoken about America over the past ten years and suggests that the studio's message in GTA 6 is linked to its historical stance. The author notes that while the company has not made a clear statement about its relationship with American culture, the message appears to be becoming more explicit."
     }
   ]
 }

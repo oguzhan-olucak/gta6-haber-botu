@@ -1,16 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-31T06:01:32Z",
-  "last_successful_fetch_at": "2026-12-31T06:01:32Z",
+  "last_run_at": "2026-12-31T14:19:17Z",
+  "last_successful_fetch_at": "2026-12-31T14:19:17Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "113ea8ed164753f4fc5d4460": {
-      "first_seen": "2026-12-21T13:21:16Z",
-      "status": "USED",
-      "source": "vgc"
-    },
     "9fcc04a87a4dd89ca28de69a": {
       "first_seen": "2026-12-21T21:45:29Z",
       "status": "REVIEW_HELD",
@@ -405,6 +400,31 @@
       "first_seen": "2026-12-30T18:24:47Z",
       "status": "NEW",
       "source": "ign"
+    },
+    "4040bb294b5976d46e5e3b1f": {
+      "first_seen": "2026-12-31T14:19:17Z",
+      "status": "REVIEW_HELD",
+      "source": "insider_gaming"
+    },
+    "c0660d883e7b3b8ae9bbe1b1": {
+      "first_seen": "2026-12-31T14:19:17Z",
+      "status": "USED",
+      "source": "insider_gaming"
+    },
+    "60da675a8d8605655f9bc3d8": {
+      "first_seen": "2026-12-31T14:19:17Z",
+      "status": "NEW",
+      "source": "eurogamer"
+    },
+    "c0e406e6d4476aab9192fbff": {
+      "first_seen": "2026-12-31T14:19:17Z",
+      "status": "NEW",
+      "source": "ign"
+    },
+    "32187d13f48edc227ef7bead": {
+      "first_seen": "2026-12-31T14:19:17Z",
+      "status": "NEW",
+      "source": "eurogamer"
     }
   },
   "digests_sent": [
@@ -430,7 +450,7 @@
     "2026-12-31T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-31T06:01:32Z",
+    "GEMINI_MODEL": "2026-12-31T14:19:17Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -440,105 +460,82 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z",
+      "checked_at": "2026-12-31T14:19:17Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 14,
+      "entries": 13,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "take_two_google_news": {
       "ok": true,
-      "entries": 1,
+      "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "checked_at": "2026-12-31T14:19:17Z",
+      "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 9,
-      "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "relevant": 8,
+      "new": 1,
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
-      "relevant": 10,
-      "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "relevant": 12,
+      "new": 2,
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 1,
-      "new": 0,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "relevant": 3,
+      "new": 2,
+      "checked_at": "2026-12-31T14:19:17Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-31T06:01:32Z"
+      "checked_at": "2026-12-31T14:19:17Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-19T02:41:59Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 0,
-      "gemini_calls": 4,
-      "error_classes": [
-        "RSS_PARSE_ERROR",
-        "GEMINI_SCHEMA_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok",
-        "groq:ok",
-        "groq:RATE_LIMIT_QUOTA",
-        "github:GEMINI_SCHEMA_ERROR"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-19T08:38:32Z",
       "sources_ok": 10,
@@ -1501,114 +1498,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-31T14:19:17Z",
+      "sources_ok": 9,
+      "new_items": 5,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "a737d6dc284d771754fbcce9": {
-      "item": {
-        "id": "a737d6dc284d771754fbcce9",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
-        "url": "https://ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
-        "summary": "Mallory Wu, who played Lucia’s longterm bestie, Andy, in GTA 6, has opened up about what the cast was and wasn't allowed to do, and in the process revealed that Rockstar had to send a reminder to the actors after someone broke NDA.",
-        "published_at": "2026-12-29T13:49:33Z",
-        "content_hash": "6b7e97b42d3081659400c4a8",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "a737d6dc284d771754fbcce9",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png"
-      },
-      "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": false
-    },
-    "62367ac7035733baef4695ec": {
-      "item": {
-        "id": "62367ac7035733baef4695ec",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "This is the headset I've been enjoying GTA 6 with, but it's not the one I'd recommend to my mates this Christmas",
-        "url": "https://gamesradar.com/hardware/headsets-headphones/this-is-the-headset-ive-been-enjoying-gta-6-with-but-its-not-the-one-id-recommend-to-my-mates-this-christmas",
-        "summary": "SteelSeries' top headset might be the best for GTA 6 on paper, but it's far from the model I'd recommend to most players asking me over the holidays.",
-        "published_at": "2026-12-29T13:00:00Z",
-        "content_hash": "574d6eeee026e52ac94f60d2",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "62367ac7035733baef4695ec",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/6RVP4psnMUG8wKncG68zpe-1920-80.jpg"
-      },
-      "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": false
-    },
-    "31bf584a06b11d95de4cf506": {
-      "item": {
-        "id": "31bf584a06b11d95de4cf506",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
-        "url": "https://insider-gaming.com/mandys-house-gta-6-location",
-        "summary": "Lucia was temporarily dropped from the headlines in GTA 6 once players discovered Mandy, so find out where her house is. The post Where is Mandy’s House in GTA 6? Location & How To Enter, Explained appeared first on Insider Gaming .",
-        "published_at": "2026-12-29T12:00:00Z",
-        "content_hash": "851ea096361b34ca51f462a3",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "31bf584a06b11d95de4cf506",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": false
-    },
-    "86e4c7d08b656a4a22d963ba": {
-      "item": {
-        "id": "86e4c7d08b656a4a22d963ba",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
-        "url": "https://ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-        "summary": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
-        "published_at": "2026-12-29T10:18:43Z",
-        "content_hash": "f03bb824fc718cb7dd41a7fe",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "86e4c7d08b656a4a22d963ba",
-        "image_url": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg"
-      },
-      "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": false
-    },
-    "fd81f5c9b2b063e59e821c03": {
-      "item": {
-        "id": "fd81f5c9b2b063e59e821c03",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "My favourite moment of the year was the worst part of GTA 6",
-        "url": "https://eurogamer.net/gta-6-best-of-2026",
-        "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
-        "published_at": "2026-12-29T10:00:00Z",
-        "content_hash": "c852c0a27bfd98a09b67ea69",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "fd81f5c9b2b063e59e821c03",
-        "image_url": "https://assetsio.gnwcdn.com/gta-6-best-of-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": false
-    },
     "0297c46dc60d581263555cf5": {
       "item": {
         "id": "0297c46dc60d581263555cf5",
@@ -1671,9 +1584,72 @@
       },
       "first_seen": "2026-12-30T18:24:47Z",
       "needs_eval": true
+    },
+    "60da675a8d8605655f9bc3d8": {
+      "item": {
+        "id": "60da675a8d8605655f9bc3d8",
+        "source_id": "eurogamer",
+        "source_name": "Eurogamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "eurogamer",
+        "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+        "url": "https://eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+        "summary": "So there you have it! GTA 6 is Eurogamer's game of the year . It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \" GTA 6 is astounding because it's so many separate things, executed so surprisingly well, that it adds up to something almost overwhelmingly powerful.\" Read more",
+        "published_at": "2026-12-31T11:32:40Z",
+        "content_hash": "d499b56f71bfe156c1f2f8aa",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "60da675a8d8605655f9bc3d8",
+        "image_url": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "first_seen": "2026-12-31T14:19:17Z",
+      "needs_eval": true
+    },
+    "c0e406e6d4476aab9192fbff": {
+      "item": {
+        "id": "c0e406e6d4476aab9192fbff",
+        "source_id": "ign",
+        "source_name": "IGN",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "ign",
+        "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+        "url": "https://ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+        "summary": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
+        "published_at": "2026-12-31T11:02:48Z",
+        "content_hash": "25b66624da61d68decb241f4",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "c0e406e6d4476aab9192fbff",
+        "image_url": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg"
+      },
+      "first_seen": "2026-12-31T14:19:17Z",
+      "needs_eval": true
+    },
+    "32187d13f48edc227ef7bead": {
+      "item": {
+        "id": "32187d13f48edc227ef7bead",
+        "source_id": "eurogamer",
+        "source_name": "Eurogamer",
+        "trust_class": "ESTABLISHED_MEDIA",
+        "origin_group": "eurogamer",
+        "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+        "url": "https://eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+        "summary": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success. After tailing the armoured van to the bank, following its couriers inside and clumsily blasting my way through a locked door to the briefly open vault, then blasting my way back out (and blasting my way a bit further for good measure, to an already half-crumpled getaway car and out into the sticks of Leonida), I found myself in a five-star police chase. Read more",
+        "published_at": "2026-12-31T10:00:00Z",
+        "content_hash": "0c144f4861d2420c1c5b6a32",
+        "cited_origins": [],
+        "url_verified": false,
+        "via": "rss",
+        "raw_id": "32187d13f48edc227ef7bead",
+        "image_url": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp"
+      },
+      "first_seen": "2026-12-31T14:19:17Z",
+      "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-31T06:01:32Z",
+  "persisted_at": "2026-12-31T14:19:17Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

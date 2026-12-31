@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-30T23:52:39Z",
-  "last_successful_fetch_at": "2026-12-30T23:52:39Z",
+  "last_run_at": "2026-12-31T06:01:32Z",
+  "last_successful_fetch_at": "2026-12-31T06:01:32Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -348,22 +348,22 @@
     },
     "a737d6dc284d771754fbcce9": {
       "first_seen": "2026-12-29T17:35:24Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "62367ac7035733baef4695ec": {
       "first_seen": "2026-12-29T17:35:24Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "gamesradar"
     },
     "31bf584a06b11d95de4cf506": {
       "first_seen": "2026-12-29T17:35:24Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "insider_gaming"
     },
     "86e4c7d08b656a4a22d963ba": {
       "first_seen": "2026-12-29T17:35:24Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "fd81f5c9b2b063e59e821c03": {
@@ -388,7 +388,7 @@
     },
     "51ce202c15bdeb72bbf5a384": {
       "first_seen": "2026-12-30T18:24:47Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "gamesradar"
     },
     "0297c46dc60d581263555cf5": {
@@ -408,7 +408,6 @@
     }
   },
   "digests_sent": [
-    "2026-11-19T18",
     "2026-11-20T18",
     "2026-11-22T06",
     "2026-11-24T06",
@@ -427,10 +426,11 @@
     "2026-12-24T18",
     "2026-12-28T18",
     "2026-12-29T18",
-    "2026-12-30T18"
+    "2026-12-30T18",
+    "2026-12-31T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-30T18:24:47Z",
+    "GEMINI_MODEL": "2026-12-31T06:01:32Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -440,103 +440,81 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z",
+      "checked_at": "2026-12-31T06:01:32Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 12,
+      "entries": 14,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "ign": {
       "ok": true,
       "entries": 20,
       "relevant": 9,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 10,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2026-12-30T23:52:39Z"
+      "checked_at": "2026-12-31T06:01:32Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-18T23:37:30Z",
-      "sources_ok": 10,
-      "new_items": 1,
-      "published": 1,
-      "gemini_calls": 3,
-      "error_classes": [
-        "RSS_PARSE_ERROR",
-        "GEMINI_SCHEMA_ERROR",
-        "GEMINI_SCHEMA_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:ok",
-        "gemini:ok",
-        "gemini:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-19T02:41:59Z",
       "sources_ok": 10,
@@ -1503,6 +1481,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2026-12-31T06:01:32Z",
+      "sources_ok": 9,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1525,7 +1523,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png"
       },
       "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "62367ac7035733baef4695ec": {
       "item": {
@@ -1546,7 +1544,7 @@
         "image_url": "https://cdn.mos.cms.futurecdn.net/6RVP4psnMUG8wKncG68zpe-1920-80.jpg"
       },
       "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "31bf584a06b11d95de4cf506": {
       "item": {
@@ -1567,7 +1565,7 @@
         "image_url": ""
       },
       "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "86e4c7d08b656a4a22d963ba": {
       "item": {
@@ -1588,7 +1586,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg"
       },
       "first_seen": "2026-12-29T17:35:24Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "fd81f5c9b2b063e59e821c03": {
       "item": {
@@ -1610,27 +1608,6 @@
       },
       "first_seen": "2026-12-29T17:35:24Z",
       "needs_eval": false
-    },
-    "51ce202c15bdeb72bbf5a384": {
-      "item": {
-        "id": "51ce202c15bdeb72bbf5a384",
-        "source_id": "gamesradar",
-        "source_name": "GamesRadar+",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "future_plc",
-        "title": "Devs hope GTA 6 gives other games the confidence to be weird",
-        "url": "https://gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal",
-        "summary": "\"I hope that other games can take inspiration from the way that it lets the player fail\"",
-        "published_at": "2026-12-30T15:34:28Z",
-        "content_hash": "b3a1eb0fa27f8978f263d32b",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "51ce202c15bdeb72bbf5a384",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/JZhMemqi2SKHXVMiWv92FN-1920-80.jpg"
-      },
-      "first_seen": "2026-12-30T18:24:47Z",
-      "needs_eval": true
     },
     "0297c46dc60d581263555cf5": {
       "item": {
@@ -1696,7 +1673,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2026-12-30T23:52:39Z",
+  "persisted_at": "2026-12-31T06:01:32Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

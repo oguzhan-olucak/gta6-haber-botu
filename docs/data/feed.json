@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-30T23:52:39Z",
-    "last_run_at": "2026-12-30T23:52:39Z",
-    "last_successful_fetch_at": "2026-12-30T23:52:39Z",
+    "generated_at": "2026-12-31T06:01:32Z",
+    "last_run_at": "2026-12-31T06:01:32Z",
+    "last_successful_fetch_at": "2026-12-31T06:01:32Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 117,
+    "verified_total": 118,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 12,
+        "entries": 14,
         "relevant": 1,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 9,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 10,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 5,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 1,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-30T23:52:39Z"
+        "checked_at": "2026-12-31T06:01:32Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "c55ed5f07886b55129061d0a"
   ],
   "items": [
+    {
+      "id": "51ce202c15bdeb72bbf5a384",
+      "title": "GTA 6'nin diğer oyunlara tuhaf olma cesareti vermesi umuluyor",
+      "summary": "GamesRadar+ haberine göre, GTA 6 geliştiricileri oyunun oyuncunun başarısız olmasına izin vermesinin diğer oyunlara ilham kaynağı olmasını umduklarını belirtiyor. Bu görüş, oyunun tuhaf ve sert öğelerden vazgeçmeden geniş bir çekicilik sağlaması hedefiyle ilişkilendiriliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2026-12-31T06:01:32Z",
+      "why_this_label": "Tek yayın: GamesRadar+",
+      "source_strength": 55,
+      "editorial_priority": 71,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/119",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://cdn.mos.cms.futurecdn.net/JZhMemqi2SKHXVMiWv92FN-1920-80.jpg",
+      "image_credit": "GamesRadar+",
+      "title_en": "Developers Hope GTA 6 Will Encourage Other Games to Embrace Weirdness",
+      "summary_en": "According to GamesRadar+, GTA 6 developers say they hope the game’s willingness to let players fail will inspire other titles to be more unconventional. The comment suggests they aim for a balance between odd, harsh elements and broad appeal."
+    },
     {
       "id": "369ea1320b0da7538706f525",
       "title": "YouTuber, Florida’da GTA 6’nın Key Lento Bölgesi’nde NPC’lerle Buluştu",
@@ -1924,36 +1954,6 @@
       "image_credit": "Insider Gaming",
       "title_en": "Bulletproof Car Locations in GTA 6",
       "summary_en": "Insider Gaming reports the locations of registerable bulletproof cars in Grand Theft Auto 6 and how to keep them bulletproof. The information is shared without any official confirmation."
-    },
-    {
-      "id": "85205710787ae8fa9dfdb957",
-      "title": "GTA 6'da Operation Savage Glory Görevine Yol Haritası Yayınlandı",
-      "summary": "Video Games Chronicle, GTA 6'da Operation Savage Glory görevini nasıl tamamlayacağını gösteren bir rehber yayınladığını bildiriyor. Rehberde görevde izlenmesi gereken adımlar ve ipuçları yer alıyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "GAMEPLAY_TECH",
-      "category_tr": "Oynanış",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-08T02:23:37Z",
-      "why_this_label": "Tek yayın: Video Games Chronicle",
-      "source_strength": 55,
-      "editorial_priority": 81,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Video Games Chronicle",
-          "url": "https://videogameschronicle.com/guide/gta-6-operation-savage-glory-walkthrough"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/59",
-      "reactions_total": null,
-      "location_id": "grassrivers",
-      "region": "Grassrivers",
-      "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Operation-Savage-Glory-Walkthrough-29.jpg",
-      "image_credit": "Video Games Chronicle",
-      "title_en": "Walkthrough for GTA 6's Operation Savage Glory Published",
-      "summary_en": "Video Games Chronicle reports that it has published a guide showing how to complete the Operation Savage Glory mission in GTA 6. The guide includes step‑by‑step instructions and tips for the mission."
     }
   ]
 }

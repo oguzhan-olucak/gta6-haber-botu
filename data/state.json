@@ -1,51 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2027-01-01T17:45:44Z",
-  "last_successful_fetch_at": "2027-01-01T17:45:44Z",
+  "last_run_at": "2027-01-01T22:55:50Z",
+  "last_successful_fetch_at": "2027-01-01T22:55:50Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "509e3a05e49fe71ee7c898d2": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "USED",
-      "source": "gamesradar"
-    },
-    "aeb8e5efcd5ba8afcb3e4072": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "9c313a1fa8be48e67beec430": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "d97c17090de6c05a277931a3": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "ec2a182492b2d18d4b6c5d0a": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "1fc94288c0554bd0b514c068": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "2187ac89b76f82245eca0f2c": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
-    "f50254eb1dbac2e059de952e": {
-      "first_seen": "2026-12-22T22:28:48Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
     "31b399c4f3cea64801b8a2c8": {
       "first_seen": "2026-12-23T02:56:47Z",
       "status": "USED",
@@ -333,12 +293,12 @@
     },
     "c0e406e6d4476aab9192fbff": {
       "first_seen": "2026-12-31T14:19:17Z",
-      "status": "NEW",
+      "status": "REJECTED",
       "source": "ign"
     },
     "32187d13f48edc227ef7bead": {
       "first_seen": "2026-12-31T14:19:17Z",
-      "status": "NEW",
+      "status": "REVIEW_HELD",
       "source": "eurogamer"
     },
     "a9f3a51562bc9554e6db098d": {
@@ -395,7 +355,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z",
+      "checked_at": "2027-01-01T22:55:50Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -403,21 +363,21 @@
       "entries": 17,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z",
+      "checked_at": "2027-01-01T22:55:50Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
@@ -425,67 +385,52 @@
       "entries": 20,
       "relevant": 7,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 13,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 4,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 1,
-      "new": 1,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "new": 0,
+      "checked_at": "2027-01-01T22:55:50Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2027-01-01T17:45:44Z"
+      "checked_at": "2027-01-01T22:55:50Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-20T00:47:27Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 0,
-      "gemini_calls": 0,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-20T06:06:41Z",
       "sources_ok": 10,
@@ -1462,53 +1407,31 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2027-01-01T22:55:50Z",
+      "sources_ok": 9,
+      "new_items": 0,
+      "published": 0,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
-  "candidate_pool": {
-    "c0e406e6d4476aab9192fbff": {
-      "item": {
-        "id": "c0e406e6d4476aab9192fbff",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
-        "url": "https://ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
-        "summary": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
-        "published_at": "2026-12-31T11:02:48Z",
-        "content_hash": "25b66624da61d68decb241f4",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "c0e406e6d4476aab9192fbff",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg"
-      },
-      "first_seen": "2026-12-31T14:19:17Z",
-      "needs_eval": true
-    },
-    "32187d13f48edc227ef7bead": {
-      "item": {
-        "id": "32187d13f48edc227ef7bead",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
-        "url": "https://eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-        "summary": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success. After tailing the armoured van to the bank, following its couriers inside and clumsily blasting my way through a locked door to the briefly open vault, then blasting my way back out (and blasting my way a bit further for good measure, to an already half-crumpled getaway car and out into the sticks of Leonida), I found myself in a five-star police chase. Read more",
-        "published_at": "2026-12-31T10:00:00Z",
-        "content_hash": "0c144f4861d2420c1c5b6a32",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "32187d13f48edc227ef7bead",
-        "image_url": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-31T14:19:17Z",
-      "needs_eval": true
-    }
-  },
-  "persisted_at": "2027-01-01T17:45:44Z",
+  "candidate_pool": {},
+  "persisted_at": "2027-01-01T22:55:50Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

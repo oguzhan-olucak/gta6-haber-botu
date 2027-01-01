@@ -8690,7 +8690,7 @@
       "content_hashes": [
         "71b556a510463893f6cb1590"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8876,6 +8876,86 @@
       "chat_id": "-1004361630560",
       "published_at": "2027-01-01T17:45:44Z",
       "message_id": 124
+    },
+    {
+      "content_id": "c0e406e6d4476aab9192fbff",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "OTHER",
+      "title_style": "FACTUAL",
+      "title_tr": "Michael Jai White, GTA 6'da Kordell Grant'i canlandıran oyuncu, oyunları 'zaman kaybı' demesi üzerine açıklama yaptı",
+      "summary_tr": "IGN, Michael Jai White'in GTA 6'da Kordell Grant karakterini canlandırdığını ve video oyunlarını \"zamanın tanımı\" olarak nitelendirdiği açıklamasını ardından yaptığı açıklamayı bildirdi. White, sözlerini netleştirerek oyunların değerine dair görüşlerini yeniden değerlendirdiği belirtiliyor. Ancak bu açıklamalar resmi bir Rockstar duyurusu değildir.",
+      "title_en": "Michael Jai White Clarifies Comments After Calling Video Games a Waste of Time",
+      "summary_en": "IGN reports that Michael Jai White, who portrays Kordell Grant in GTA 6, clarified his earlier remarks in which he described video games as “the definition of wasted time.” The actor said he was revisiting his view on the value of games, but the statements are not an official Rockstar announcement.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 56,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time"
+      ],
+      "source_titles": [
+        "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'"
+      ],
+      "content_hashes": [
+        "25b66624da61d68decb241f4"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REJECTED",
+      "publish_error": "Başlık uzunluğu sınır dışı",
+      "created_at": "2027-01-01T22:55:50Z"
+    },
+    {
+      "content_id": "32187d13f48edc227ef7bead",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "Eurogamer, GTA 6’da banka soygunu anekdotunu paylaştı",
+      "summary_tr": "Eurogamer, Grand Theft Auto 6’nın dördüncü bölümünde bir banka kasasını geçici olarak soyan bir oyuncunun deneyimini anlatıyor. Yazar, soygunun ardından beş yıldızlı bir polis takibiyle karşılaştığını ve kaçışın zorlaştığını rapor ediyor.",
+      "title_en": "Eurogamer shares anecdote of bank robbery in GTA 6",
+      "summary_en": "Eurogamer reports a player’s temporary success robbing a bank vault in the fourth chapter of Grand Theft Auto 6, followed by a five‑star police chase. The article recounts the incident and the challenges of escaping the pursuit.",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_names": {
+        "https://eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind": "Eurogamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 55,
+      "publish_reason": "Tek yayın: Eurogamer",
+      "independent_origins": [
+        "eurogamer"
+      ],
+      "source_urls": [
+        "https://eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind"
+      ],
+      "source_titles": [
+        "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
+      ],
+      "content_hashes": [
+        "0c144f4861d2420c1c5b6a32"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "publish_status": "REVIEW_HELD",
+      "publish_error": "Doğrulanmamış haberde iddia kaynağa atfedilmemiş",
+      "created_at": "2027-01-01T22:55:50Z"
     }
   ]
 }

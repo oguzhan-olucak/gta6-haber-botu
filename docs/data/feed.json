@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2027-01-01T09:38:23Z",
-    "last_run_at": "2027-01-01T09:38:23Z",
-    "last_successful_fetch_at": "2027-01-01T09:38:23Z",
+    "generated_at": "2027-01-01T17:45:44Z",
+    "last_run_at": "2027-01-01T17:45:44Z",
+    "last_successful_fetch_at": "2027-01-01T17:45:44Z",
     "active_sources": 11,
     "sources_ok_last_run": 9,
-    "verified_total": 122,
+    "verified_total": 123,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
         "state": "ok",
-        "entries": 14,
+        "entries": 17,
         "relevant": 1,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,7 +37,7 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "take_two_google_news",
@@ -46,7 +46,7 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "ign",
@@ -54,8 +54,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 20,
-        "relevant": 8,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "relevant": 7,
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 13,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "gamesradar",
@@ -72,8 +72,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 50,
-        "relevant": 5,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "relevant": 4,
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "insider_gaming",
@@ -99,8 +99,8 @@
         "trust_class": "ESTABLISHED_MEDIA",
         "state": "ok",
         "entries": 10,
-        "relevant": 2,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "relevant": 1,
+        "checked_at": "2027-01-01T17:45:44Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2027-01-01T09:38:23Z"
+        "checked_at": "2027-01-01T17:45:44Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "a9f3a51562bc9554e6db098d"
   ],
   "items": [
+    {
+      "id": "60da675a8d8605655f9bc3d8",
+      "title": "Eurogamer GTA 6'yı 2026 Yılın Oyunu Seçti",
+      "summary": "Eurogamer, GTA 6'yı 2026 yılı için yılın oyunu seçtiğini duyurdu. Habere göre sektörden beş farklı geliştirici, yapımın büyüklüğü ve derinliğiyle neden öne çıktığına dair görüşlerini paylaştı.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "INDUSTRY_BUSINESS",
+      "category_tr": "Analiz",
+      "title_style": "FACTUAL",
+      "published_at": "2027-01-01T17:45:44Z",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_strength": 55,
+      "editorial_priority": 60,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/124",
+      "reactions_total": null,
+      "location_id": "mount_kalaga",
+      "region": "Mount Kalaga · Genel Merkez",
+      "image": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "title_en": "Eurogamer Names GTA 6 Game of the Year 2026",
+      "summary_en": "Eurogamer has selected GTA 6 as its 2026 game of the year. According to the report, five industry developers shared their perspectives on what makes the title's scale and depth particularly notable."
+    },
     {
       "id": "66749c057c53960210c4e23a",
       "title": "Bir oyuncu, arkadaşının ölümünden sonra GTA 6’yı ikisi için oynadığını belirtti",
@@ -1916,36 +1946,6 @@
       "image_credit": "IGN",
       "title_en": "Rockstar says players still want great single‑player experiences",
       "summary_en": "Rockstar executive Rob Nelson is reported to have said that players still want great single‑player experiences, a comment made after GTA 6 won Game of the Year. The claim is covered by two independent media outlets."
-    },
-    {
-      "id": "b078ce022bbb13aecccbb5fa",
-      "title": "Eurogamer: The Game Awards 2026’da GTA 6’nın tüm ödülleri kazanabileceği iddia ediliyor",
-      "summary": "Eurogamer, The Game Awards 2026 canlı yayını sırasında GTA 6’nın yılın en iyi oyun ödüllerini alabileceği yönünde spekülasyonlar yapıyor. Ancak bu iddialar resmi bir duyuruya dayanmadığı için kesinlik taşımıyor.",
-      "label": "SINGLE_SOURCE",
-      "label_text": "TEK KAYNAK",
-      "trust_group": "single",
-      "category": "INDUSTRY_BUSINESS",
-      "category_tr": "Analiz",
-      "title_style": "CURIOSITY",
-      "published_at": "2026-12-10T16:00:21Z",
-      "why_this_label": "Tek yayın: Eurogamer",
-      "source_strength": 55,
-      "editorial_priority": 80,
-      "independent_origins": 1,
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/the-game-awards-2026-live-report-news-announcements"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/64",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "image_credit": "Eurogamer",
-      "title_en": "Eurogamer: GTA 6 rumored to win all awards at The Game Awards 2026",
-      "summary_en": "Eurogamer reports that during the live coverage of The Game Awards 2026, there is speculation that GTA 6 could take home all the major game awards. However, this claim is not backed by any official announcement, so its certainty is limited."
     }
   ]
 }

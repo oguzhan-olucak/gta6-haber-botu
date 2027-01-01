@@ -1,36 +1,11 @@
 {
   "schema_version": 1,
-  "last_run_at": "2027-01-01T09:38:23Z",
-  "last_successful_fetch_at": "2027-01-01T09:38:23Z",
+  "last_run_at": "2027-01-01T17:45:44Z",
+  "last_successful_fetch_at": "2027-01-01T17:45:44Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
   "seen_items": {
-    "834d24d52b899f5c1aab8973": {
-      "first_seen": "2026-12-22T10:00:34Z",
-      "status": "USED",
-      "source": "eurogamer"
-    },
-    "bdd3df61c6c8e78d78c17b14": {
-      "first_seen": "2026-12-22T17:29:54Z",
-      "status": "HELD",
-      "source": "ign"
-    },
-    "a6321a515c4573736ef2516d": {
-      "first_seen": "2026-12-22T17:29:54Z",
-      "status": "USED",
-      "source": "ign"
-    },
-    "b95f39ec325527dcd2e3dff2": {
-      "first_seen": "2026-12-22T17:29:54Z",
-      "status": "HELD",
-      "source": "vgc"
-    },
-    "2c9e453ce31fee74c2d828c1": {
-      "first_seen": "2026-12-22T17:29:54Z",
-      "status": "HELD",
-      "source": "gamesradar"
-    },
     "509e3a05e49fe71ee7c898d2": {
       "first_seen": "2026-12-22T22:28:48Z",
       "status": "USED",
@@ -353,7 +328,7 @@
     },
     "60da675a8d8605655f9bc3d8": {
       "first_seen": "2026-12-31T14:19:17Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "eurogamer"
     },
     "c0e406e6d4476aab9192fbff": {
@@ -380,10 +355,14 @@
       "first_seen": "2026-12-31T20:58:50Z",
       "status": "USED",
       "source": "ign"
+    },
+    "21755086e559e08fc3976036": {
+      "first_seen": "2027-01-01T17:45:44Z",
+      "status": "REJECTED",
+      "source": "insider_gaming"
     }
   },
   "digests_sent": [
-    "2026-11-20T18",
     "2026-11-22T06",
     "2026-11-24T06",
     "2026-11-24T18",
@@ -402,10 +381,11 @@
     "2026-12-28T18",
     "2026-12-29T18",
     "2026-12-30T18",
-    "2026-12-31T06"
+    "2026-12-31T06",
+    "2027-01-01T18"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2027-01-01T09:38:23Z",
+    "GEMINI_MODEL": "2027-01-01T17:45:44Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -415,97 +395,82 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z",
+      "checked_at": "2027-01-01T17:45:44Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
       "ok": true,
-      "entries": 14,
+      "entries": 17,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z",
+      "checked_at": "2027-01-01T17:45:44Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
       "ok": true,
       "entries": 20,
-      "relevant": 8,
+      "relevant": 7,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 13,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
-      "relevant": 5,
+      "relevant": 4,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
-      "relevant": 2,
-      "new": 0,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "relevant": 1,
+      "new": 1,
+      "checked_at": "2027-01-01T17:45:44Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2027-01-01T09:38:23Z"
+      "checked_at": "2027-01-01T17:45:44Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-19T22:00:09Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 0,
-      "gemini_calls": 0,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-20T00:47:27Z",
       "sources_ok": 10,
@@ -1476,72 +1441,30 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2027-01-01T17:45:44Z",
+      "sources_ok": 9,
+      "new_items": 1,
+      "published": 1,
+      "gemini_calls": 2,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR",
+        "GEMINI_SCHEMA_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:ok",
+        "gemini:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
-    "0297c46dc60d581263555cf5": {
-      "item": {
-        "id": "0297c46dc60d581263555cf5",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
-        "url": "https://ign.com/articles/relationship-level-patch-gta-6",
-        "summary": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
-        "published_at": "2026-12-30T12:20:11Z",
-        "content_hash": "2e136a782008b3d8d83cb8ba",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "0297c46dc60d581263555cf5",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/30/gtavi-16-1798633158366.jpg"
-      },
-      "first_seen": "2026-12-30T18:24:47Z",
-      "needs_eval": false
-    },
-    "9c6fd0937d8cea9477c12654": {
-      "item": {
-        "id": "9c6fd0937d8cea9477c12654",
-        "source_id": "insider_gaming",
-        "source_name": "Insider Gaming",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "insider_gaming",
-        "title": "How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location",
-        "url": "https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown",
-        "summary": "If you're looking for a nudist location early on in GTA 6, you should check out the Tiki Touchdown bar in Key Lento. The post How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location appeared first on Insider Gaming .",
-        "published_at": "2026-12-30T12:00:00Z",
-        "content_hash": "ff023f3838048801e6fabe93",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "9c6fd0937d8cea9477c12654",
-        "image_url": ""
-      },
-      "first_seen": "2026-12-30T18:24:47Z",
-      "needs_eval": false
-    },
-    "60da675a8d8605655f9bc3d8": {
-      "item": {
-        "id": "60da675a8d8605655f9bc3d8",
-        "source_id": "eurogamer",
-        "source_name": "Eurogamer",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "eurogamer",
-        "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
-        "url": "https://eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
-        "summary": "So there you have it! GTA 6 is Eurogamer's game of the year . It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \" GTA 6 is astounding because it's so many separate things, executed so surprisingly well, that it adds up to something almost overwhelmingly powerful.\" Read more",
-        "published_at": "2026-12-31T11:32:40Z",
-        "content_hash": "d499b56f71bfe156c1f2f8aa",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "60da675a8d8605655f9bc3d8",
-        "image_url": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp"
-      },
-      "first_seen": "2026-12-31T14:19:17Z",
-      "needs_eval": true
-    },
     "c0e406e6d4476aab9192fbff": {
       "item": {
         "id": "c0e406e6d4476aab9192fbff",
@@ -1585,7 +1508,7 @@
       "needs_eval": true
     }
   },
-  "persisted_at": "2027-01-01T09:38:23Z",
+  "persisted_at": "2027-01-01T17:45:44Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

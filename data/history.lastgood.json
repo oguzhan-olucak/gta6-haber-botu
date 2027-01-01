@@ -8646,7 +8646,7 @@
       "content_hashes": [
         "685a7528d4883ae6aee25900"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8792,6 +8792,90 @@
       "chat_id": "-1004361630560",
       "published_at": "2027-01-01T09:38:23Z",
       "message_id": 123
+    },
+    {
+      "content_id": "21755086e559e08fc3976036",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": null,
+      "title_style": null,
+      "title_tr": null,
+      "summary_tr": null,
+      "title_en": null,
+      "summary_en": null,
+      "why_this_label": "Tek yayın: Insider Gaming",
+      "source_names": {
+        "https://insider-gaming.com/nudist-yachts-gta-6-topless-party-boat": "Insider Gaming"
+      },
+      "source_strength": 55,
+      "editorial_priority": 81,
+      "publish_reason": "Tek yayın: Insider Gaming",
+      "independent_origins": [
+        "insider_gaming"
+      ],
+      "source_urls": [
+        "https://insider-gaming.com/nudist-yachts-gta-6-topless-party-boat"
+      ],
+      "source_titles": [
+        "How To Find Nudist Yachts In GTA 6—Topless Party Boat Location"
+      ],
+      "content_hashes": [
+        "2c2e16f2b43e604484acb8ac"
+      ],
+      "measurement_status": "UNAVAILABLE",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "publish_status": "REJECTED",
+      "publish_error": "Model geçerli JSON döndürmedi",
+      "created_at": "2027-01-01T17:45:44Z"
+    },
+    {
+      "content_id": "60da675a8d8605655f9bc3d8",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "INDUSTRY_BUSINESS",
+      "title_style": "FACTUAL",
+      "title_tr": "Eurogamer GTA 6'yı 2026 Yılın Oyunu Seçti",
+      "summary_tr": "Eurogamer, GTA 6'yı 2026 yılı için yılın oyunu seçtiğini duyurdu. Habere göre sektörden beş farklı geliştirici, yapımın büyüklüğü ve derinliğiyle neden öne çıktığına dair görüşlerini paylaştı.",
+      "title_en": "Eurogamer Names GTA 6 Game of the Year 2026",
+      "summary_en": "Eurogamer has selected GTA 6 as its 2026 game of the year. According to the report, five industry developers shared their perspectives on what makes the title's scale and depth particularly notable.",
+      "why_this_label": "Tek yayın: Eurogamer",
+      "source_names": {
+        "https://eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special": "Eurogamer"
+      },
+      "source_strength": 55,
+      "editorial_priority": 60,
+      "publish_reason": "Tek yayın: Eurogamer",
+      "independent_origins": [
+        "eurogamer"
+      ],
+      "source_urls": [
+        "https://eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special"
+      ],
+      "source_titles": [
+        "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special"
+      ],
+      "content_hashes": [
+        "d499b56f71bfe156c1f2f8aa"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "image_url": "https://assetsio.gnwcdn.com/eurogamer-best-of-2026-gta6-dev-car-no-logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "image_credit": "Eurogamer",
+      "publish_status": "PUBLISHED",
+      "created_at": "2027-01-01T17:45:44Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2027-01-01T17:45:44Z",
+      "message_id": 124
     }
   ]
 }

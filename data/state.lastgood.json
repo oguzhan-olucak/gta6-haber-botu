@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2027-01-01T01:51:32Z",
-  "last_successful_fetch_at": "2027-01-01T01:51:32Z",
+  "last_run_at": "2027-01-01T09:38:23Z",
+  "last_successful_fetch_at": "2027-01-01T09:38:23Z",
   "first_run_at": "2026-11-16T06:35:35Z",
   "telegram_update_offset": null,
   "reaction_pipeline_verified": false,
@@ -328,7 +328,7 @@
     },
     "0297c46dc60d581263555cf5": {
       "first_seen": "2026-12-30T18:24:47Z",
-      "status": "NEW",
+      "status": "HELD",
       "source": "ign"
     },
     "9c6fd0937d8cea9477c12654": {
@@ -378,7 +378,7 @@
     },
     "66749c057c53960210c4e23a": {
       "first_seen": "2026-12-31T20:58:50Z",
-      "status": "NEW",
+      "status": "USED",
       "source": "ign"
     }
   },
@@ -405,7 +405,7 @@
     "2026-12-31T06"
   ],
   "alerts_last_sent": {
-    "GEMINI_MODEL": "2026-12-31T20:58:50Z",
+    "GEMINI_MODEL": "2027-01-01T09:38:23Z",
     "TELEGRAM_AUTH": "2026-11-17T12:02:46Z",
     "SOURCE_AUTH_vgc": "2026-12-26T23:02:10Z"
   },
@@ -415,7 +415,7 @@
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z",
+      "checked_at": "2027-01-01T09:38:23Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "rockstar_google_news": {
@@ -423,21 +423,21 @@
       "entries": 14,
       "relevant": 1,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "take_two_ir_html": {
       "ok": true,
       "entries": 1,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "take_two_google_news": {
       "ok": true,
       "entries": 0,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z",
+      "checked_at": "2027-01-01T09:38:23Z",
       "warning": "kaynak boş döndü (istemci tarafında çizilen sayfa veya yanlış adres?)"
     },
     "ign": {
@@ -445,73 +445,52 @@
       "entries": 20,
       "relevant": 8,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "eurogamer": {
       "ok": true,
       "entries": 100,
       "relevant": 13,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "gamesradar": {
       "ok": true,
       "entries": 50,
       "relevant": 5,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "pcgamer": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "yanıt boyut sınırını aştı",
       "http_status": null,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "vgc": {
       "ok": true,
       "entries": 10,
       "relevant": 0,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "insider_gaming": {
       "ok": true,
       "entries": 10,
       "relevant": 2,
       "new": 0,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     },
     "reddit_gta6": {
       "ok": false,
       "error_class": "RSS_PARSE_ERROR",
       "detail": "HTTP 404",
       "http_status": 404,
-      "checked_at": "2027-01-01T01:51:32Z"
+      "checked_at": "2027-01-01T09:38:23Z"
     }
   },
   "run_log": [
-    {
-      "started_at": "2026-12-19T18:52:09Z",
-      "sources_ok": 10,
-      "new_items": 0,
-      "published": 0,
-      "gemini_calls": 3,
-      "error_classes": [
-        "RSS_PARSE_ERROR"
-      ],
-      "llm_attempts": [
-        "gemini:NETWORK_TRANSIENT",
-        "groq:ok",
-        "groq:ok",
-        "groq:ok"
-      ],
-      "llm_chain": [
-        "gemini",
-        "groq",
-        "github"
-      ]
-    },
     {
       "started_at": "2026-12-19T22:00:09Z",
       "sources_ok": 10,
@@ -1477,6 +1456,26 @@
         "groq",
         "github"
       ]
+    },
+    {
+      "started_at": "2027-01-01T09:38:23Z",
+      "sources_ok": 9,
+      "new_items": 0,
+      "published": 1,
+      "gemini_calls": 1,
+      "error_classes": [
+        "RSS_PARSE_ERROR",
+        "RSS_PARSE_ERROR"
+      ],
+      "llm_attempts": [
+        "gemini:NETWORK_TRANSIENT",
+        "groq:ok"
+      ],
+      "llm_chain": [
+        "gemini",
+        "groq",
+        "github"
+      ]
     }
   ],
   "candidate_pool": {
@@ -1499,7 +1498,7 @@
         "image_url": "https://assets-prd.ignimgs.com/2026/12/30/gtavi-16-1798633158366.jpg"
       },
       "first_seen": "2026-12-30T18:24:47Z",
-      "needs_eval": true
+      "needs_eval": false
     },
     "9c6fd0937d8cea9477c12654": {
       "item": {
@@ -1518,27 +1517,6 @@
         "via": "rss",
         "raw_id": "9c6fd0937d8cea9477c12654",
         "image_url": ""
-      },
-      "first_seen": "2026-12-30T18:24:47Z",
-      "needs_eval": false
-    },
-    "2d811d852e09479e07c84abb": {
-      "item": {
-        "id": "2d811d852e09479e07c84abb",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
-        "url": "https://ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
-        "summary": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
-        "published_at": "2026-12-30T09:36:29Z",
-        "content_hash": "2d9fdf1e8dcc71fbcd26f9ee",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "2d811d852e09479e07c84abb",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/23/ultimate-edition-stock-305-04-1798059943088.jpg"
       },
       "first_seen": "2026-12-30T18:24:47Z",
       "needs_eval": false
@@ -1605,30 +1583,9 @@
       },
       "first_seen": "2026-12-31T14:19:17Z",
       "needs_eval": true
-    },
-    "66749c057c53960210c4e23a": {
-      "item": {
-        "id": "66749c057c53960210c4e23a",
-        "source_id": "ign",
-        "source_name": "IGN",
-        "trust_class": "ESTABLISHED_MEDIA",
-        "origin_group": "ign",
-        "title": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
-        "url": "https://ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
-        "summary": "The wait for GTA 6 was too long for some. Three months after my friend died, I'm playing Rockstar's much-anticipated game for the both of us.",
-        "published_at": "2026-12-31T15:00:00Z",
-        "content_hash": "600965930b49f3c465196ce8",
-        "cited_origins": [],
-        "url_verified": false,
-        "via": "rss",
-        "raw_id": "66749c057c53960210c4e23a",
-        "image_url": "https://assets-prd.ignimgs.com/2026/12/28/gta6-rip-1798465769276.jpg"
-      },
-      "first_seen": "2026-12-31T20:58:50Z",
-      "needs_eval": true
     }
   },
-  "persisted_at": "2027-01-01T01:51:32Z",
+  "persisted_at": "2027-01-01T09:38:23Z",
   "gemini_client_rev": "rest-v1beta-xgoog-2",
   "gemini_quota_blocked_until": "2026-11-17T06:01:55Z"
 }

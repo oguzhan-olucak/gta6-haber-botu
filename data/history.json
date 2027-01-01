@@ -8562,7 +8562,7 @@
       "content_hashes": [
         "b3a1eb0fa27f8978f263d32b"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8748,6 +8748,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2027-01-01T01:51:32Z",
       "message_id": 122
+    },
+    {
+      "content_id": "66749c057c53960210c4e23a",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "COMMUNITY_RUMOR",
+      "title_style": "FACTUAL",
+      "title_tr": "Bir oyuncu, arkadaşının ölümünden sonra GTA 6’yı ikisi için oynadığını belirtti",
+      "summary_tr": "IGN, bir oyuncunun arkadaşının ölümünden üç ay sonra Rockstar’ın beklenen GTA 6 oyununu ikisi için oynadığını iddia etti. Oyuncu, uzun bekleyişin ardından oyunu iki kişi adına deneyimlediğini söyledi. Haberde resmi bir açıklama bulunmadığı belirtiliyor.",
+      "title_en": "Player Says He’s Playing GTA 6 for Both Himself and Deceased Friend",
+      "summary_en": "IGN reports that a player claims to be playing Rockstar's long‑awaited GTA 6 on behalf of himself and a friend who passed away three months earlier. The player says the lengthy wait led him to experience the game for both of them. No official confirmation is provided in the article.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 68,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us"
+      ],
+      "source_titles": [
+        "My Friend Died Before GTA 6. Now I’m Playing for Both of Us"
+      ],
+      "content_hashes": [
+        "600965930b49f3c465196ce8"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "groq",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/28/gta6-rip-1798465769276.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2027-01-01T09:38:23Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2027-01-01T09:38:23Z",
+      "message_id": 123
     }
   ]
 }

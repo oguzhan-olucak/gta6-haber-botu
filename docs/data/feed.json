@@ -3,12 +3,12 @@
   "demo": false,
   "brand": "GTA VI Türkiye Bülteni",
   "status": {
-    "generated_at": "2026-12-31T20:58:50Z",
-    "last_run_at": "2026-12-31T20:58:50Z",
-    "last_successful_fetch_at": "2026-12-31T20:58:50Z",
+    "generated_at": "2027-01-01T01:51:32Z",
+    "last_run_at": "2027-01-01T01:51:32Z",
+    "last_successful_fetch_at": "2027-01-01T01:51:32Z",
     "active_sources": 11,
-    "sources_ok_last_run": 7,
-    "verified_total": 120,
+    "sources_ok_last_run": 9,
+    "verified_total": 121,
     "paused": false,
     "measurement_note": "Görüntülenme/iletilme sayıları Telegram Bot API ile ölçülemez; gösterilmez.",
     "sources": [
@@ -19,16 +19,16 @@
         "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "rockstar_google_news",
         "name": "Rockstar Games",
         "trust_class": "OFFICIAL",
-        "state": "error",
-        "entries": 0,
-        "relevant": 0,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "state": "ok",
+        "entries": 14,
+        "relevant": 1,
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "take_two_ir_html",
@@ -37,16 +37,16 @@
         "state": "ok",
         "entries": 1,
         "relevant": 0,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "take_two_google_news",
         "name": "Take-Two Interactive",
         "trust_class": "OFFICIAL",
-        "state": "error",
+        "state": "empty",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "ign",
@@ -55,7 +55,7 @@
         "state": "ok",
         "entries": 20,
         "relevant": 8,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "eurogamer",
@@ -64,7 +64,7 @@
         "state": "ok",
         "entries": 100,
         "relevant": 13,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "gamesradar",
@@ -73,7 +73,7 @@
         "state": "ok",
         "entries": 50,
         "relevant": 5,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "pcgamer",
@@ -82,7 +82,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "vgc",
@@ -91,7 +91,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 0,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "insider_gaming",
@@ -100,7 +100,7 @@
         "state": "ok",
         "entries": 10,
         "relevant": 2,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       },
       {
         "id": "reddit_gta6",
@@ -109,7 +109,7 @@
         "state": "error",
         "entries": 0,
         "relevant": 0,
-        "checked_at": "2026-12-31T20:58:50Z"
+        "checked_at": "2027-01-01T01:51:32Z"
       }
     ]
   },
@@ -119,6 +119,36 @@
     "a9f3a51562bc9554e6db098d"
   ],
   "items": [
+    {
+      "id": "6ae2ef425b7b0824452c46a9",
+      "title": "GTA 6'da Vinyet Efektini Azaltma Seçeneğinin Gelebileceği İddia Ediliyor",
+      "summary": "GTA 6 oyuncuları arasında tartışma yaratan vinyet efektinin şiddetini azaltmaya yarayacak bir ayarın oyuna eklenebileceği öne sürülüyor. Veri madencilerinin bulgularına dayandırılan haberlerde, Rockstar Games'in yakında bu etkiyi kontrol etme imkanı sunabileceği iddia ediliyor.",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "trust_group": "single",
+      "category": "GAMEPLAY_TECH",
+      "category_tr": "Oynanış",
+      "title_style": "FACTUAL",
+      "published_at": "2027-01-01T01:51:32Z",
+      "why_this_label": "Tek yayın: IGN",
+      "source_strength": 55,
+      "editorial_priority": 75,
+      "independent_origins": 1,
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://ign.com/articles/toggle-reduce-gta-6-vignette-effect"
+        }
+      ],
+      "telegram_url": "https://t.me/gta6turkiyebulteni/122",
+      "reactions_total": null,
+      "location_id": "leonida_keys",
+      "region": "Leonida Keys",
+      "image": "https://assets-prd.ignimgs.com/2026/12/31/ultimate-edition-safehouse-vehicles-03-1798731542162.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "title_en": "Rockstar Reportedly Considering Option to Reduce Vignette Effect in GTA 6",
+      "summary_en": "Reports suggest that a setting to reduce the potency of the controversial vignette effect may be added to GTA 6. According to dataminers, Rockstar Games could soon provide players with an options toggle to adjust this visual feature."
+    },
     {
       "id": "a9f3a51562bc9554e6db098d",
       "title": "GTA 6'nın 65 milyondan fazla satışı tahmin ediliyor",
@@ -1916,40 +1946,6 @@
       "image_credit": "IGN",
       "title_en": "Travis Scott Filming Music Video in Miami with GTA 6’s Lucia Voice Actress Manni L. Perez",
       "summary_en": "IGN reports that Travis Scott is shooting a music video in Miami and that Manni L. Perez, the voice of Lucia Caminos in GTA 6, appears in the video. It is not specified whether the shoot indicates a direct collaboration with the game."
-    },
-    {
-      "id": "8d7297642701d0bf47ff56cf",
-      "title": "GTA 6, Samsung Akıllı TV'lerde Xbox Cloud Gaming ile oynanabilir",
-      "summary": "IGN ve Eurogamer, GTA 6'nın Samsung akıllı TV'lerde Xbox Cloud Gaming ve Xbox uygulaması aracılığıyla konsolsuz oynanabildiğini bildiriyor. Bu, oyunun yeni bir platformda erişilebilir olmasını sağlıyor. Ancak bu durumun resmi bir duyuru olup olmadığı belirtilmemiş.",
-      "label": "MULTI_SOURCE",
-      "label_text": "ÇOKLU KAYNAK",
-      "trust_group": "multi",
-      "category": "RELEASE_PLATFORMS",
-      "category_tr": "Çıkış/Platform",
-      "title_style": "FACTUAL",
-      "published_at": "2026-12-09T11:45:25Z",
-      "why_this_label": "2 bağımsız yayın: Eurogamer, IGN",
-      "source_strength": 75,
-      "editorial_priority": 90,
-      "independent_origins": 2,
-      "sources": [
-        {
-          "name": "IGN",
-          "url": "https://ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming"
-        },
-        {
-          "name": "Eurogamer",
-          "url": "https://eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming"
-        }
-      ],
-      "telegram_url": "https://t.me/gta6turkiyebulteni/62",
-      "reactions_total": null,
-      "location_id": "mount_kalaga",
-      "region": "Mount Kalaga · Genel Merkez",
-      "image": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "image_credit": "Eurogamer",
-      "title_en": null,
-      "summary_en": null
     }
   ]
 }

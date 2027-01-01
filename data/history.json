@@ -8518,7 +8518,7 @@
       "content_hashes": [
         "536153d4564d7b4da19d27ea"
       ],
-      "measurement_status": "PENDING",
+      "measurement_status": "UNAVAILABLE",
       "metrics": {
         "views": "unavailable",
         "forwards": "unavailable",
@@ -8704,6 +8704,50 @@
       "chat_id": "-1004361630560",
       "published_at": "2026-12-31T20:58:50Z",
       "message_id": 121
+    },
+    {
+      "content_id": "6ae2ef425b7b0824452c46a9",
+      "label": "SINGLE_SOURCE",
+      "label_text": "TEK KAYNAK",
+      "category": "GAMEPLAY_TECH",
+      "title_style": "FACTUAL",
+      "title_tr": "GTA 6'da Vinyet Efektini Azaltma Seçeneğinin Gelebileceği İddia Ediliyor",
+      "summary_tr": "GTA 6 oyuncuları arasında tartışma yaratan vinyet efektinin şiddetini azaltmaya yarayacak bir ayarın oyuna eklenebileceği öne sürülüyor. Veri madencilerinin bulgularına dayandırılan haberlerde, Rockstar Games'in yakında bu etkiyi kontrol etme imkanı sunabileceği iddia ediliyor.",
+      "title_en": "Rockstar Reportedly Considering Option to Reduce Vignette Effect in GTA 6",
+      "summary_en": "Reports suggest that a setting to reduce the potency of the controversial vignette effect may be added to GTA 6. According to dataminers, Rockstar Games could soon provide players with an options toggle to adjust this visual feature.",
+      "why_this_label": "Tek yayın: IGN",
+      "source_names": {
+        "https://ign.com/articles/toggle-reduce-gta-6-vignette-effect": "IGN"
+      },
+      "source_strength": 55,
+      "editorial_priority": 75,
+      "publish_reason": "Tek yayın: IGN",
+      "independent_origins": [
+        "ign"
+      ],
+      "source_urls": [
+        "https://ign.com/articles/toggle-reduce-gta-6-vignette-effect"
+      ],
+      "source_titles": [
+        "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect"
+      ],
+      "content_hashes": [
+        "4b662e7ce54721781da833ae"
+      ],
+      "measurement_status": "PENDING",
+      "metrics": {
+        "views": "unavailable",
+        "forwards": "unavailable",
+        "reaction_snapshots": []
+      },
+      "llm_provider": "gemini",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/31/ultimate-edition-safehouse-vehicles-03-1798731542162.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "image_credit": "IGN",
+      "publish_status": "PUBLISHED",
+      "created_at": "2027-01-01T01:51:32Z",
+      "chat_id": "-1004361630560",
+      "published_at": "2027-01-01T01:51:32Z",
+      "message_id": 122
     }
   ]
 }
